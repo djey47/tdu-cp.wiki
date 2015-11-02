@@ -1,1 +1,1 @@
-TDU database structure is not user friendly and modifying it might cause errors leading to game crashes. So, here is a new way to transform any database in an editable state.
+TDU database structure is not user friendly and modifying it might cause errors leading to game crashes. So, here is a new way to transform any database into an editable state.
