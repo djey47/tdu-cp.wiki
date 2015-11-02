@@ -1,20 +1,20 @@
-TDU database structure is not user friendly and modifying it might cause errors leading to game crashes. So, here is a new way to transform any database into an editable state.
+TDU database structure is not user friendly and modifying it might cause errors leading to game crashes. So, here is a new way to transform any database into a safier, editable state.
 
 # Database conversion
 
-## Extract full database from a directory
+## From a directory
 
 From TDUF Command Line Interpreter, type and run: 
 
     DatabaseTool unpack-all -d "<TDU database directory>" -o "<Work directory>"
 
-Then specified Work directory should get all database contents in an extracted state.
+Then specified Work directory should get all database contents in an extracted state: you'll notice that only a bunch of .JSON files are visible. Please head to "Editing database in JSON format" section to learn what you can do with them.
 
-## Re-create database banks from a directory
+## Re-create database banks from JSON files
 
 From TDUF Command Line Interpreter, type and run: 
 
-    DatabaseTool repack-all -d "<TDU database directory>" -o "<Work directory>"
+    DatabaseTool repack-all -j "<Work directory>" -o "<Database directory>"
 
 
 # Editing database in JSON format
