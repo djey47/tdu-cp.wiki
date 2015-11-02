@@ -18,3 +18,9 @@ From TDUF Command Line Interpreter, type and run:
 
 
 # Editing database in JSON format
+
+## By hand
+
+## With Database Editor GUI
+
+
