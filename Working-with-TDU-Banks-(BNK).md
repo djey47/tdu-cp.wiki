@@ -3,15 +3,27 @@ You will need TDUF toolset to achieve this.
 
 # Database banks
 
-## 
+## Extract full database from a directory
+
+From TDUF Command Line Interpreter, type and run: 
+
+    DatabaseTool unpack-all -d "<TDU database directory>" -o "<Work directory>"
+
+Then specified Work directory should get all database contents in an extracted state.
+
+## Re-create database banks from a directory
+
+From TDUF Command Line Interpreter, type and run: 
+
+    DatabaseTool repack-all -d "<TDU database directory>" -o "<Work directory>"
+Type an
+
 
 
 # Other banks
 
 ## Extract contents to work directory.
 
-From TDUF Command Line Interpreter, type: 
 
-    DatabaseTool unpack-all -b ""
 
 ## Repack updated BNK file
