@@ -8,8 +8,16 @@
 
 ## 1. Check all requirements above work correctly
 
-## 2. Install a clean copy of your game in a directory
-Name directory accordingly, e.g TDU-CP-WIP
+## 2. Install a clean copy of your game
+Name directory accordingly, e.g TDU-CP-TEST.
 
 ## 3. Make a compressed archive of this copy
 And keep it at a safe place. It will allow restoring game if anything fails.
+
+## 4. Create your work directory
+Desktop is a great place to start
+
+### Clone this repository
+See GitHub instructions on how to fetch TDU-CP. 
+
+Your work directory will be under **tdu-cp\workspace**.
