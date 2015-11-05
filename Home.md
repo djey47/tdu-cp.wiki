@@ -6,6 +6,6 @@ You'll find here explanations on how to modify TDU files by yourself. Just follo
 2. [[Learn how to open and save Banks|Working-with-TDU-Banks-(BNK)]]
 3. [[Know how to play with game database|Fiddling-with-database-contents]].
 
-When fixes or features are done, you may test them: [[Deploy changes to TDU|Deploy-changes-to-TDU]]
+When fixes or features are done, you may test them: [[Deploy changes to TDU|Deploy-changes-to-TDU]].
 
 Good luck!
