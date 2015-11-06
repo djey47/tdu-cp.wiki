@@ -4,7 +4,8 @@ You'll find here explanations on how to modify TDU files by yourself. Just follo
 
 1. [[Set up work environment properly|Setting-up-project-workspace]]
 2. [[Learn how to open and save Banks|Working-with-TDU-Banks-(BNK)]]
-3. [[Know how to play with game database|Fiddling-with-database-contents]].
+3. [[Know how to play with game database|Fiddling-with-database-contents]]
+4. [[Master the MAP system|Master-the-map-system]].
 
 When fixes or features are done, you may test them: [[Deploy changes to TDU|Deploy-changes-to-TDU]].
 
