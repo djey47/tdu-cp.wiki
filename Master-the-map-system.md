@@ -24,8 +24,11 @@ Your TDU directory should contain all files you want to be added with the patch.
 
 # Advanced use
 
-## Generating Bnk1.map from JSON file
+## Dumping Bnk1.map to JSON file
 TODO.
 
-## Dumping Bnk1.map to JSON file
+## Make a magic entry
+TODO.
+
+## Generating Bnk1.map from JSON file back
 TODO.
