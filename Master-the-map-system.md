@@ -22,8 +22,10 @@ Your TDU directory should contain all files you want to be added with the patch.
 
 , <TDU banks dir> being location of your TDU Files (e.g C:\Games\Test Drive Unlimited\Euro\Bnk).
 
-# Generating Bnk1.map from JSON file
+# Advanced mapping use
+
+## Generating Bnk1.map from JSON file
 TODO.
 
-# Dumping Bnk1.map to JSON file
+## Dumping Bnk1.map to JSON file
 TODO.
