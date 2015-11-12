@@ -15,11 +15,9 @@ So, an updated Bnk1.map file should always be included in a patch, unless no cha
 Your TDU directory should contain all files you want to be added with the patch. Then, use MappingTool from TDUF Command Line.
 
 ## Display list of added files:
-
     MappingTool list-missing -b "<TDU banks dir>"
 
 ## Fix Bnk1.map file with added files:  
-
     MappingTool fix-missing -b "<TDU banks dir>"
 
 , _TDU banks dir_ being location of your TDU Files (e.g C:\Games\Test Drive Unlimited\Euro\Bnk).
