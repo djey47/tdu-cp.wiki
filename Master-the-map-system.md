@@ -16,15 +16,19 @@ Your TDU directory should contain all files you want to be added with the patch.
 
 1. Display list of added files:
 
+
     MappingTool list-missing -b "<TDU banks dir>"
+
 
 2. Fix Bnk1.map file with added files:  
 
+
     MappingTool fix-missing -b "<TDU banks dir>"
+
 
 , <TDU banks dir> being location of your TDU Files (e.g C:\Games\Test Drive Unlimited\Euro\Bnk).
 
-# Advanced mapping use
+# Advanced use
 
 ## Generating Bnk1.map from JSON file
 TODO.
