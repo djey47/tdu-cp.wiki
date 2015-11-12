@@ -5,10 +5,25 @@ When contents under \Euro\Bnk directory and children are modified, that's to say
 
 TDU won't just load this bank. In short, there's a system which can't be disabled, tracking list of known banks and their respective size. All that information is stored into directory **\Euro\Bnk\Bnk1.map**.
 
-Good news is that solution exists:
+Good news is that a solution exists:
 - Magic Map allows existing files to have size different from original ones.
 - TDUF Toolset has **MappingTool** to add missing entries in a Bnk1.map file (you should have fetched it already).
 
 So, an updated Bnk1.map file should always be included in a patch, unless no change on banks has been made (very rare case!).
 
+# Updating Bnk1.map with added files
+Your TDU directory should contain all files you want to be added with the patch. Then, use MappingTool from TDUF Command Line:
+
+1. Display list of added files:
+    MappingTool list-missing -b "<TDU banks dir>"
+
+2. Fix Bnk1.map file with added files:  
+    MappingTool fix-missing -b "<TDU banks dir>"
+
+, <TDU banks dir> being location of your TDU Files (e.g C:\Games\Test Drive Unlimited\Euro\Bnk).
+
 # Generating Bnk1.map from JSON file
+TODO.
+
+# Dumping Bnk1.map to JSON file
+TODO.
