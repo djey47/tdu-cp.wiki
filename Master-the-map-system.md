@@ -25,10 +25,10 @@ Your TDU directory should contain all files you want to be added with the patch.
 # Advanced use
 
 ## Dumping Bnk1.map to JSON file
-TODO.
+    FileTool jsonify -i "Bnk1.map" -s "/structures/MAP4-map.json" -o "Bnk1.map.json"
 
 ## Make a magic entry
 TODO.
 
 ## Generating Bnk1.map from JSON file back
-TODO.
+    FileTool applyjson -i "Bnk1.map.json" -s "/structures/MAP4-map.json" -o "Bnk1.map"
