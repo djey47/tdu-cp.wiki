@@ -29,6 +29,7 @@ Your TDU directory should contain all files you want to be added with the patch.
 
 ## Make a magic entry
 For each entry in the Bnk1.map.json file, you have to set values **size_bytes_1** and **size_bytes_2** to "0".
+
 As proceeding for every single entry in this huge file is cumbersome, you should always start from an already patched Bnk1.map file.
 
 ## Generating Bnk1.map from JSON file back
