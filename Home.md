@@ -1,6 +1,6 @@
 Welcome to the tdu-cp wiki!
 
-Here is how source code is managed in here: [[Project lifecycle|Projet-lifecycle]]
+Here is how source code is managed in here: [[Project lifecycle|Project-lifecycle]].
 
 You'll find here explanations on how to modify TDU files by yourself. Just follow these steps:
 
