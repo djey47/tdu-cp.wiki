@@ -1,5 +1,5 @@
 # Releases
-Apply tag on last commit from master, with name following:
+Tag is applied on last commit from master, with name following:
 
     [Patch major version]-[Category]-[Increment]
 
