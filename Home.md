@@ -2,7 +2,7 @@ Welcome to the tdu-cp wiki!
 
 Here is how source code is managed in here: [[Project lifecycle|Project-lifecycle]].
 
-You'll find here explanations on how to modify TDU files by yourself. Just follow these steps:
+You'll find below explanations on how to modify TDU files by yourself. Just follow these steps:
 
 1. [[Set up work environment properly|Setting-up-project-workspace]]
 2. [[Learn how to open and save Banks|Working-with-TDU-Banks-(BNK)]]
