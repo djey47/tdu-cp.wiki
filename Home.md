@@ -1,5 +1,7 @@
 Welcome to the tdu-cp wiki!
 
+Here is how source code is managed in here: [[Project lifecycle|Projet-lifecycle]]
+
 You'll find here explanations on how to modify TDU files by yourself. Just follow these steps:
 
 1. [[Set up work environment properly|Setting-up-project-workspace]]
@@ -8,5 +10,6 @@ You'll find here explanations on how to modify TDU files by yourself. Just follo
 4. [[Master the MAP system|Master-the-map-system]].
 
 When fixes or features are done, you may test them: [[Deploy changes to TDU|Deploy-changes-to-TDU]].
+
 
 Good luck!
