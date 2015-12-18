@@ -29,10 +29,8 @@ Linux users: you'll find scripts to help you with operations below in **scripts/
 ## Dumping Bnk1.map to JSON file
     FileTool jsonify -i "Bnk1.map" -s "/structures/MAP4-map.json" -o "Bnk1.map.json"
 
-## Make a magic entry
-For each entry in the Bnk1.map.json file, you have to set values **size_bytes_1** and **size_bytes_2** to "0".
-
-As proceeding for every single entry in this huge file is cumbersome, you should always start from an already patched Bnk1.map file.
+## Make a magic map
+    MappingTool magify -i "Bnk1.map"
 
 ## Generating Bnk1.map from JSON file back
-    FileTool applyjson -i "Bnk1.map.json" -s "/structures/MAP4-map.json" -o "Bnk1.map"
+    FileTool applyjson -m "Bnk1.map.json" -s "/structures/MAP4-map.json" -o "Bnk1.map"
