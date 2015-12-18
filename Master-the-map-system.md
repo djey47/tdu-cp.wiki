@@ -24,6 +24,8 @@ Your TDU directory should contain all files you want to be added with the patch.
 
 # Advanced use
 
+Linux users: you'll find scripts to help you with operations below in **scripts/mapping** directory. 
+
 ## Dumping Bnk1.map to JSON file
     FileTool jsonify -i "Bnk1.map" -s "/structures/MAP4-map.json" -o "Bnk1.map.json"
 
