@@ -1,5 +1,7 @@
 TDU database structure is not user friendly and modifying it might cause errors leading to game crashes. So, here is a new way to transform any database into a safier, editable state.
 
+Linux users: you'll find scripts to help you with operations below in **scripts/database** directory. 
+
 # Database conversion
 
 ## From a directory
