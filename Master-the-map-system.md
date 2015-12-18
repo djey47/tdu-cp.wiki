@@ -11,6 +11,8 @@ Good news is that a solution exists:
 
 So, an updated Bnk1.map file should always be included in a patch, unless no change on banks has been made (very rare case!).
 
+Linux users: you'll find scripts to help you with operations below in **scripts/mapping** directory. 
+
 # Updating Bnk1.map with added files
 Your TDU directory should contain all files you want to be added with the patch. Then, use MappingTool from TDUF Command Line.
 
@@ -23,8 +25,6 @@ Your TDU directory should contain all files you want to be added with the patch.
 , _TDU banks dir_ being location of your TDU Files (e.g C:\Games\Test Drive Unlimited\Euro\Bnk).
 
 # Advanced use
-
-Linux users: you'll find scripts to help you with operations below in **scripts/mapping** directory. 
 
 ## Dumping Bnk1.map to JSON file
     FileTool jsonify -i "Bnk1.map" -s "/structures/MAP4-map.json" -o "Bnk1.map.json"
