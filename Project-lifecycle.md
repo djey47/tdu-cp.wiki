@@ -16,4 +16,4 @@ Use Linux shell script:
     cd scripts/build
     ./release.sh <tag>
 
-Then, files have to be processed and packaged to work on a TDU install, so please refer to [[Release]] section for details.
+Then, files have to be processed and packaged to work on a TDU install, so please refer to [[this section|Deploy-changes-to-TDU]] for details.
