@@ -3,8 +3,8 @@
 1. Copy other resources to directory workspace/build/private/2.00A, taking TDU directory hierarchy into account.
 2. Launch packaging script:
 
-    cd scripts/build
-    ./package.sh 
+     cd scripts/build
+     ./package.sh 
 
 # Deploy to TDU install
 Extract zip file to TDU install directory.
