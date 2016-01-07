@@ -9,3 +9,9 @@ Tag is applied on last commit from master, with name following:
 * **Increment** : indicates rank of release for given category.
 
 e.g: _TDUF-2.00A-ALPHA-3_
+
+### How to make a release ?
+Use Linux shell script:
+
+    cd scripts/build
+    ./release.sh <tag>
