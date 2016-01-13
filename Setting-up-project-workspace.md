@@ -23,8 +23,8 @@ See GitHub instructions on how to fetch TDU-CP. You may use a Git client or down
 
 Your work directory will be under **tdu-cp\workspace**.
 
-## 5. Link TDU-CP with TDUF binaries (for Linux/Cygwin scripts)
-Create a symbolic link: 
+## 5. Link TDU-CP with TDUF binaries
+To use Linux/Cygwin scripts, create a symbolic link: 
 
     ln -s <tduf directory> /opt/apps/tduf
 
