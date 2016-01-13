@@ -3,7 +3,7 @@
 * A PC running Test Drive Unlimited, whose game license was acquired legally
 * TDUF Toolset @latest version, please read instructions and download [here](http://forum.turboduck.net/threads/32570-tduf-stable-07-djey-new-tools-and-modding-opportunities)
 * For now, an advanced database editor is available as a separate package for testing purposes. If interested, you will find it [here](http://forum.turboduck.net/threads/33251-tduf-alpha-10-database-editor)
-* (optional) A git client, like [[Atlassian's SourceTree|https://www.atlassian.com/software/sourcetree/overview/]] or command-line based.
+* (recommended) A git client, like [[Atlassian's SourceTree|https://www.atlassian.com/software/sourcetree/overview/]] or command-line based.
 
 # Steps
 
@@ -22,3 +22,9 @@ Desktop is a great place to start.
 See GitHub instructions on how to fetch TDU-CP. You may use a Git client or download a zip archive to your convenience. 
 
 Your work directory will be under **tdu-cp\workspace**.
+
+## 5. Link TDU-CP with TDUF binaries (for Linux/Cygwin scripts)
+Create a symbolic link: 
+
+    ln -s <tduf directory> /opt/apps/tduf
+
