@@ -2,16 +2,25 @@
 
 
 ## Applying mini-patch
+
+
+
 ### Command line 
 
-1. Start TDUF-cli.cmd
-2. Execute:
+1. TDU database must be extracted to JSON format
+2. Start TDUF-cli.cmd
+3. Execute:
 
         DatabaseTool apply-patch -j <preparedDatabaseDirectory> -p <patchFileName> 
 
 ### DatabaseEditor 
 
+1. Start TDUF-cli.cmd
+2. Load database if necessary
+3. Toolbar: **Import>TDUF patch**
+
 ### Installer
-N/A
+
+_Coming soon_
 
 ## Generating mini-patch
