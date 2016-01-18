@@ -1,4 +1,4 @@
 ## TDUF guides
 
-* [[Patching system|tools:Patching-System]]
+* [[Patching system|Tools-Patching-System]]
 
