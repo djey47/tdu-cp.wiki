@@ -8,14 +8,14 @@
 ### Command line 
 
 1. TDU database must be extracted to JSON format
-2. Start TDUF-cli.cmd
+2. Start _TDUF-cli.cmd_
 3. Execute:
 
         DatabaseTool apply-patch -j <preparedDatabaseDirectory> -p <patchFileName> 
 
 ### DatabaseEditor 
 
-1. Start TDUF-cli.cmd
+1. Start _TDUF-cli.cmd_
 2. Load database if necessary
 3. Toolbar: **Import>TDUF patch**
 
