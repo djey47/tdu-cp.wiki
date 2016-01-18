@@ -6,7 +6,14 @@
           {
               "type" : "UPDATE",
               "topic" : "CAR_PHYSICS_DATA",
-              "ref" : "63698541"              
+              "ref" : "63698541",
+              "values" : [ "63698541", .... ]              
+          },
+          {
+              "type" : "UPDATE_RES",
+              "topic" : "CAR_PHYSICS_DATA",
+              "ref" : "7856580",
+              "value" : "Zagato"              
           }
         ]
     }
@@ -23,6 +30,11 @@
 ### Specifying line to delete / move / update
 * If REF available
 * Using filter
+
+### New values
+* For resource
+* For complete entry
+* For some parts of entry
 
 ## Applying mini-patch
 
