@@ -66,7 +66,7 @@ _TODO_
 1. TDU database must be extracted to JSON format
 2. Execute:
 
-        DatabaseTool apply-patch -j <preparedDatabaseDirectory> -p <patchFileName> 
+        DatabaseTool gen-patch -j <preparedDatabaseDirectory> -p <patchFileName> -t <topic> -r <REFs> -f <fields>
 
 ### DatabaseEditor 
 
