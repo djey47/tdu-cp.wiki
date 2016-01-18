@@ -1,3 +1,5 @@
+## Introduction
+
 Welcome to the tdu-cp wiki!
 
 Here is how source code is managed in here: [[Project lifecycle|Project-lifecycle]].
@@ -15,4 +17,5 @@ Good luck!
 
 
 ## Additional tools reference
+
 [[Follow this link|Tools-reference]]
