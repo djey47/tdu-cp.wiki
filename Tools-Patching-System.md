@@ -56,6 +56,12 @@ _Coming soon_
 
 ## Generating mini-patch
 
+### From TDUPE (.tdupk)
+_TODO_
+
+### From TDUMT (.pch)
+_TODO_
+
 ### Command line 
 1. TDU database must be extracted to JSON format
 2. Execute:
