@@ -1,5 +1,17 @@
 ## Mini-patch reference
 
+### Sample file
+
+
+
+### Actions
+
+* **DELETE**
+* **MOVE**
+* **UPDATE**
+* **UPDATE_RES**
+
+
 
 ## Applying mini-patch
 
