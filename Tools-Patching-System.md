@@ -2,10 +2,11 @@
 
 ### Sample file
     {
-	"changes" : [
+        "changes" : [
           {
-              "type" : "UPDATE"
-	      "topic" : "CAR_PHYSICS_DATA"              
+              "type" : "UPDATE",
+              "topic" : "CAR_PHYSICS_DATA",
+              "ref" : "63698541"              
           }
         ]
     }
@@ -16,7 +17,12 @@
 * **DELETE**: removes an entry
 * **MOVE**: moves a line to N steps upwards or downwards
 * **UPDATE**: changes entry contents if it exists, creates it otherwise
+* **DELETE_RES**: removes a particular resource
 * **UPDATE_RES**: changes resource value if it exists, creates it otherwise.
+
+### Specifying line to delete / move / update
+* If REF available
+* Using filter
 
 ## Applying mini-patch
 
