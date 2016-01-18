@@ -1,13 +1,22 @@
 ## Mini-patch reference
 
 ### Sample file
-_TODO_
+    {
+	"changes" : [
+          {
+              "type" : "UPDATE"
+	      "topic" : "CAR_PHYSICS_DATA"              
+          }
+        ]
+    }
+
+    
 
 ### Actions
-* **DELETE**
-* **MOVE**
-* **UPDATE**
-* **UPDATE_RES**
+* **DELETE**: removes an entry
+* **MOVE**: moves a line to N steps upwards or downwards
+* **UPDATE**: changes entry contents if it exists, creates it otherwise
+* **UPDATE_RES**: changes resource value if it exists, creates it otherwise.
 
 ## Applying mini-patch
 
