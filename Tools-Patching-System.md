@@ -27,13 +27,14 @@ A mini-patch file may contain one or more change actions.
 
 ### Actions
 Described by the _type_ item:
+
+              "type" : "UPDATE"
+
 * **DELETE**: removes an entry
 * **MOVE**: moves a line to N steps upwards or downwards
 * **UPDATE**: changes entry contents if it exists, creates it otherwise
 * **DELETE_RES**: removes a particular resource
 * **UPDATE_RES**: changes resource value if it exists, creates it otherwise.
-
-              "type" : "UPDATE",
 
 ### Specifying line to delete / move / update
 Use ONE of following items, according to your case:
@@ -58,8 +59,16 @@ _^ Example above will affect single entry having 63698541 for REF._
 _^ Example above will affect any entry having 63698541 for first item AND 1000000215 for second item._
 
 ### New/updated values
-* For resource
-* For complete entry
+* For resource: Use _value_ item:
+
+
+              "value" : "Zagato"
+
+* For complete entry: Use _values_ item:
+
+
+              "values" : [ "63698541", .... ]
+
 * For some parts of entry
 
 ### Real world examples
