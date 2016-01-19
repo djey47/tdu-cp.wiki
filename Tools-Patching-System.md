@@ -35,7 +35,7 @@ A mini-patch file may contain one or more change actions.
 ### Specifying line to delete / move / update
 Use ONE of following items, according to your case:
 
-* If REF available (e.g in CAR_PHYSICS), a single line can be found using this item:
+* If REF available (e.g in CAR_PHYSICS), a single line or resource can be found using this item:
 
         "ref" : "63698541"
 _^ Example above will affect single entry having 63698541 for REF._
