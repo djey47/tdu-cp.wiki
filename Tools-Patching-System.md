@@ -1,3 +1,6 @@
+Mini-patch concept is brought by TDUF, to replace TDUMT incomplete parching system concerning database contents.
+Patch description is done via a different file format that is JSON. 
+
 ## Mini-patch reference
 
 ### Sample file
@@ -35,6 +38,9 @@
 * For resource
 * For complete entry
 * For some parts of entry
+
+### Real world examples
+_TODO_
 
 ## Applying mini-patch
 
