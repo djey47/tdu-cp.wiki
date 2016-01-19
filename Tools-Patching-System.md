@@ -33,8 +33,26 @@ A mini-patch file may contain one or more change actions.
 * **UPDATE_RES**: changes resource value if it exists, creates it otherwise.
 
 ### Specifying line to delete / move / update
-* If REF available
-* Using filter
+Use ONE of following items, according to your case:
+
+* If REF available (e.g in CAR_PHYSICS), a single line can be found using this item:
+
+        "ref" : "63698541"
+_^ Example above will affect single entry having 63698541 for REF._
+
+* Using filter, when REF is not available (e.g in CAR_RIMS), one or more entries can be found using this structure:
+
+        "filter" : [
+            {
+                "rank" : 1,
+                "value" : "63698541"
+            },
+            {
+                "rank" : 2,
+                "value" : "1000000215"
+            }
+        ]
+_^ Example above will affect any entry having 63698541 for first item AND 1000000215 for second item._
 
 ### New/updated values
 * For resource
