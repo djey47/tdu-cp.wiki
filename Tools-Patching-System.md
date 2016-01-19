@@ -36,7 +36,7 @@ A mini-patch file may contain one or more change actions.
 * If REF available
 * Using filter
 
-### New values
+### New/updated values
 * For resource
 * For complete entry
 * For some parts of entry
