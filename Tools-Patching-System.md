@@ -4,6 +4,8 @@ Patch description is done via a different file format that is JSON.
 ## Mini-patch reference
 
 ### Sample file
+A mini-patch file may contain one or more change actions.
+
     {
         "changes" : [
           {
