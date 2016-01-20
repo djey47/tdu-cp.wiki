@@ -59,17 +59,22 @@ _^ Example above will affect single entry having 63698541 for REF._
 _^ Example above will affect any entry having 63698541 for first item AND 1000000215 for second item._
 
 ### New/updated values
-* For resource: Use _value_ item:
-
+* For resource, use _value_ item:
 
               "value" : "Zagato"
 
-* For complete entry: Use _values_ item:
-
+* For complete entry, use _values_ item:
 
               "values" : [ "63698541", .... ]
 
-* For some parts of entry
+* For some parts of entry, use _partialValues_ item:
+
+        "partialValues" : [
+            {
+                "rank" : 103,
+                "value" : "105"
+            }
+        ]
 
 ### Real world examples
 _TODO_
@@ -111,4 +116,4 @@ _TODO_
 1. Toolbar: **Export>TDUF patch**
 2. Choose entries to export (none selected = all exported)
 3. Choose fields to export (none selected = all exported)
-2. Choose patch file to be creat
+4. Choose patch file to be created.
