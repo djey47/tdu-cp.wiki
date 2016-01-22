@@ -76,9 +76,6 @@ _^ Example above will affect any entry having 63698541 for first item AND 100000
             }
         ]
 
-### Real world examples
-_TODO_
-
 ## Applying mini-patch
 
 ### Command line 
