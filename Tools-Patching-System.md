@@ -113,6 +113,7 @@ When applying patch file above, contents of property file will be used to fill t
 
     - If it's a **value** item (or part of **values**, **partialValues** items), the patch can't be applied.
 
+- To watch generated values after applying patch, have a look at _effective-patch.mini.json.properties_ file.
 
 ## Applying mini-patch
 
