@@ -107,11 +107,11 @@ When applying patch file above, contents of property file will be used to fill t
 
 - When a placeholder does not have a value in property file:
 
-    - If it's an entry or resource **ref**, it will be automatically generated. It will thus create a new one.
+    - If it's a **ref** item, it will be automatically generated. It will thus create a new resource or entry
 
-    - If it's a particular placeholder (as CARID), it will be automatically generated
+    - If it's a particular placeholder (as **CARID**), it will be automatically generated
 
-    - If it's a value, the patch can't be applied.
+    - If it's a **value** item (or part of **values**, **partialValues** items), the patch can't be applied.
 
 
 ## Applying mini-patch
