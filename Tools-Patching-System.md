@@ -79,11 +79,11 @@ _^ Example above will affect any entry having 63698541 for first item AND 100000
 ### SPS: Smart Patching System
 _Available from TDUF >= 1.1.0_
 
-This feature allows you to use placeholders instead of real data in following items: ref, value, values (in partial values and filter as well).
+This feature allows you to use placeholders instead of real data in following items: **ref**, **value**, **values**.
 
-A placeholder is a convenient way to provide data without knowing exact value at the time your patch is created. That exact value can be given later in a properties file, with name matching your mini patch one.
+A placeholder is a convenient way to provide data without knowing exact value at the time your patch is created. That exact value can be given later by a properties file, with name matching your mini patch one.
 
-e.g a patch.mini.json file with placeholder,
+e.g a _patch.mini.json_ file with placeholder,
 
     {
         "changes" : [
@@ -96,7 +96,7 @@ e.g a patch.mini.json file with placeholder,
         ]
     }
 
-Corresponding property file: patch.mini.json.properties,
+Corresponding property file: _patch.mini.json.properties_,
 
     MYREF=7856580
     MYNAME=Zagato
