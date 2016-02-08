@@ -76,8 +76,8 @@ _^ Example above will affect any entry having 63698541 for first item AND 100000
             }
         ]
 
-### SPS: Smart Patching System
-_Available from TDUF >= 1.1.0_
+### Smart Patching System (SPS)
+_Available from TDUF 1.1.0_
 
 This feature allows you to use placeholders instead of real data in following items: **ref**, **value**, **values**.
 
