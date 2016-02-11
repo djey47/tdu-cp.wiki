@@ -15,6 +15,9 @@ When fixes or features are done, you may test them: [[Deploy changes to TDU|Depl
 
 Good luck!
 
+## Troubleshooting
+
+[[Common issues Q&A]]
 
 ## Additional tools reference
 
