@@ -76,6 +76,32 @@ _^ Example above will affect any entry having 63698541 for first item AND 100000
             }
         ]
 
+### UPDATE: strict mode
+**UPDATE** and **UPDATE_RES** instruction types support optional _onlyAdd_ item:
+
+* **true** means that a line will be added if asked REF does not exist yet
+* **false** (default value) acts as adding or replacing line
+
+    {
+        "changes" : [
+          {
+              "type" : "UPDATE",
+              "onlyAdd" : true,
+              "topic" : "CAR_PHYSICS_DATA",
+              "ref" : "63698541",
+              "values" : [ "63698541", .... ]              
+          },
+          {
+              "type" : "UPDATE_RES",
+              "onlyAdd" : true,
+              "topic" : "CAR_PHYSICS_DATA",
+              "ref" : "7856580",
+              "value" : "Zagato"              
+          }
+        ]
+    }
+
+
 ### Smart Patching System (SPS)
 _Available from TDUF 1.1.0_
 
