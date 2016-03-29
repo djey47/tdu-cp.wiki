@@ -76,14 +76,12 @@ _^ Example above will affect any entry having 63698541 for first item AND 100000
             }
         ]
 
-### UPDATE: strict mode
+### Strict mode
 **UPDATE** and **UPDATE_RES** instruction types support optional _onlyAdd_ item:
 
-* **true** means that a line will be added if asked REF does not exist yet
-* **false** (default value) acts as adding or replacing line
+* **true** means that a line will be added if asked REF does not exist,
+* **false** (default value) acts as adding or replacing line.
 
-    {
-        "changes" : [
           {
               "type" : "UPDATE",
               "onlyAdd" : true,
@@ -98,8 +96,6 @@ _^ Example above will affect any entry having 63698541 for first item AND 100000
               "ref" : "7856580",
               "value" : "Zagato"              
           }
-        ]
-    }
 
 
 ### Smart Patching System (SPS)
