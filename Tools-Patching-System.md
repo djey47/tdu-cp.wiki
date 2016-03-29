@@ -77,6 +77,8 @@ _^ Example above will affect any entry having 63698541 for first item AND 100000
         ]
 
 ### Strict mode
+_Available from TDUF 1.1.0_
+
 **UPDATE** and **UPDATE_RES** instruction types support optional _onlyAdd_ item:
 
 * **true** means that a line will be added if asked REF does not exist,
