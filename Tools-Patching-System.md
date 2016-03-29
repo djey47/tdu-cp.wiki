@@ -81,7 +81,7 @@ _Available from TDUF 1.1.0_
 
 **UPDATE** and **UPDATE_RES** instruction types support optional _onlyAdd_ item:
 
-* **true** means that a line will be added if asked REF does not exist,
+* **true** means that only a line will be added if asked REF does not exist,
 * **false** (default value) acts as adding or replacing line.
 
           {
