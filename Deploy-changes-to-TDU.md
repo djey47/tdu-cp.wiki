@@ -1,13 +1,13 @@
 ## Build release archive (Linux/CygWin):
-**2 Packaging scripts exist, select the most appropriate for you**
+2 Packaging scripts exist, select the most appropriate:
 
         cd scripts/build
         ./package-full.sh 
-OR
+or:
 
         ./package-update.sh 
 
-- Full package: **package-full.sh**, will create an archive to REPLACE existing TDU files.
+- Full package: **package-full.sh**, will create an archive to REPLACE existing TDU files. Please note that the script will require full files to be present under **workspace/wip/private/files** tree
 
 - Update package: **package-update.sh**, will create an archive to replace some files, to put Windows installer script and resources to UPDATE existing TDU files.
 
