@@ -1,12 +1,21 @@
 ## Build release archive (Linux/CygWin):
-**Packaging script only handles following items, for now: DB*.bnk files, Manifests, Bnk1.map.**
-
-- Copy other resources to directory **workspace/build/private/2.00A**, taking TDU directory hierarchy into account.
-- Launch packaging script:
+**2 Packaging scripts exist, select the most appropriate for you**
 
         cd scripts/build
-        ./package.sh 
+        ./package-full.sh 
+OR
+        ./package-update.sh 
 
+- Full package: **package-full.sh**, will create an archive to REPLACE existing TDU files.
+
+- Update package: **package-update.sh**, will create an archive to replace some files, adds installer and resources to UPDATE existing TDU files.
 
 ## Deploy to TDU install
-Extract zip file to TDU install directory.
+Extract 7z file from **workspace/releases" to TDU install directory. Overwrite all files. Then:
+
+- Full package: run TDU directly
+
+- Update package: run install script from Windows Explorer (**TDUCP-2.00A-install.cmd**), then run TDU.
+
+## Update package: debug install script
+Check contents of **TDUCP-install.log** file.
