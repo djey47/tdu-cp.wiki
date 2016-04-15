@@ -7,7 +7,7 @@ or:
 
         ./package-update.sh 
 
-- Full package: **package-full.sh**, will create an archive to REPLACE existing TDU files. Please note that the script will require full files to be present under **workspace/wip/private/files** tree
+- Full package: **package-full.sh**, will create an archive to REPLACE existing TDU files. Please note that the script will require full files to be manually added under **workspace/wip/private/files** tree before
 
 - Update package: **package-update.sh**, will create an archive to replace some files, to put Windows installer script and resources to UPDATE existing TDU files.
 
