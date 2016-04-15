@@ -4,6 +4,7 @@
         cd scripts/build
         ./package-full.sh 
 OR
+
         ./package-update.sh 
 
 - Full package: **package-full.sh**, will create an archive to REPLACE existing TDU files.
