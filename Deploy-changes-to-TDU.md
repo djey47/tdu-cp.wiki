@@ -9,7 +9,7 @@ OR
 
 - Full package: **package-full.sh**, will create an archive to REPLACE existing TDU files.
 
-- Update package: **package-update.sh**, will create an archive to replace some files, adds installer and resources to UPDATE existing TDU files.
+- Update package: **package-update.sh**, will create an archive to replace some files, to put Windows installer script and resources to UPDATE existing TDU files.
 
 ## Deploy to TDU install
 Extract 7z file from **workspace/releases" to TDU install directory. Overwrite all files. Then:
