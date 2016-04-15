@@ -1,4 +1,4 @@
-## Build release archive (Linux/CygWin):
+## Build release archive (Linux):
 2 Packaging scripts exist, select the most appropriate:
 
         cd scripts/build
