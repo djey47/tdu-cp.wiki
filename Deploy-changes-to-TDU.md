@@ -11,10 +11,10 @@ or:
 
 - Update package: **package-update.sh**, will create an archive to replace some files, to put Windows installer script and resources to UPDATE existing TDU files.
 
-Both of them include Patch HD settings script, allowing to change Patch HD level from OFF to HDU.
+Both of them include Patch HD settings script, allowing to change Patch HD level from OFF to HDU: **TDUCP-PATCHHD-settings.cmd**.
 
 ## Deploy to TDU install
-Extract 7z file from **workspace/releases" to TDU install directory. Overwrite all files. Then:
+Extract 7z file from **workspace/releases** to TDU install directory. Overwrite all files. Then:
 
 - Full package: run TDU directly
 
