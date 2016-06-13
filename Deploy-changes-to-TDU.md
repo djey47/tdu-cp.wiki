@@ -7,9 +7,11 @@ or:
 
         ./package-update.sh 
 
-- Full package: **package-full.sh**, will create an archive to REPLACE existing TDU files. Please note that the script will require full files to be manually added under **workspace/wip/private/files** tree before
+- Full package: **package-full.sh**, will create an archive to REPLACE existing TDU files. Please note that the script will require full files to be manually added under **workspace/wip/private/files** tree
 
 - Update package: **package-update.sh**, will create an archive to replace some files, to put Windows installer script and resources to UPDATE existing TDU files.
+
+Both of them include Patch HD settings script, allowing to change Patch HD level from OFF to HDU.
 
 ## Deploy to TDU install
 Extract 7z file from **workspace/releases" to TDU install directory. Overwrite all files. Then:
@@ -19,4 +21,4 @@ Extract 7z file from **workspace/releases" to TDU install directory. Overwrite a
 - Update package: run install script from Windows Explorer (**TDUCP-2.00A-install.cmd**), then run TDU.
 
 ## Update package: debug install script
-Check contents of **TDUCP-install.log** file.
+Check contents of **logs\TDUCP-install.log** file.
