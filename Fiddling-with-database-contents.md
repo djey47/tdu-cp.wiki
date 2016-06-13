@@ -30,3 +30,12 @@ Two ways exist:
 - With Database Editor GUI (TDUF toolset).
 
 
+# Providing patches for UPDATE version
+
+FULL TDUCP version will provide database bank files to replace an existing TDU install. However, UPDATE version is delivered with patch files only, to keep existing changes.
+These patches must be generated before each UPDATE release by running this script:
+
+    cd scripts/database
+    ./updateDiff.sh
+
+It will generate files under **database/patches/0-ALL-FullUpdate** directory, corresponding to changes between current database VS 1.66A reference.
