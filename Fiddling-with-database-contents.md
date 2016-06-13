@@ -40,4 +40,4 @@ These patches must be generated before each UPDATE release by running this scrip
 
 It will generate files under **database/patches/0-ALL-FullUpdate** directory, corresponding to changes between current database VS 1.66A reference.
 
-Notice: **PNJ.mini.json** file must not be taken into account.
+Notice: **PNJ.mini.json** file must not be taken into account, see **commands.md** file for details.
