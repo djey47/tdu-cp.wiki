@@ -13,6 +13,11 @@ So, an updated Bnk1.map file should always be included in a patch, unless no cha
 
 Linux users: you'll find scripts to help you with operations below in **scripts/mapping** directory. 
 
+# Use in packaging scripts
+
+- Running FULL packaging scripts will automatically update Bnk1.map file for you (with tools above)
+- UPDATE packaging script does not update Bnk1.map; it will be processed during install in target environment.
+
 # Updating Bnk1.map with added files
 Your TDU directory should contain all files you want to be added with the patch. Then, use MappingTool from TDUF Command Line.
 
@@ -34,3 +39,4 @@ Your TDU directory should contain all files you want to be added with the patch.
 
 ## Generating Bnk1.map from JSON file back
     FileTool applyjson -m "Bnk1.map.json" -s "/structures/MAP4-map.json" -o "Bnk1.map"
+
