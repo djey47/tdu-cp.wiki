@@ -39,3 +39,5 @@ These patches must be generated before each UPDATE release by running this scrip
     ./updateDiff.sh
 
 It will generate files under **database/patches/0-ALL-FullUpdate** directory, corresponding to changes between current database VS 1.66A reference.
+
+Notice: **PNJ.mini.json** file must not be taken into account.
