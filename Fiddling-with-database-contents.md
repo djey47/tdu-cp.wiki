@@ -2,6 +2,8 @@ TDU database structure is not user friendly and modifying it might cause errors 
 
 Linux users: you'll find scripts to help you with operations below in **scripts/database** directory. 
 
+Please note that current database and reference ones (1.66A, 1.68B) are already present in JSON format in this repository.
+
 # Database conversion
 
 ## From a directory
