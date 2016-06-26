@@ -10,7 +10,7 @@
 ## 1. Check all requirements above work correctly
 
 ## 2. Install a clean copy of your game
-Name directory accordingly, e.g TDU-CP-TEST.
+Name directory accordingly, e.g **TDU-CP-TEST**.
 
 ## 3. Make a compressed archive of this copy
 And keep it at a safe place. It will allow restoring game if anything fails.
@@ -22,6 +22,9 @@ Desktop is a great place to start.
 See GitHub instructions on how to fetch TDU-CP. You may use a Git client or download a zip archive to your convenience. 
 
 Your work directory will be under **tdu-cp\workspace**.
+
+### Add genuine TDU files
+From the clean TDU install, copy **Euro** directory to **tdu-cp\workspace\files**.
 
 ## 5. Link TDU-CP with TDUF binaries
 To use Linux/Cygwin scripts, create a symbolic link: 
