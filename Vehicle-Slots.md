@@ -1,11 +1,11 @@
 # Reference
 
 ## Unlocked slots
-| ID | REF | NAME | FILE NAME | RIMS |
-|----|-----|------|-----------|------|
-|    |     |      |           |      |
-|    |     |      |           |      |
-|    |     |      |           |      |
+
+| ID   | REF       | NAME                       | FILES          | SOUND FILES          | RIM FILES      |
+|------|-----------|----------------------------|----------------|----------------------|----------------|
+| 120  | 734237852 | ASTON MARTIN DB AR1 Zagato | DBAR1.bnk      | DBAR1_audio.bnk      | DB_AR1_F01.bnk |
+|      |           |                 |                |                      |           |
 
 ## Brand new slots
 Note about rim file names: _x_ is a number ranging from 0 to 9.
