@@ -2,10 +2,12 @@
 
 ## Unlocked slots
 
-| ID   | REF       | NAME                       | FILES          | SOUND FILES          | RIM FILES      |
-|------|-----------|----------------------------|----------------|----------------------|----------------|
-| 120  | 734237852 | ASTON MARTIN DB AR1 Zagato | DBAR1.bnk      | DBAR1_audio.bnk      | DB_AR1_F01.bnk |
-|      |           |                 |                |                      |           |
+| ID   | REF        | NAME                       | FILES          | SOUND FILES          | RIM FILES        |
+|------|------------|----------------------------|----------------|----------------------|------------------|
+| 109  | 1202238231 | ASTON MARTIN DB7 Volante   | DB7_Vol.bnk    | DB7_Vol_audio.bnk    | DB7_VOL_F_01.bnk |
+| 120  | 734237852  | ASTON MARTIN DB AR1 Zagato | DBAR1.bnk      | DBAR1_audio.bnk      | DB_AR1_F_01.bnk  |
+| 308  | 843182934  | AUDI A3 V6N                | A3_V6N.bnk     | A3_V6N_audio.bnk     | A3_V6N_F_01.bnk  |
+
 
 ## Brand new slots
 Note about rim file names: _x_ is a number ranging from 0 to 9.
