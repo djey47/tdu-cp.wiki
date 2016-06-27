@@ -14,6 +14,6 @@
 |------|-----------|---------------- |----------------|----------------------|-----------|
 | 3000 | 300000000 | Car model 3000  | TDUCP_3000.bnk | TDUCP_3000_audio.bnk | TDUCP_3000_F_0x.bnk / TDUCP_3000_R_0x.bnk |
 |      |           |                 |                |                      |           |
-| 3400 | 340000000 | Car model 3400  | TDUCP_3400.bnk | TDUCP_3400_audio.bnk |           |
+| 3400 | 340000000 | Car model 3400  | TDUCP_3400.bnk | TDUCP_3400_audio.bnk | TDUCP_3400_F_0x.bnk / TDUCP_3400_R_0x.bnk |
 
 ### Bikes (40)
