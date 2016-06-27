@@ -2,18 +2,22 @@
 
 ## Unlocked slots
 
+### Cars (28)
 | ID   | REF        | NAME                       | FILES          | SOUND FILES          | RIM FILES        |
 |------|------------|----------------------------|----------------|----------------------|------------------|
 | 109  | 1202238231 | ASTON MARTIN DB7 Volante   | DB7_Vol.bnk    | DB7_Vol_audio.bnk    | DB7_VOL_F_01.bnk |
 | 120  | 734237852  | ASTON MARTIN DB AR1 Zagato | DBAR1.bnk      | DBAR1_audio.bnk      | DB_AR1_F_01.bnk  |
 | 308  | 843182934  | AUDI A3 V6N                | A3_V6N.bnk     | A3_V6N_audio.bnk     | A3_V6N_F_01.bnk  |
 
+### Bikes (1)
+| ID   | REF        | NAME                       | FILES            | SOUND FILES            | RIM FILES        |
+|------|------------|----------------------------|------------------|------------------------|------------------|
+| 109  | 1202238231 | TRIUMPH 955I Daytona       | DAYTONA_955I.bnk | DAYTONA_955I_audio.bnk | DAYTONA_955I_F_01.bnk / DAYTONA_955I_R_01.bnk |
 
 ## Brand new slots
 Note about rim file names: _x_ is a number ranging from 0 to 9.
 
 ### Cars (400)
-
 | ID   | REF       | NAME            | FILES          | SOUND FILES          | RIM FILES |
 |------|-----------|---------------- |----------------|----------------------|-----------|
 | 3000 | 300000000 | Car model 3000  | TDUCP_3000.bnk | TDUCP_3000_audio.bnk | TDUCP_3000_F_0x.bnk / TDUCP_3000_R_0x.bnk |
@@ -21,7 +25,6 @@ Note about rim file names: _x_ is a number ranging from 0 to 9.
 | 3400 | 340000000 | Car model 3400  | TDUCP_3400.bnk | TDUCP_3400_audio.bnk | TDUCP_3400_F_0x.bnk / TDUCP_3400_R_0x.bnk |
 
 ### Bikes (40)
-
 | ID   | REF       | NAME            | FILES          | SOUND FILES          | RIM FILES |
 |------|-----------|---------------- |----------------|----------------------|-----------|
 | 4000 | 400000000 | Bike model 4000 | TDUCP_4000.bnk | TDUCP_4000_audio.bnk | TDUCP_4000_F_0x.bnk / TDUCP_4000_R_0x.bnk |
