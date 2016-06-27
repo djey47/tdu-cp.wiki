@@ -30,3 +30,6 @@ Note about rim file names: _x_ is a number ranging from 0 to 9.
 | 4000 | 400000000 | Bike model 4000 | TDUCP_4000.bnk | TDUCP_4000_audio.bnk | TDUCP_4000_F_0x.bnk / TDUCP_4000_R_0x.bnk |
 |      |           |                 |                |                      |           |
 | 4040 | 404000000 | Bike model 4040  | TDUCP_4040.bnk | TDUCP_4040_audio.bnk | TDUCP_4040_F_0x.bnk / TDUCP_4040_R_0x.bnk |
+
+# Usage
+
