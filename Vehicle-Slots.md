@@ -46,7 +46,7 @@ Check above tables to determine file names to be used; copy and rename mod files
 * HUD: FILE.bnk in **Euro/Bnk/FrontEnd/HiRes/Gauges**
 
 ### Notes about rims
-* If only one rim file provided for the mod, be sure to replace rear file name as well
-* You may enable more rims for the slot by changing rim number in the file name (e.g FILE_F_02.bnk), and be sure to [[enable additional rim options|TDUF-Rims-Handling]] in database!
+* If only one rim file provided for the mod (same rim model for front and rear), be sure to replace rear file name as well
+* You may enable more rims for the slot by setting rim number in the file name (e.g FILE_F_02.bnk), and be sure to [[enable additional rim options|TDUF-Rims-Handling]] in database!
 
  
