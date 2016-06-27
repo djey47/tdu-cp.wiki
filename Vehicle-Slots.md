@@ -5,19 +5,19 @@
 ### Cars (28)
 | ID   | REF        | NAME                       | FILES          | HUD FILES            | SOUND FILES          | RIM FILES          |
 |------|------------|----------------------------|----------------|----------------------|----------------------|--------------------|
-| 109  | 1202238231 | ASTON MARTIN DB7 Volante   | DB7_Vol.bnk    | DB7_Vol_audio.bnk    | DB7_VOL_F_01.bnk   |
-| 120  | 734237852  | ASTON MARTIN DB AR1 Zagato | DBAR1.bnk      | DBAR1_audio.bnk      | DB_AR1_F_01.bnk    |
-| 255  | 1074527109 | BRABUS S 6.1               | B61S.bnk       | B61S_audio.bnk       | BRAB6_F_01.bnk     |
-| 256  | 604354597  | BRABUS S 5.5               | B55S.bnk       | B55S_audio.bnk       | BRAB5_F_01.bnk     |
-| 307  | 1190174404 | CADILLAC Sixteen           | Sixteen.bnk    | Sixteen_audio.bnk    | Sixteen_V_F_01.bnk |
-| 308  | 843182934  | AUDI A3 V6N                | A3_V6N.bnk     | A3_V6N_audio.bnk     | A3_V6N_F_01.bnk    |
-| 311  | 1289993715 | AUDI A4 Touring Car        | A4_DTM.bnk     | A4_DTM_audio.bnk     | A4_DTM_F_01.bnk    |
+| 109  | 1202238231 | ASTON MARTIN DB7 Volante   | DB7_Vol.bnk    | DB7_Vol.bnk          | DB7_Vol_audio.bnk    | DB7_VOL_F_01.bnk   |
+| 120  | 734237852  | ASTON MARTIN DB AR1 Zagato | DBAR1.bnk      | DBAR1.bnk            | DBAR1_audio.bnk      | DB_AR1_F_01.bnk    |
+| 255  | 1074527109 | BRABUS S 6.1               | B61S.bnk       | B61S.bnk             | B61S_audio.bnk       | BRAB6_F_01.bnk     |
+| 256  | 604354597  | BRABUS S 5.5               | B55S.bnk       | B55S.bnk             | B55S_audio.bnk       | BRAB5_F_01.bnk     |
+| 307  | 1190174404 | CADILLAC Sixteen           | Sixteen.bnk    | Sixteen.bnk          | Sixteen_audio.bnk    | Sixteen_V_F_01.bnk |
+| 308  | 843182934  | AUDI A3 V6N                | A3_V6N.bnk     | A3_V6N.bnk           | A3_V6N_audio.bnk     | A3_V6N_F_01.bnk    |
+| 311  | 1289993715 | AUDI A4 Touring Car        | A4_DTM.bnk     | A4_TC.bnk            | A4_DTM_audio.bnk     | A4_DTM_F_01.bnk    |
 
 
 ### Bikes (1)
-| ID   | REF        | NAME                       | FILES            | SOUND FILES            | RIM FILES        |
-|------|------------|----------------------------|------------------|------------------------|------------------|
-| 1509 | 1208897332 | TRIUMPH 955I Daytona       | DAYTONA_955I.bnk | DAYTONA_955I_audio.bnk | DAYTONA_955I_F_01.bnk / DAYTONA_955I_R_01.bnk |
+| ID   | REF        | NAME                       | FILES            | HUD FILES              | SOUND FILES            | RIM FILES        |
+|------|------------|----------------------------|------------------|------------------------|------------------------|------------------|
+| 1509 | 1208897332 | TRIUMPH 955I Daytona       | DAYTONA_955I.bnk | DAYTONA_955I.bnk       | DAYTONA_955I_audio.bnk | DAYTONA_955I_F_01.bnk / DAYTONA_955I_R_01.bnk |
 
 ## Brand new slots
 Note about rim file names: _x_ is a number ranging from 0 to 9.
