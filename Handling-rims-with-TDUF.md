@@ -4,7 +4,7 @@ But to make it simpler, by default a single rim option is enabled per vehicle. B
 
 Please note that rim options are useful in car dealers and for non-classic cars (G-class). On the other hand, motorbike dealers don't support this feature either.
 
-# Adding rim option
+## Adding rim option
 1. **Load** game database with TDUF Database Editor
 2. Go to the TDUCP vehicle slot
 3. Switch to **Wheels** tab
@@ -14,7 +14,7 @@ Please note that rim options are useful in car dealers and for non-classic cars 
 7. Double click new entry in **Available rims** to start with customizing it
 8. **Save**, and you're done!
 
-# Removing rim option
+## Removing rim option
 1. **Load** game database with TDUF Database Editor
 2. Go to the TDUCP vehicle slot
 3. Switch to **Wheels** tab
