@@ -15,6 +15,7 @@
 | 307  | 1190174404 | CADILLAC Sixteen           | Sixteen.bnk    | Sixteen.bnk          | Sixteen_audio.bnk    | Sixteen_V_F_01.bnk |
 | 308  | 843182934  | AUDI A3 V6N                | A3_V6N.bnk     | A3_V6N.bnk           | A3_V6N_audio.bnk     | A3_V6N_F_01.bnk    |
 | 311  | 1289993715 | AUDI A4 Touring Car        | A4_DTM.bnk     | A4_TC.bnk            | A4_DTM_audio.bnk     | A4_DTM_F_01.bnk    |
+| 320  | 1244127953 | DINO 246 GTS               | 246_Dino_GTS.bnk | 246_GTS.bnk        | 246_Dino_GTS_audio.bnk | 246_GTS_F_01.bnk    |
 
 
 ### Bikes (1)
