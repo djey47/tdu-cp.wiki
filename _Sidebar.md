@@ -1,2 +1,2 @@
 ### TDUCP for end users
-[[Q&A|Common-issues-Q%26A]]
+[[Q&A|Common-issues-Q&A]]
