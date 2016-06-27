@@ -10,6 +10,7 @@
 | 248  | 1238267235 | MAZDA MX-5 Roadster        | MX5.bnk        | MX5.bnk              | MX5_audio.bnk        | MX5_F_01.bnk, MX5_1_01.bnk |
 | 255  | 1074527109 | BRABUS S 6.1               | B61S.bnk       | B61S.bnk             | B61S_audio.bnk       | BRAB6_F_01.bnk     |
 | 256  | 604354597  | BRABUS S 5.5               | B55S.bnk       | B55S.bnk             | B55S_audio.bnk       | BRAB5_F_01.bnk     |
+| 265  | 619586695  | CHEVROLET Corvette C6 SNG  | C6_SNG.bnk     | C6_SNG.bnk           | C6_SNG_audio.bnk       | C6_SNG_F_01.bnk    |
 | 307  | 1190174404 | CADILLAC Sixteen           | Sixteen.bnk    | Sixteen.bnk          | Sixteen_audio.bnk    | Sixteen_V_F_01.bnk |
 | 308  | 843182934  | AUDI A3 V6N                | A3_V6N.bnk     | A3_V6N.bnk           | A3_V6N_audio.bnk     | A3_V6N_F_01.bnk    |
 | 311  | 1289993715 | AUDI A4 Touring Car        | A4_DTM.bnk     | A4_TC.bnk            | A4_DTM_audio.bnk     | A4_DTM_F_01.bnk    |
