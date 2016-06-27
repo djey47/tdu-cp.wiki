@@ -2,7 +2,7 @@ This section deals with using advanced tools to modify TDU files and database.
 
 ## TDUF guides
 
-* [[Patching system|Tools-Patching-System]]
+* [[Patching system|TDUF-Patching-System]]
 * [[Rims handling|TDUF-Rims-Handling]]
 
 ## TDUMT documentation
