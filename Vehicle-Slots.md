@@ -12,7 +12,7 @@
 ### Bikes (1)
 | ID   | REF        | NAME                       | FILES            | SOUND FILES            | RIM FILES        |
 |------|------------|----------------------------|------------------|------------------------|------------------|
-| 109  | 1202238231 | TRIUMPH 955I Daytona       | DAYTONA_955I.bnk | DAYTONA_955I_audio.bnk | DAYTONA_955I_F_01.bnk / DAYTONA_955I_R_01.bnk |
+| 1509 | 1208897332 | TRIUMPH 955I Daytona       | DAYTONA_955I.bnk | DAYTONA_955I_audio.bnk | DAYTONA_955I_F_01.bnk / DAYTONA_955I_R_01.bnk |
 
 ## Brand new slots
 Note about rim file names: _x_ is a number ranging from 0 to 9.
