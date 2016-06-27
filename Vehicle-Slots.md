@@ -7,6 +7,7 @@
 |------|------------|----------------------------|----------------|----------------------|----------------------|--------------------|
 | 109  | 1202238231 | ASTON MARTIN DB7 Volante   | DB7_Vol.bnk    | DB7_Vol.bnk          | DB7_Vol_audio.bnk    | DB7_VOL_F_01.bnk   |
 | 120  | 734237852  | ASTON MARTIN DB AR1 Zagato | DBAR1.bnk      | DBAR1.bnk            | DBAR1_audio.bnk      | DB_AR1_F_01.bnk    |
+| 248  | 1238267235 | MAZDA MX-5 Roadster        | MX5.bnk        | MX5.bnk              | MX5_audio.bnk        | MX5_F_01.bnk, MX5_1_01.bnk |
 | 255  | 1074527109 | BRABUS S 6.1               | B61S.bnk       | B61S.bnk             | B61S_audio.bnk       | BRAB6_F_01.bnk     |
 | 256  | 604354597  | BRABUS S 5.5               | B55S.bnk       | B55S.bnk             | B55S_audio.bnk       | BRAB5_F_01.bnk     |
 | 307  | 1190174404 | CADILLAC Sixteen           | Sixteen.bnk    | Sixteen.bnk          | Sixteen_audio.bnk    | Sixteen_V_F_01.bnk |
