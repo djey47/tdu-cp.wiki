@@ -6,8 +6,3 @@ Interesting thread on the subject: http://forum.turboduck.net/threads/33574-tdu-
 
 # TDUCP issues
 
-## How to put a modded vehicle onto a TDUCP slot?
-
-### Unlocked slot
-
-### New slots
