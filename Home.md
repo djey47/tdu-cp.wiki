@@ -14,11 +14,3 @@ You'll find below explanations on how to modify TDU files by yourself. Just foll
 When fixes or features are done, you may test them: [[Deploy changes to TDU|Deploy-changes-to-TDU]].
 
 Good luck!
-
-## Troubleshooting
-
-[[Common issues Q&A]]
-
-## Additional tools reference
-
-[[Follow this link|Tools-reference]]
