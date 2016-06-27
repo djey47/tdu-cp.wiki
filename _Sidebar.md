@@ -1,4 +1,5 @@
 ### TDUCP for end users
-* [[Q&A|Common-issues-Q&A]]
+* [[Installing|Installing-TDUCP]]
 * [[Vehicle slots|Vehicle-Slots]]
 * [[Tools reference|Tools-Reference]]
+* [[Q&A|Common-issues-Q&A]]
