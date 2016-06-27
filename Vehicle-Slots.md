@@ -41,7 +41,7 @@ Note about rim file names: _x_ is a number ranging from 0 to 9.
 Check above tables to determine file names to be used; copy and rename mod files accordingly:
 
 * 3D: FILE.bnk (exterior), FILE_I.bnk (interior) in **Euro/Bnk/Vehicules**
-* 3D Rims: FILE_F_01.bnk (front) / FILE_R_01.bnk (rear) in **Euro/Bnk/Vehicules/Rim/Default**
+* 3D Rims: FILE_F_01.bnk (front), FILE_R_01.bnk (rear) in **Euro/Bnk/Vehicules/Rim/Default**
 * Sound: FILE_audio.bnk in **Euro/Bnk/Sound/Vehicules**
 * HUD: FILE.bnk in **Euro/Bnk/FrontEnd/HiRes/Gauges**
 
