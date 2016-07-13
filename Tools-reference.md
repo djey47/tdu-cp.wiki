@@ -6,10 +6,14 @@ This section deals with using advanced tools to modify TDU files and database.
 * [[Distribute vehicle mods with new Installer Kit|TDUF-Installer-Kit]]
 * [[Handle rim options|TDUF-Rims-Handling]]
 * [[Locate vehicles in dealers|TDUF-Locating-Vehicles]]
-* [[Customize cameras|TDUF-Customizing-Cameras]]
+
 
 ### Advanced
+* [[Tutorials: Customize cameras|TDUF-Customizing-Cameras]]
+* [[Tutorials: Reverse-engineer TDU files|TDUF-Reverse-Engineering-Files]]
+* [[File structure reference|TDUF-File-Structure]]
 * [[Patching system reference|TDUF-Patching-System]]
+
 
 ## TDUMT documentation
 _TODO_
