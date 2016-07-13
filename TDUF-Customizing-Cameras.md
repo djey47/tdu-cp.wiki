@@ -38,3 +38,10 @@ Genuine are all camera sets ranging from #1 to #10000. TDU with Megapack gets 14
 
 1. If success, the in-game cameras.bin file will get new cameras sets available (ranging from 1 + BASE to 10000 + BASE ), feel free to link them to existing vehicle slots in CarPhysicsData topic from TDU database (using TDUMT, Installer files, TDUPE....).
 1. That's all!
+
+## C. Re-use a view from a set to another
+Given #id of source and target cameras + view type, you will be able to replace view in target camera by the one in source.
+_TODO_
+
+## D. Customize view settings
+_Feature not planned yet_
