@@ -18,7 +18,7 @@ Given its #id, you can create a brand new camera set from it.
  
         CameraTool copy-set -i "path to clean cameras.bin" -o "path to game\Euro\Bnk\Database\cameras.bin" -s ID1 -t ID2
 
-1. If success, the game cameras.bin file will get a new camera set available, feel free to link it to an existing vehicle slot in CarPhysicsData topic from TDU database (using TDUMT, Installer files, TDUPE....).
+1. If success, the in-game cameras.bin file will get a new camera set available, feel free to link it to an existing vehicle slot in CarPhysicsData topic from TDU database (using TDUMT, Installer files, TDUPE....).
 1. That's all!
 
 ## B. Duplicate all genuine camera sets
@@ -36,5 +36,5 @@ Genuine are all camera sets ranging from #1 to #10000. TDU with Megapack gets 14
 
         CameraTool copy-all-sets -i "path to clean cameras.bin" -o "path to game\Euro\Bnk\Database\cameras.bin" -t BASE
 
-1. If success, the new cameras.bin file will make new cameras set available (ranging from 1 + BASE to 10000 + BASE ), feel free to link them to existing vehicle slots in CarPhysicsData topic from TDU database (using TDUMT, Installer files, TDUPE....).
+1. If success, the in-game cameras.bin file will get new cameras sets available (ranging from 1 + BASE to 10000 + BASE ), feel free to link them to existing vehicle slots in CarPhysicsData topic from TDU database (using TDUMT, Installer files, TDUPE....).
 1. That's all!
