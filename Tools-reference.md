@@ -1,4 +1,4 @@
-This section deals with using advanced tools to modify TDU files and database.
+This section deals with using modding tools to modify TDU files and database.
 
 ## TDUF guides
 
