@@ -29,11 +29,11 @@ Explanation:
 
 Make sure the new file has been created (**Sector-0-2-0-6-A.json** in current example), else an error report will be written to console.
 
-1. To open this newly created file, use any JSON editor (currently recommending http://jsoneditoronline.org/ )
-1. Here are displayed contents: 
+- To open this newly created file, use any JSON editor (currently recommending http://jsoneditoronline.org/ )
+- Here are displayed contents: 
 
 ![](https://github.com/djey47/tdu-cp/raw/master/resources/wiki/editor_pmi.PNG)
 
-1. That's all for this first tutorial!
+- That's all for this first tutorial!
 
 ### 2. EDITING EXISTING FILE
