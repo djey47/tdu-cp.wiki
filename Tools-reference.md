@@ -11,7 +11,7 @@ This section deals with using modding tools to modify TDU files and database.
 ### Advanced
 * [[Tutorials: Customize cameras|TDUF-Customizing-Cameras]]
 * [[Tutorials: Reverse-engineer TDU files|TDUF-Reverse-Engineering-Files]]
-* [[File structure reference|TDUF-File-Structure]]
+* [[File structure reference|TDUF-File-Structure-Reference]]
 * [[Patching system reference|TDUF-Patching-System]]
 
 
