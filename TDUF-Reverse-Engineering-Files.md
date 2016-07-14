@@ -46,9 +46,8 @@ _As you're about to start reading this tutorial, I assume you already get genera
 
 1. Start your favorite JSON Editor, if you don't have one just head to http://jsoneditoronline.org/
 1. From editor, open generated file (or paste contents into area at left-hand side:
-
 ![](https://github.com/djey47/tdu-cp/raw/master/resources/wiki/editor_pmi.PNG)
- 
+
 1. Synchronize contents with editor: click on => (left-to-right arrow) to get a more comfortable view on JSON contents
 1. From the area at right-hand side, following changes are available:
     - Changing field value, that is right-hand part of entry (_name : value_)
@@ -61,3 +60,20 @@ Important notes:
 - Don't even try to change values of fields typed UNKNOWN in structure (bytes written as Base64-encoding)!
 
 Now time to save to TDU file ! See next tutorial for this.
+
+### 3. SAVING EXISTING FILE
+This part will deal with saving modified JSON file with latest changes then exporting it back to a TDU file.
+1. From JSON editor, save current file to disk, or use <= (right-to-left) arrow to transfer data to left-hand area and copy it to a new file.
+2. Back to TDUF CLI (finally) run following command:
+
+    FileTool applyjson -i "C:\Users\Bill\Desktop\Sector-0-2-0-6-A.json" -s "C:\Users\Bill\Desktop\PMI-map.json" -o "C:\Users\Bill\Desktop\Sector-0-2-0-6-A.pmi"
+
+Explanation:
+
+    FileTool applyjson -i "pathToModifiedFile" -s "pathToStructureFile" -o "pathToTDUFile"
+
+- Make sure the new file has been created (**Sector-0-2-0-6-A.pmi** in current example), else an report error will be written to console.
+- Et voila!
+
+### 4. ADVANCED: ADD SUPPORT FOR NEW FILE
+_TODO_
