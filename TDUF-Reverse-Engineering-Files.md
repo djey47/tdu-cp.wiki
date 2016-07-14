@@ -32,7 +32,7 @@ Make sure the new file has been created (**Sector-0-2-0-6-A.json** in current ex
 1. To open this newly created file, use any JSON editor (currently recommending http://jsoneditoronline.org/ )
 1. Here are displayed contents: 
 
-![](http://forum.turboduck.net/attachment.php?attachmentid=22455&d=1422537298)
+![](https://github.com/djey47/tdu-cp/raw/master/resources/wiki/editor_pmi.PNG)
 
 1. That's all for this first tutorial!
 
