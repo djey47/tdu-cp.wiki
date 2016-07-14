@@ -102,7 +102,7 @@ e.g
 
     ?itemList[5].speed?
 
-will reference **speed **field, repeated under **itemList** field, at rank 6 (as first item is always at rank 0).
+will reference **speed** field, repeated under **itemList** field, at rank 6 (as first item is always at rank 0).
 
 - Also, it is possible to reference a repeated field with the same rank without giving the full name:
 
