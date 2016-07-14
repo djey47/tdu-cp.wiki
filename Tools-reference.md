@@ -6,6 +6,7 @@ This section deals with using modding tools to modify TDU files and database.
 * [[Distribute vehicle mods with new Installer Kit|TDUF-Installer-Kit]]
 * [[Handle rim options|TDUF-Rims-Handling]]
 * [[Locate vehicles in dealers|TDUF-Locating-Vehicles]]
+* [[Adjust engine behaviour with BTRQ Editor (externa link)|http://forum.turboduck.net/threads/32963-btrq-editor-v04-adjust-the-performance-curves-of-car-engines]]
 
 
 ### Advanced
