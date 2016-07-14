@@ -31,6 +31,9 @@ Make sure the new file has been created (**Sector-0-2-0-6-A.json** in current ex
 
 1. To open this newly created file, use any JSON editor (currently recommending http://jsoneditoronline.org/ )
 1. Here are displayed contents: 
-1. That's all for this first tutorial
+
+![](http://forum.turboduck.net/attachment.php?attachmentid=22455&d=1422537298)
+
+1. That's all for this first tutorial!
 
 ### 2. EDITING EXISTING FILE
