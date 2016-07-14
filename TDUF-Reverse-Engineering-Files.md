@@ -63,8 +63,9 @@ Now time to save to TDU file ! See next tutorial for this.
 
 ### 3. SAVING EXISTING FILE
 This part will deal with saving modified JSON file with latest changes then exporting it back to a TDU file.
+
 1. From JSON editor, save current file to disk, or use <= (right-to-left) arrow to transfer data to left-hand area and copy it to a new file.
-2. Back to TDUF CLI (finally) run following command:
+1. Back to TDUF CLI (finally) run following command:
 
     FileTool applyjson -i "C:\Users\Bill\Desktop\Sector-0-2-0-6-A.json" -s "C:\Users\Bill\Desktop\PMI-map.json" -o "C:\Users\Bill\Desktop\Sector-0-2-0-6-A.pmi"
 
