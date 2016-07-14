@@ -1,5 +1,4 @@
 ## PRE-REQUISITES
-
 - Installed TDUF Toolset
 - Web browser (easy!)
 - Hex Editor software your are comfortable with (optional, but recommended)
@@ -7,6 +6,12 @@
 - Free time (a bunch)
 - Fierceness!
 - That's all for now 
+
+## TDUF'S FILETOOL INSTRUCTIONS
+- **applyjson**: writes a json back to TDU file.
+- **decrypt**: make XTEA encrypted TDU file readable again.
+- **encrypt**: transform file contents with XTEA algorithm - used by some (db, btrq, playersave...).
+- **jsonify**: converts a supported TDU file to JSON file, allowing it to be edited.
 
 ## TUTORIALS
 If you'd need to remember only one thing: you don't have to know the complete structure of a file to begin playing with it. Favor baby steps! 
@@ -37,3 +42,22 @@ Make sure the new file has been created (**Sector-0-2-0-6-A.json** in current ex
 - That's all for this first tutorial!
 
 ### 2. EDITING EXISTING FILE
+_As you're about to start reading this tutorial, I assume you already get generated files **xxxxxxx.json** from TDU files (as explained in previous tutorial)._
+
+1. Start your favorite JSON Editor, if you don't have one just head to http://jsoneditoronline.org/
+1. From editor, open generated file (or paste contents into area at left-hand side:
+
+![](https://github.com/djey47/tdu-cp/raw/master/resources/wiki/editor_pmi.PNG)
+ 
+1. Synchronize contents with editor: click on => (left-to-right arrow) to get a more comfortable view on JSON contents
+1. From the area at right-hand side, following changes are available:
+    - Changing field value, that is right-hand part of entry (_name : value_)
+    - Adding one or more fields - use with caution as it may cause issues when saving back to TDU file !
+    - Deleting one or more fields - same remark!
+    - Reordering fields, though new order will be lost upon next JSON import
+
+Important notes:
+- I don't recommend changing field names (left part of entry) as it will desynchronize current file with structure; if you really need this, make sure you have changed field name in structure as well!
+- Don't even try to change values of fields typed UNKNOWN in structure (bytes written as Base64-encoding)!
+
+Now time to save to TDU file ! See next tutorial for this.
