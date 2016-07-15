@@ -5,9 +5,11 @@
 ### Cars (28)
 | ID   | REF        | NAME                       | FILES          | HUD FILES            | SOUND FILES          | RIM FILES          |
 |------|------------|----------------------------|----------------|----------------------|----------------------|--------------------|
+| 102  | 606298799 | AC 427                      | AC_427.bnk     | AC_427.bnk           | AC_427_audio.bnk     | AC_427_F_01.bnk    |
 | 109  | 1202238231 | ASTON MARTIN DB7 Volante   | DB7_Vol.bnk    | DB7_Vol.bnk          | DB7_Vol_audio.bnk    | DB7_VOL_F_01.bnk   |
 | 120  | 734237852  | ASTON MARTIN DB AR1 Zagato | DBAR1.bnk      | DBAR1.bnk            | DBAR1_audio.bnk      | DB_AR1_F_01.bnk    |
-| 122  | 1204318124 | CHRYSLER Crossfire SRT6 Pm | SRT6_RstP.bnk  | SRT6_RstP.bnk        | SRT6_RstP_audio.bnk      | SRT6_RstP_F_01.bnk |
+| 122  | 1204318124 | CHRYSLER Crossfire SRT6 Pm | SRT6_RstP.bnk  | SRT6_RstP.bnk        | SRT6_RstP_audio.bnk  | SRT6_RstP_F_01.bnk |
+| 201  | 1186047058 | JAGUAR XKR Convertible     | XKR_Conv.bnk   | XKR_Conv.bnk         | XKR_Conv_audio.bnk   | XKR_Conv_U_F_01.bnk |
 | 248  | 1238267235 | MAZDA MX-5 Roadster        | MX5.bnk        | MX5.bnk              | MX5_audio.bnk        | MX5_F_01.bnk, MX5_1_01.bnk |
 | 251  | 1108350118 | HENNESSEY Viper SRT10 Venom 650R | Viper_VP1.bnk        | Viper_VP1.bnk              | Viper_VP1_audio.bnk | Viper_VP1_F_01.bnk |
 | 252  | 1108350119 | HENNESSEY Viper SRT10 Venom 800 TT | Viper_VP2.bnk        | Viper_VP2.bnk              | Viper_VP2_audio.bnk | Viper_VP2_F_01.bnk |
@@ -20,6 +22,8 @@
 | 308  | 843182934  | AUDI A3 V6N                | A3_V6N.bnk     | A3_V6N.bnk           | A3_V6N_audio.bnk     | A3_V6N_F_01.bnk     |
 | 311  | 1289993715 | AUDI A4 Touring Car        | A4_DTM.bnk     | A4_TC.bnk            | A4_DTM_audio.bnk     | A4_DTM_F_01.bnk     |
 | 320  | 1244127953 | DINO 246 GTS               | 246_Dino_GTS.bnk | 246_GTS.bnk        | 246_Dino_GTS_audio.bnk | 246_GTS_F_01.bnk    |
+| 327  | 700912892  | LEXUS IS-F                 | IS_F.bnk         | IS_F.bnk           | IS_F_audio.bnk         | IS_F_F_01.bnk       |
+| 1010 | 921827346  | LAMBORGHINI Diablo GT 1999 | Diablo_GT.bnk    | Diablo_GT.bnk      | Diablo_GT_audio.bnk        | Diablo_GT_F_01.bnk  |
 | 1022 | 698399392  | FERRARI F40 Prime          | F40_P.bnk        | F40_P.bnk          | F40_P_audio.bnk        | F40_P_F_01.bnk      |
 
 
