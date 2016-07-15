@@ -73,6 +73,6 @@ Check above tables to determine file names to be used; copy and rename mod files
 
 
 ## TDUF Installer
-
+Another way of installing mods onto new slots is TDUF Installer (to be released).
 
  
