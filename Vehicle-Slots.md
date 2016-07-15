@@ -10,21 +10,29 @@
 | 120  | 734237852  | ASTON MARTIN DB AR1 Zagato | DBAR1.bnk      | DBAR1.bnk            | DBAR1_audio.bnk      | DB_AR1_F_01.bnk    |
 | 122  | 1204318124 | CHRYSLER Crossfire SRT6 Pm | SRT6_RstP.bnk  | SRT6_RstP.bnk        | SRT6_RstP_audio.bnk  | SRT6_RstP_F_01.bnk |
 | 201  | 1186047058 | JAGUAR XKR Convertible     | XKR_Conv.bnk   | XKR_Conv.bnk         | XKR_Conv_audio.bnk   | XKR_Conv_U_F_01.bnk |
+| 230  | 699572006  | MAZDA RX8 Coupe            | RX8_Cpe.bnk    | RX8.bnk              | RX8_Cpe_audio.bnk    | RX8_Cpe_F_01.bnk, RX8_1_F_01.bnk |
 | 248  | 1238267235 | MAZDA MX-5 Roadster        | MX5.bnk        | MX5.bnk              | MX5_audio.bnk        | MX5_F_01.bnk, MX5_1_01.bnk |
 | 251  | 1108350118 | HENNESSEY Viper SRT10 Venom 650R | Viper_VP1.bnk        | Viper_VP1.bnk              | Viper_VP1_audio.bnk | Viper_VP1_F_01.bnk |
 | 252  | 1108350119 | HENNESSEY Viper SRT10 Venom 800 TT | Viper_VP2.bnk        | Viper_VP2.bnk              | Viper_VP2_audio.bnk | Viper_VP2_F_01.bnk |
 | 253  | 1108350120 | HENNESSEY Viper SRT10 Venom 1000 TT | Viper_VP3.bnk        | Viper_VP3.bnk              | Viper_VP3_audio.bnk | Viper_VP3_F_01.bnk |
-| 255  | 1074527109 | BRABUS S 6.1               | B61S.bnk       | B61S.bnk             | B61S_audio.bnk       | BRAB6_F_01.bnk     |
-| 256  | 604354597  | BRABUS S 5.5               | B55S.bnk       | B55S.bnk             | B55S_audio.bnk       | BRAB5_F_01.bnk     |
-| 265  | 619586695  | CHEVROLET Corvette C6 SNG  | C6_SNG.bnk     | C6_SNG.bnk           | C6_SNG_audio.bnk       | C6_SNG_F_01.bnk    |
+| 255  | 1074527109 | BRABUS S 6.1               | B61S.bnk       | B61S.bnk             | B61S_audio.bnk         | BRAB6_F_01.bnk      |
+| 256  | 604354597  | BRABUS S 5.5               | B55S.bnk       | B55S.bnk             | B55S_audio.bnk         | BRAB5_F_01.bnk      |
+| 265  | 619586695  | CHEVROLET Corvette C6 SNG  | C6_SNG.bnk     | C6_SNG.bnk           | C6_SNG_audio.bnk       | C6_SNG_F_01.bnk     |
+| 273  | 1291823209 | WIESMANN GT                | Wies_GT.bnk    | Wies_GT.bnk          | Wies_GT_audio.bnk      | Wies_GT_F_01.bnk, Wies_GT_F_02.bnk |
 | 299  | 1193140602 | FERRARI 308 GTB Quattrovalvole | 308_GTB_QV.bnk     | 308_GTB_U.bnk           | 308_GTB_QV_audio.bnk       | 308_GTB_QV_U_F_01.bnk |
-| 307  | 1190174404 | CADILLAC Sixteen           | Sixteen.bnk    | Sixteen.bnk          | Sixteen_audio.bnk    | Sixteen_V_F_01.bnk |
-| 308  | 843182934  | AUDI A3 V6N                | A3_V6N.bnk     | A3_V6N.bnk           | A3_V6N_audio.bnk     | A3_V6N_F_01.bnk     |
-| 311  | 1289993715 | AUDI A4 Touring Car        | A4_DTM.bnk     | A4_TC.bnk            | A4_DTM_audio.bnk     | A4_DTM_F_01.bnk     |
+| 307  | 1190174404 | CADILLAC Sixteen           | Sixteen.bnk      | Sixteen.bnk        | Sixteen_audio.bnk      | Sixteen_V_F_01.bnk  |
+| 308  | 843182934  | AUDI A3 V6N                | A3_V6N.bnk       | A3_V6N.bnk         | A3_V6N_audio.bnk       | A3_V6N_F_01.bnk     |
+| 309  | 1244034708 | PONTIAC Solstice           | Solstice.bnk     | Solstice.bnk       | Solstice_audio.bnk     | SOLSTICE_F_01.bnk   |
+| 310  | 1237390819 | NISSAN 350 Z Roadster      | 350Z_Rst.bnk     | 350Z_Rst.bnk       | 350Z_Rst_audio.bnk     | 350Z_Rst_F_01.bnk   |
+| 311  | 1289993715 | AUDI A4 Touring Car        | A4_DTM.bnk       | A4_TC.bnk          | A4_DTM_audio.bnk       | A4_DTM_F_01.bnk     |
+| 312  | 631585756  | CHEVROLET Corvette 63      | Corv_63.bnk      | Corv_63.bnk        | Corv_63_audio.bnk      | C63_1_F_01.bnk      |
 | 320  | 1244127953 | DINO 246 GTS               | 246_Dino_GTS.bnk | 246_GTS.bnk        | 246_Dino_GTS_audio.bnk | 246_GTS_F_01.bnk    |
+| 323  | 1197985552 | CHEVROLET Cobalt SS        | Cobalt_SS.bnk    | Cobalt.bnk         | Cobalt_SS_audio.bnk    |       Cobalt_SS_F_01.bnk, Cobalt_1_F_01.bnk, Cobalt_2_F_01.bnk |
+| 324  | 932820187  | PONTIAC GTO 'The Judge'    | GTO_JUDGE.bnk    | Judge.bnk          | GTO_JUDGE_audio.bnk    |       TBD                 |
 | 327  | 700912892  | LEXUS IS-F                 | IS_F.bnk         | IS_F.bnk           | IS_F_audio.bnk         | IS_F_F_01.bnk       |
-| 1010 | 921827346  | LAMBORGHINI Diablo GT 1999 | Diablo_GT.bnk    | Diablo_GT.bnk      | Diablo_GT_audio.bnk        | Diablo_GT_F_01.bnk  |
+| 1010 | 921827346  | LAMBORGHINI Diablo GT 1999 | Diablo_GT.bnk    | Diablo_GT.bnk      | Diablo_GT_audio.bnk    | Diablo_GT_F_01.bnk  |
 | 1022 | 698399392  | FERRARI F40 Prime          | F40_P.bnk        | F40_P.bnk          | F40_P_audio.bnk        | F40_P_F_01.bnk      |
+| 1032 | 705918591  | MASERATI GranTurismo Coupe | Mas_GT_Cpe.bnk   | Mas_GT_Cpe.bnk     | Mas_GT_Cpe_audio.bnk   | Mas_GT_Cpe_F_01.bnk |
 
 
 ### Bikes (1)
