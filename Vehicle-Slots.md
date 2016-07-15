@@ -12,10 +12,12 @@
 | 255  | 1074527109 | BRABUS S 6.1               | B61S.bnk       | B61S.bnk             | B61S_audio.bnk       | BRAB6_F_01.bnk     |
 | 256  | 604354597  | BRABUS S 5.5               | B55S.bnk       | B55S.bnk             | B55S_audio.bnk       | BRAB5_F_01.bnk     |
 | 265  | 619586695  | CHEVROLET Corvette C6 SNG  | C6_SNG.bnk     | C6_SNG.bnk           | C6_SNG_audio.bnk       | C6_SNG_F_01.bnk    |
+| 299  | 1193140602 | FERRARI 308 GTB Quattrovalvole | 308_GTB_QV.bnk     | 308_GTB_U.bnk           | 308_GTB_QV_audio.bnk       | 308_GTB_QV_U_F_01.bnk |
 | 307  | 1190174404 | CADILLAC Sixteen           | Sixteen.bnk    | Sixteen.bnk          | Sixteen_audio.bnk    | Sixteen_V_F_01.bnk |
-| 308  | 843182934  | AUDI A3 V6N                | A3_V6N.bnk     | A3_V6N.bnk           | A3_V6N_audio.bnk     | A3_V6N_F_01.bnk    |
-| 311  | 1289993715 | AUDI A4 Touring Car        | A4_DTM.bnk     | A4_TC.bnk            | A4_DTM_audio.bnk     | A4_DTM_F_01.bnk    |
+| 308  | 843182934  | AUDI A3 V6N                | A3_V6N.bnk     | A3_V6N.bnk           | A3_V6N_audio.bnk     | A3_V6N_F_01.bnk     |
+| 311  | 1289993715 | AUDI A4 Touring Car        | A4_DTM.bnk     | A4_TC.bnk            | A4_DTM_audio.bnk     | A4_DTM_F_01.bnk     |
 | 320  | 1244127953 | DINO 246 GTS               | 246_Dino_GTS.bnk | 246_GTS.bnk        | 246_Dino_GTS_audio.bnk | 246_GTS_F_01.bnk    |
+| 1022 | 698399392  | FERRARI F40 Prime          | F40_P.bnk        | F40_P.bnk          | F40_P_audio.bnk        | F40_P_F_01.bnk      |
 
 
 ### Bikes (1)
