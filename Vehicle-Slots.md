@@ -45,10 +45,10 @@ Note about rim file names: _x_ is a number ranging from 0 to 9.
 ## Manual install steps
 Check above tables to determine file names to be used; copy and rename mod files accordingly:
 
-* 3D: FILE.bnk (exterior), FILE_I.bnk (interior) in **Euro/Bnk/Vehicules**
-* 3D Rims: FILE_F_01.bnk (front), FILE_R_01.bnk (rear) in **Euro/Bnk/Vehicules/Rim/Default**
-* Sound: FILE_audio.bnk in **Euro/Bnk/Sound/Vehicules**
-* HUD: FILE.bnk in **Euro/Bnk/FrontEnd/HiRes/Gauges**
+* **3D**: FILE.bnk (exterior), FILE_I.bnk (interior) in **Euro/Bnk/Vehicules**
+* **3D Rims**: FILE_F_01.bnk (front), FILE_R_01.bnk (rear) in **Euro/Bnk/Vehicules/Rim/Default**
+* **Sound**: FILE_audio.bnk in **Euro/Bnk/Sound/Vehicules**
+* **HUD**: FILE.bnk in **Euro/Bnk/FrontEnd/HiRes/Gauges**
 
 ### Notes about rims
 * If only one rim file provided for the mod (same rim model for front and rear), be sure to replace rear file name as well
