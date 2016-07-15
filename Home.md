@@ -2,7 +2,7 @@
 
 Welcome to the tdu-cp wiki!
 
-First of all, if you're only interested in using TDUCP, aka. 'not contributing to it', you may check link section at the right side: **TDUCP for end users**.
+First of all, if you're only interested in using TDUCP, aka. 'not contributing to it', you may check link section at the right-hand side: **TDUCP for end users**.
 
 Here is how source code is managed in here: [[Project lifecycle|Project-lifecycle]].
 
