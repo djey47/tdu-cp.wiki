@@ -25,9 +25,13 @@ From TDUF Command Line Interpreter, type and run:
 
 Two ways exist:
 
-- By hand, hardest way
+- By hand, with a proper Text Editor
 
-- With Database Editor GUI (TDUF toolset).
+- With Database Editor GUI (included in TDUF toolset).
+
+# Patching current database for FULL version
+
+
 
 
 # Providing patches for UPDATE version
