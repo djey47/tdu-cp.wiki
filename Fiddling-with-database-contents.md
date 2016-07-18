@@ -1,6 +1,6 @@
 TDU database structure is not user friendly and modifying it might cause errors leading to game crashes. So, here is a new way to transform any database into a safier, editable state.
 
-Linux users: you'll find scripts to help you with operations below in **tducp-scripts/src/main/shell/database** directory. 
+Linux users: you'll find scripts to help you with operations below in **tducp-scripts/src/main/shell/database** directory. Be sure to **cd** to this before executing scripts below.
 
 Please note that current database and reference ones (1.66A, 1.68B) are already present in JSON format in this repository.
 
@@ -31,9 +31,17 @@ Two ways exist:
 
 # Patching current database for FULL version
 
+## Write your own patch
 Useful article: [TDUF Patching System](https://github.com/djey47/tdu-cp/wiki/TDUF-Patching-System)
 
+All JSON patches are stored under **database/patches**.
 
+## Apply patch file(s)
+ A new patch has to be run once onto current database. To do so:
+
+- Edit **miniPatches.txt** file with path to JSON file(s) which must be applied
+- Launch `./updateDiff.sh
+- When done, current database files will be all modified
 
 # Providing patches for UPDATE version
 
