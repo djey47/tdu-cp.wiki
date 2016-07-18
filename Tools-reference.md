@@ -10,6 +10,7 @@ This section deals with using modding tools to modify TDU files and database.
 
 
 ### Advanced
+* [[Tutorials: Convert database to JSON format|TDUF-Converting-Database]]
 * [[Tutorials: Customize cameras|TDUF-Customizing-Cameras]]
 * [[Tutorials: Reverse-engineer TDU files|TDUF-Reverse-Engineering-Files]]
 * [[File structure reference|TDUF-File-Structure-Reference]]
