@@ -40,7 +40,7 @@ All JSON patches are stored under **database/patches**.
  A new patch has to be run once onto current database. To do so:
 
 - Edit **miniPatches.txt** file with path to JSON file(s) which must be applied
-- Launch `./updateDiff.sh`
+- Launch `./patchCurrent.sh`
 - When done, current database files will be all modified
 
 # Providing patches for UPDATE version
