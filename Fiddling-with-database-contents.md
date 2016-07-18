@@ -1,6 +1,6 @@
 TDU database structure is not user friendly and modifying it might cause errors leading to game crashes. So, here is a new way to transform any database into a safier, editable state.
 
-Linux users: you'll find scripts to help you with operations below in **scripts/database** directory. 
+Linux users: you'll find scripts to help you with operations below in **tducp-scripts/src/main/shell/database** directory. 
 
 Please note that current database and reference ones (1.66A, 1.68B) are already present in JSON format in this repository.
 
