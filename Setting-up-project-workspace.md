@@ -23,8 +23,8 @@ See GitHub instructions on how to fetch TDU-CP. You may use a Git client or down
 
 Your work directory will be under **tdu-cp\workspace**.
 
-### Add genuine TDU files
-From the clean TDU install, copy **Euro** directory to **tdu-cp\workspace\wip\files**.
+### Add latest TDUCP files
+From most recent TDUCP FULL release, copy  **Euro** directory to **tdu-cp\workspace\wip\files**.
 
 ## 5. Link TDU-CP with TDUF binaries
 To use Linux/Cygwin scripts, create a symbolic link: 
