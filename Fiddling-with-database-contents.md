@@ -31,7 +31,7 @@ Two ways exist:
 
 # Patching current database for FULL version
 
-Useful article: https://github.com/djey47/tdu-cp/wiki/TDUF-Patching-System
+Useful article: [TDUF Patching System](https://github.com/djey47/tdu-cp/wiki/TDUF-Patching-System)
 
 
 
