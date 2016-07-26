@@ -13,7 +13,7 @@ e.g: _TDUF-2.00A-ALPHA-3_
 ### How to make a release ?
 Use Linux shell script:
 
-    cd scripts/build
+    cd tducp-scripts/src/main/shell/build
     ./release.sh <tag>
 
 Then, files have to be processed and packaged to work on a TDU install, so please refer to [[this section|Deploy-changes-to-TDU]] for details.
