@@ -25,7 +25,7 @@ See GitHub instructions on how to fetch TDU-CP. You may use a Git client or down
 Your work directory will be under **tdu-cp\workspace**.
 
 ### Add original database files
-From clean game install, copy all database BNK files to **tdu-cp\database\current**, with following names:
+From clean game install, copy all 9 database BNK files to **tdu-cp\database\current**, with following names:
 - DB.BNK => original-DB.BNK
 - DB_CH.BNK => original-DB_CH.BNK
 - DB_FR.BNK => original-DB_FR.BNK
