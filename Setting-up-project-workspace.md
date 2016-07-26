@@ -4,6 +4,7 @@
 * TDUF Toolset @latest version, please read instructions and download [here](http://forum.turboduck.net/threads/32570-tduf-stable-07-djey-new-tools-and-modding-opportunities)
 * p7zip (full), a command line-based archiver ([more info](http://p7zip.sourceforge.net/))
 * realpath command-line tool
+* Linux users:  _mono-complete_ package to run .NET applications
 * (recommended) IntelliJ IDEA with Gradle support, GIT client.
 
 # Steps
