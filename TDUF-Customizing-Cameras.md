@@ -11,9 +11,9 @@ Given its #id, you can create a brand new camera set from it.
     CameraTool copy-all-sets -i "cameras.bin" -o "new cameras.bin" -s sourceCameraIdentifier -t newCameraIdentifier
 
 ### Steps:
-1. Let's take a clean Cameras.bin file; you will find one in latest TDUMT package (xml folder)
-1. Identify the number of camera set you want to copy. You can find it with TDUF, TDUMT or TDUPE: let's call it ID1.
-1. Decide on the number of new camera set you wanna create. Note that numbers ranging from 1 to 10000 are reserved for genuine TDU. So use higher value; let's call it ID2.
+1. Let's take a clean Cameras.bin file; you will find one in latest TDUMT package (**xml** folder)
+1. Identify the number of camera set you want to copy. You can find it with TDUF, TDUMT or TDUPE: let's call it **ID1**.
+1. Decide on the number of new camera set you wanna create. Note that numbers ranging from 1 to 10000 are reserved for genuine TDU. So use higher value; let's call it **ID2**.
 1. Run TDUF, type and execute:
  
         CameraTool copy-all-sets -i "path to clean cameras.bin" -o "path to game\Euro\Bnk\Database\cameras.bin" -s ID1 -t ID2
@@ -30,13 +30,13 @@ Genuine are all camera sets ranging from #1 to #10000. TDU with Megapack gets 14
 
 ### Steps:
 
-1. Let's take a clean Cameras.bin file; you will find it in latest TDUMT package (xml folder)
-1. Decide on the first number of new camera sets you wanna create. Note that numbers ranging from 1 to 10000 are reserved for genuine TDU. So use higher value; let's call it BASE.
+1. Let's take a clean Cameras.bin file; you will find it in latest TDUMT package (**xml** folder)
+1. Decide on the first number of new camera sets you wanna create. Note that numbers ranging from 1 to 10000 are reserved for genuine TDU. So use higher value; let's call it **BASE**.
 1. Run TDUF, type and execute: 
 
         CameraTool copy-all-sets -i "path to clean cameras.bin" -o "path to game\Euro\Bnk\Database\cameras.bin" -t BASE
 
-1. If success, the in-game cameras.bin file will get new cameras sets available (ranging from 1 + BASE to 10000 + BASE ), feel free to link them to existing vehicle slots in CarPhysicsData topic from TDU database (using TDUMT, Installer files, TDUPE....).
+1. If success, the in-game cameras.bin file will get new cameras sets available (ranging from 1 + **BASE** to 10000 + **BASE** ), feel free to link them to existing vehicle slots in CarPhysicsData topic from TDU database (using TDUMT, Installer files, TDUPE....).
 1. That's all!
 
 ## C. Re-use a view from a set to another
