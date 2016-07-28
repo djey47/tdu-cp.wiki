@@ -41,6 +41,7 @@ Genuine are all camera sets ranging from #1 to #10000. TDU with Megapack gets 14
 
 ## C. Re-use a view from a set to another
 Given #id of source and target cameras + view type, you will be able to replace view in target camera by the one in source.
+
 _Feature not planned yet_
 
 ## D. Customize view settings
