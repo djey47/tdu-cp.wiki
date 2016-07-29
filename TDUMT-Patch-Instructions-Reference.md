@@ -1,4 +1,4 @@
-installFile/uninstallFile
+# installFile/uninstallFile
 Objective :
 This instruction allows you to replace a file in TDU directories.
 Parameters:
