@@ -19,6 +19,7 @@ This section deals with using modding tools to modify TDU files and database.
 
 ## TDUMT documentation
 * [[Tutorial: Creating custom track to be played in multiplayer|TDUMT-TrackPack-Creating-Custom-Track-Multiplayer]]
+* [[Tutorial: Locating vehicle in dealer|TDUMT-VehicleManager-Locating-Vehicle-In-Dealer]]
 
 
 ## Other useful tools
