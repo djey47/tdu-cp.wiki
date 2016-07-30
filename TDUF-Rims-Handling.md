@@ -23,6 +23,16 @@ Please note that rim options are useful in car dealers and for non-classic cars 
 6. Click the **Minus (-)** button on the right-hand sidebar
 7. **Save**, and you're done!
 
+## Renaming rim option
+1. Switch to **Wheels** tab
+2. **Available rims** item shows currently enabled rim options
+3. Double-Click rim option you'd like to change
+4. Find **Displayed name** item and click **...** button
+5. In the displayed dialog, make sure current name is selected then click **Edit...** button
+6. A new dialog will appear, just type in new name in **Value** field, then **OK**
+7. Close dialog
+8. **Save**, and you're done!
+
 ## Screenshots
 ![Loaded database](https://github.com/djey47/tdu-cp/raw/master/resources/wiki/tduf-database-editor-loaded.png)
 ![Pick TDUCP slot](https://github.com/djey47/tdu-cp/raw/master/resources/wiki/tduf-database-editor-pick-tducp.png)
