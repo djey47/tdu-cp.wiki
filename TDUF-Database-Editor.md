@@ -10,3 +10,12 @@ This is your ultimate database editing tool! Unlike TDUMT or TDUPE, it covers al
 ## Screenshots
 ![Empty editor](https://github.com/djey47/tdu-cp/raw/master/resources/wiki/tduf-database-editor-empty.png)
 ![Loaded database](https://github.com/djey47/tdu-cp/raw/master/resources/wiki/tduf-database-editor-loaded.png)
+
+# Check and Fix database
+* In Database Editor, browse location of TDU database BNK or JSON files
+* **Check** (may take a while)
+* If any, detected issues will be displayed
+* **Try-Fix** (may take a while). Database is repacked automatically.
+
+## Screenshots
+![Empty editor](https://github.com/djey47/tdu-cp/raw/master/resources/wiki/tduf-database-editor-check-result.png)
