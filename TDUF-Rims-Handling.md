@@ -22,3 +22,6 @@ Please note that rim options are useful in car dealers and for non-classic cars 
 5. Click rim option you'd like to remove
 6. Click the **Minus (-)** button on the right-hand sidebar
 7. **Save**, and you're done!
+
+## Screenshots
+![Loaded database](https://github.com/djey47/tdu-cp/raw/master/resources/wiki/tduf-database-editor-loaded.png)
