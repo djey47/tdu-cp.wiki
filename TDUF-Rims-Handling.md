@@ -44,6 +44,7 @@ See previous article.
 8. **Save**, and you're done!
 
 ### Screenshots
+![Custom Rims](https://github.com/djey47/tdu-cp/raw/master/resources/wiki/tduf-database-editor-custom-rim.png)
 ![Custom Rim Names](https://github.com/djey47/tdu-cp/raw/master/resources/wiki/tduf-database-editor-custom-rim-name.png)
 ![Edit Rim Name](https://github.com/djey47/tdu-cp/raw/master/resources/wiki/tduf-database-editor-custom-rim-name-edit.png)
 
