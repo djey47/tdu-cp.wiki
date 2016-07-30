@@ -33,11 +33,13 @@ Please note that rim options are useful in car dealers and for non-classic cars 
 7. Close dialog
 8. **Save**, and you're done!
 
+### Screenshots
+![Custom Rim Names](https://github.com/djey47/tdu-cp/raw/master/resources/wiki/tduf-database-editor-custom-rim-name.png)
+![Edit Rim Name](https://github.com/djey47/tdu-cp/raw/master/resources/wiki/tduf-database-editor-custom-rim-name-edit.png)
+
 ## Screenshots
 ![Loaded database](https://github.com/djey47/tdu-cp/raw/master/resources/wiki/tduf-database-editor-loaded.png)
 ![Pick TDUCP slot](https://github.com/djey47/tdu-cp/raw/master/resources/wiki/tduf-database-editor-pick-tducp.png)
 ![Wheels Tab](https://github.com/djey47/tdu-cp/raw/master/resources/wiki/tduf-database-editor-wheels.png)
 ![Pick available rim](https://github.com/djey47/tdu-cp/raw/master/resources/wiki/tduf-database-editor-pick-rim.png)
 ![New rim option](https://github.com/djey47/tdu-cp/raw/master/resources/wiki/tduf-database-editor-wheels-new-option.png)
-![Custom Rim Names](https://github.com/djey47/tdu-cp/raw/master/resources/wiki/tduf-database-editor-custom-rim-name.png)
-![Edit Rim Name](https://github.com/djey47/tdu-cp/raw/master/resources/wiki/tduf-database-editor-custom-rim-name-edit.png)
