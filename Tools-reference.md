@@ -3,6 +3,7 @@ This section deals with using modding tools to modify TDU files and database.
 ## TDUF guides
 
 ### Basic
+* [[Power-Edit TDU database|TDUF-Database-Editor]]
 * [[Distribute vehicle mods with new Installer Kit|TDUF-Installer-Kit]]
 * [[Handle rim options|TDUF-Rims-Handling]]
 * [[Locate vehicles in dealers|TDUF-Locating-Vehicles]]
