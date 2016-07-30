@@ -1,2 +1,10 @@
 This is your ultimate database editing tool! Unlike TDUMT or TDUPE, it covers all information which can be found in game database.
 
+# Quick tour
+* Launch TDUF-database-gui.cmd from Windows explorer
+* In Database Editor, browse location of TDU database BNK or JSON files
+* Load (may take a while)
+* Make your changes
+* Save (may take a while). Database is repacked automatically.
+
+## Screenshots
