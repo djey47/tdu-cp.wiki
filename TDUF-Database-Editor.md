@@ -1,0 +1,2 @@
+This is your ultimate database editing tool! Unlike TDUMT or TDUPE, it covers all information which can be found in game database.
+
