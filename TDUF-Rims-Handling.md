@@ -39,3 +39,5 @@ Please note that rim options are useful in car dealers and for non-classic cars 
 ![Wheels Tab](https://github.com/djey47/tdu-cp/raw/master/resources/wiki/tduf-database-editor-wheels.png)
 ![Pick available rim](https://github.com/djey47/tdu-cp/raw/master/resources/wiki/tduf-database-editor-pick-rim.png)
 ![New rim option](https://github.com/djey47/tdu-cp/raw/master/resources/wiki/tduf-database-editor-wheels-new-option.png)
+![Custom Rim Names](https://github.com/djey47/tdu-cp/raw/master/resources/wiki/tduf-database-editor-custom-rim-name.png)
+![Edit Rim Name](https://github.com/djey47/tdu-cp/raw/master/resources/wiki/tduf-database-editor-custom-rim-name-edit.png)
