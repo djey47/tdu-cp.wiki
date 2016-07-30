@@ -21,3 +21,4 @@ This is your ultimate database editing tool! Unlike TDUMT or TDUPE, it covers al
 ![Empty editor](https://github.com/djey47/tdu-cp/raw/master/resources/wiki/tduf-database-editor-check-result.png)
 
 # Modify a displayed value
+_TODO_
