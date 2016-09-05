@@ -9,7 +9,7 @@ Given its #id, you can create a brand new camera set from it.
     CameraTool copy-set -i "cameras.bin" -o "new cameras.bin" -s sourceCameraIdentifier -t newCameraIdentifier
 
 ### Steps:
-1. Let's take a clean Cameras.bin file; you will find one in latest TDUMT or TDUCP package
+1. First time, let's take a clean Cameras.bin file; you will find one in latest TDUMT or TDUCP package
 1. Identify the number of camera set you want to copy. You can find it with TDUF, TDUMT or TDUPE: let's say you've taken **101** that is AC289's camera.
 1. Decide on the number of new camera set you wanna create. Note that some numbers may already be used by other genuine TDU vehicles. So use unused value; let's take **3101**.
 1. Run TDUF CLI, type and execute:
@@ -17,7 +17,14 @@ Given its #id, you can create a brand new camera set from it.
         CameraTool copy-set -i "path to clean cameras.bin" -o "path to game\Euro\Bnk\Database\cameras.bin" -s 101 -t 3101
 
 1. If success, the in-game cameras.bin file will get a new camera set available, feel free to link it to an existing vehicle slot in CarPhysicsData topic from TDU database (using TDUMT, Installer files, TDUPE....).
-1. That's all!
+1. That's all! 
+
+Note that for next changes you will have to pick previously modified cameras.bin file as source file, not clean one:
+
+        CameraTool copy-set -i "path to game\Euro\Bnk\Database\cameras.bin" -o "path to game\Euro\Bnk\Database\cameras.bin" -s 102 -t 3102
+
+and so on...
+
 
 ## B. Duplicate all genuine camera sets (alpha)
 _Warning: this feature is broken and as such will not be present in future (>= 1.7.0) releases._
