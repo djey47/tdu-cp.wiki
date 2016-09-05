@@ -1,7 +1,9 @@
 ## Prerequisites
 TDUF toolset must be installed and working normally. See TDUF thread and **README** in zip archive for details.
 
-## A. Duplicate a single camera set
+## A. Duplicate a single camera set (alpha)
+_Warning: this feature is ALPHA till 1.6.0 (included) release. Use with caution!_
+
 Given its #id, you can create a brand new camera set from it.
 
 ### Syntax:
