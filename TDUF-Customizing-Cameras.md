@@ -1,5 +1,3 @@
-_Warning: all those features are broken atm. Fix is in progress and let's hope we'll find the issue some day :) ..._
-
 ## Prerequisites
 TDUF toolset must be installed and working normally. See TDUF thread and **README** in zip archive for details.
 
@@ -11,17 +9,19 @@ Given its #id, you can create a brand new camera set from it.
     CameraTool copy-set -i "cameras.bin" -o "new cameras.bin" -s sourceCameraIdentifier -t newCameraIdentifier
 
 ### Steps:
-1. Let's take a clean Cameras.bin file; you will find one in latest TDUMT package (**xml** folder)
-1. Identify the number of camera set you want to copy. You can find it with TDUF, TDUMT or TDUPE: let's call it **ID1**.
-1. Decide on the number of new camera set you wanna create. Note that numbers ranging from 1 to 10000 are reserved for genuine TDU. So use higher value; let's call it **ID2**.
-1. Run TDUF, type and execute:
+1. Let's take a clean Cameras.bin file; you will find one in latest TDUMT or TDUCP package
+1. Identify the number of camera set you want to copy. You can find it with TDUF, TDUMT or TDUPE: let's say you've taken **101** that is AC289's camera.
+1. Decide on the number of new camera set you wanna create. Note that some numbers may already be used by other genuine TDU vehicles. So use unused value; let's take **3101**.
+1. Run TDUF CLI, type and execute:
  
-        CameraTool copy-set -i "path to clean cameras.bin" -o "path to game\Euro\Bnk\Database\cameras.bin" -s ID1 -t ID2
+        CameraTool copy-set -i "path to clean cameras.bin" -o "path to game\Euro\Bnk\Database\cameras.bin" -s 101 -t 3101
 
 1. If success, the in-game cameras.bin file will get a new camera set available, feel free to link it to an existing vehicle slot in CarPhysicsData topic from TDU database (using TDUMT, Installer files, TDUPE....).
 1. That's all!
 
-## B. Duplicate all genuine camera sets
+## B. Duplicate all genuine camera sets (alpha)
+_Warning: this feature is broken and as such will not be present in future (>= 1.7.0) releases._
+
 Genuine are all camera sets ranging from #1 to #10000. TDU with Megapack gets 149 camera sets.
 
 ### Syntax: 
