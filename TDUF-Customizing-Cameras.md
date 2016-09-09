@@ -27,6 +27,8 @@ Note that for next changes you will have to pick previously modified cameras.bin
 
 and so on...
 
+### Warning!
+Some camera set numbers cannot be cloned properly and will make game crash at start. That's the case of following ones: **15**. This might be related of the poor view count of these cameras (less than 4).
 
 ## B. Duplicate all genuine camera sets (alpha)
 _Warning: this feature is broken and as such will not be present in future (>= 1.7.0) releases._
