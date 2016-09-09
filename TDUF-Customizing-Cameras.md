@@ -6,6 +6,9 @@ _Warning: this feature is ALPHA till 1.6.0 (included) release. Use with caution!
 
 Given its #id, you can create a brand new camera set from it.
 
+### Warning!
+Some camera set numbers cannot be cloned properly and will make game crash at start. That's the case of following ones: **15**. This might be related of the poor view count of these cameras (less than 4).
+
 ### Syntax:
 
     CameraTool copy-set -i "cameras.bin" -o "new cameras.bin" -s sourceCameraIdentifier -t newCameraIdentifier
@@ -26,9 +29,6 @@ Note that for next changes you will have to pick previously modified cameras.bin
         CameraTool copy-set -i "path to game\Euro\Bnk\Database\cameras.bin" -o "path to game\Euro\Bnk\Database\cameras.bin" -s 102 -t 3102
 
 and so on...
-
-### Warning!
-Some camera set numbers cannot be cloned properly and will make game crash at start. That's the case of following ones: **15**. This might be related of the poor view count of these cameras (less than 4).
 
 ## B. Duplicate all genuine camera sets (alpha)
 _Warning: this feature is broken and as such will not be present in future (>= 1.7.0) releases._
