@@ -3,7 +3,7 @@
 ## Unlocked slots
 
 ### Cars (28)
-| ID   | REF        | NAME                       | FILES          | HUD FILES            | SOUND FILES          | RIM FILES          |
+| ID/CAMERA   | REF        | NAME                       | FILES          | HUD FILES            | SOUND FILES          | RIM FILES          |
 |------|------------|----------------------------|----------------|----------------------|----------------------|--------------------|
 | 102  | 606298799 | AC 427                      | AC_427.bnk     | AC_427.bnk           | AC_427_audio.bnk     | AC_427_F_01.bnk    |
 | 109  | 1202238231 | ASTON MARTIN DB7 Volante   | DB7_Vol.bnk    | DB7_Vol.bnk          | DB7_Vol_audio.bnk    | DB7_VOL_F_01.bnk   |
