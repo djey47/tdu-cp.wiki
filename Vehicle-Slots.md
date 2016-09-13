@@ -3,7 +3,7 @@
 ## Unlocked slots
 
 ### Cars (28)
-| ID/CAMERA   | REF        | NAME                       | FILES          | HUD FILES            | SOUND FILES          | RIM FILES          |
+| ID/CAM   | REF        | NAME                       | FILES          | HUD FILES            | SOUND FILES          | RIM FILES          |
 |------|------------|----------------------------|----------------|----------------------|----------------------|--------------------|
 | 102  | 606298799 | AC 427                      | AC_427.bnk     | AC_427.bnk           | AC_427_audio.bnk     | AC_427_F_01.bnk    |
 | 109  | 1202238231 | ASTON MARTIN DB7 Volante   | DB7_Vol.bnk    | DB7_Vol.bnk          | DB7_Vol_audio.bnk    | DB7_VOL_F_01.bnk   |
@@ -36,7 +36,7 @@
 
 
 ### Bikes (1)
-| ID   | REF        | NAME                       | FILES            | HUD FILES              | SOUND FILES            | RIM FILES        |
+| ID/CAM   | REF        | NAME                       | FILES            | HUD FILES              | SOUND FILES            | RIM FILES        |
 |------|------------|----------------------------|------------------|------------------------|------------------------|------------------|
 | 1509 | 1208897332 | TRIUMPH 955I Daytona       | DAYTONA_955I.bnk | DAYTONA_955I.bnk       | DAYTONA_955I_audio.bnk | DAYTONA_955I_F_01.bnk / DAYTONA_955I_R_01.bnk |
 
