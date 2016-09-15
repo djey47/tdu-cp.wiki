@@ -1,13 +1,16 @@
 ## Prerequisites
 TDUF toolset must be installed and working normally. See TDUF thread and **README** in zip archive for details.
 
-## A. Duplicate a single camera set (alpha)
+## A. Duplicate a single camera set
 _Warning: this feature is ALPHA till 1.6.0 (included) release. Use with caution!_
 
 Given its #id, you can create a brand new camera set from it.
 
-### Warning!
-Some camera set numbers cannot be cloned properly and will make game crash at start. That's the case of following ones: **15**. This might be related of the poor view count of these cameras (less than 4).
+### Warnings!
+- You can't clone a camera set to replace an existing one. TDUF won't let you do that. Fortunately.
+- Some camera set numbers cannot be cloned properly and will make game crash at start. That's the case of following ones: **15**. This might be related of the poor view count of these cameras (less than 4).
+
+
 
 ### Syntax:
 
