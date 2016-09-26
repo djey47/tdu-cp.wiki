@@ -2,6 +2,8 @@
 
 ## Unlocked slots
 
+Note : since 2.00A Release 2, every unlocked slot gets its own camera set. Identifier of set has been made the same as car identifier (that's why ID column has been renamed to ID/CAM).
+
 ### Cars (28)
 | ID/CAM   | REF        | NAME                       | FILES          | HUD FILES            | SOUND FILES          | RIM FILES          |
 |------|------------|----------------------------|----------------|----------------------|----------------------|--------------------|
