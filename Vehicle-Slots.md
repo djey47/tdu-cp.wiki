@@ -2,7 +2,7 @@
 
 ## Unlocked slots
 
-Note : since 2.00A Release 2, every unlocked slot gets its own camera set. Identifier of set has been made the same as car identifier (that's why ID column has been renamed to ID/CAM).
+_Note : since 2.00A Release 2, every unlocked slot gets its own camera set. Identifier of set has been made the same as car identifier (that's why ID column has been renamed to ID/CAM)._
 
 ### Cars (28)
 | ID/CAM   | REF        | NAME                       | FILES          | HUD FILES            | SOUND FILES          | RIM FILES          |
@@ -43,7 +43,9 @@ Note : since 2.00A Release 2, every unlocked slot gets its own camera set. Ident
 | 1509 | 1208897332 | TRIUMPH 955I Daytona       | DAYTONA_955I.bnk | DAYTONA_955I.bnk       | DAYTONA_955I_audio.bnk | DAYTONA_955I_F_01.bnk / DAYTONA_955I_R_01.bnk |
 
 ## Brand new slots
-Note about rim file names: _x_ is a number ranging from 0 to 9.
+_Notes:_
+_- since 2.00A Release 3, every slot gets its own camera set. Identifier of set has been made the same as car identifier (that's why ID column has been renamed to ID/CAM)._
+_- about rim file names: _x_ is a number ranging from 0 to 9._
 
 ### Cars (400)
 | ID   | REF       | NAME            | FILES          | SOUND FILES          | RIM FILES |
