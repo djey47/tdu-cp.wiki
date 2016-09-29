@@ -44,9 +44,8 @@ _Note : since 2.00A Release 2, every unlocked slot gets its own camera set. Iden
 
 ## Brand new slots
 _Notes:_
-
-_- since 2.00A Release 3, every slot gets its own camera set. Identifier of set has been made the same as car identifier (that's why ID column has been renamed to ID/CAM)._
-_- about rim file names: _x_ is a number ranging from 0 to 9._
+* _since 2.00A Release 3, every slot gets its own camera set. Identifier of set has been made the same as car identifier (that's why ID column has been renamed to ID/CAM)._
+* _about rim file names: _x_ is a number ranging from 0 to 9._
 
 ### Cars (401)
 | ID/CAM | REF       | NAME            | FILES          | SOUND FILES          | RIM FILES |
