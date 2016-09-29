@@ -48,18 +48,18 @@ _- since 2.00A Release 3, every slot gets its own camera set. Identifier of set 
 _- about rim file names: _x_ is a number ranging from 0 to 9._
 
 ### Cars (400)
-| ID   | REF       | NAME            | FILES          | SOUND FILES          | RIM FILES |
-|------|-----------|---------------- |----------------|----------------------|-----------|
-| 3000 | 300000000 | Car model 3000  | TDUCP_3000.bnk | TDUCP_3000_audio.bnk | TDUCP_3000_F_0x.bnk / TDUCP_3000_R_0x.bnk |
-|      |           |                 |                |                      |           |
+| ID/CAM | REF       | NAME            | FILES          | SOUND FILES          | RIM FILES |
+|--------|-----------|---------------- |----------------|----------------------|-----------|
+| 3000   | 300000000 | Car model 3000  | TDUCP_3000.bnk | TDUCP_3000_audio.bnk | TDUCP_3000_F_0x.bnk / TDUCP_3000_R_0x.bnk |
+|        |           |                 |                |                      |           |
 | 3400 | 340000000 | Car model 3400  | TDUCP_3400.bnk | TDUCP_3400_audio.bnk | TDUCP_3400_F_0x.bnk / TDUCP_3400_R_0x.bnk |
 
 ### Bikes (40)
-| ID   | REF       | NAME            | FILES          | SOUND FILES          | RIM FILES |
-|------|-----------|---------------- |----------------|----------------------|-----------|
-| 4000 | 400000000 | Bike model 4000 | TDUCP_4000.bnk | TDUCP_4000_audio.bnk | TDUCP_4000_F_0x.bnk / TDUCP_4000_R_0x.bnk |
-|      |           |                 |                |                      |           |
-| 4040 | 404000000 | Bike model 4040  | TDUCP_4040.bnk | TDUCP_4040_audio.bnk | TDUCP_4040_F_0x.bnk / TDUCP_4040_R_0x.bnk |
+| ID/CAM | REF       | NAME            | FILES          | SOUND FILES          | RIM FILES |
+|--------|-----------|---------------- |----------------|----------------------|-----------|
+| 4000   | 400000000 | Bike model 4000 | TDUCP_4000.bnk | TDUCP_4000_audio.bnk | TDUCP_4000_F_0x.bnk / TDUCP_4000_R_0x.bnk |
+|        |           |                 |                |                      |           |
+| 4040   | 404000000 | Bike model 4040  | TDUCP_4040.bnk | TDUCP_4040_audio.bnk | TDUCP_4040_F_0x.bnk / TDUCP_4040_R_0x.bnk |
 
 # Usage
 
