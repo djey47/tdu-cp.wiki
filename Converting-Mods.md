@@ -5,11 +5,12 @@ TDUCP inducts deep changes onto game database and files, so you get at least 2 g
 
 So in this article, we'll see how to make Djey's autoinstallers compatible with TDUCP. Please note that at the time writing this article, all installer features may not work 100%. Let's hope bugs will be fixed later in the future. Thanks for your help!
 
-For the example, we'll pick one of greatest mods of the last decade and bring it to TDUCP at a free slot of our choice : **Suzuki GSXR-1000 K9** by Rollingtheboy (aka 'le pote'). Credits: 2CVSUPERGT-dc300m2.
+For the example, we'll pick one of greatest mods of the last decade and bring it to a free slot of our choice : **Suzuki GSXR-1000 K9** by Rollingtheboy (aka 'le pote'). Credits: 2CVSUPERGT-dc300m2.
 
 # 0.Requirements
-- Solid text editor, plenty are free of charge and way better than crappy Windows notepad
+- Solid text editor, plenty are free of charge and way better than crappy Windows notepad!
 - Mod release archive: http://sharemods.com/clopwxh9hteb/GSXR_1000_k9_V1.1.zip.html
+- Time and accuracy.
 
 # 1.Editing install.pch
 
