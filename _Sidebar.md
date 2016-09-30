@@ -3,4 +3,4 @@
 * [[Vehicle slots reference|Vehicle-Slots]]
 * [[Converting vehicle mods|Converting-Mods]]
 * [[Tools reference|Tools-Reference]]
-* [[Q&A|Common-issues-Q&A]]
+* [[Q&A|Common-issues-Q-and-A]]
