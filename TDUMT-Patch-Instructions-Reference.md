@@ -16,7 +16,7 @@ your patches and will be described later on.
 ## Comments
 This instruction will ensure a backup of replaced files will be made before integrating new ones.
 Backups will be stored in <game folder>\mods\<mod serial number>.
-Making uninstaller:
+## Making uninstaller
 Associated uninstaller can be set when using opposite instruction, which is uninstallFile. It must be
 set the same way as installFile (simpler though). Uninstalling will simply take previously created
 backups and put them in BNK file back.
