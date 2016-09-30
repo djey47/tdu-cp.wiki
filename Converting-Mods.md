@@ -23,8 +23,6 @@ First of all, extract mod release archive into a convenient location on your HDD
 
 ## Cameras
 
-## File names
-
 # 2.Editing uninstall.pch (optional)
 Unless you don't wanna consider uninstalling the mod later.
 
