@@ -30,8 +30,13 @@ Two file types are supported:
 ## Install
 
 Here is a sample install.pch file: https://gist.github.com/djey47/0a6972415e33de3a4022d5cbdcc51b74
+
+### Sections
+
+### Instruction reference
+See this article: 
  
 ## Uninstall
 
-
+Here is a sample install.pch file: https://gist.github.com/djey47/63fef1f5ed71e8c89339f548dfc65380
 
