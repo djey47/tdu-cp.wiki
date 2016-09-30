@@ -40,8 +40,7 @@ resourceFileName : CarPhysicsData
 resourceValues : 15654545|Model1||1566554|Model2 etc...
 , where numbers can be chosen freely, but must not exist already to prevent conflicts. Check in DB
 Resource editor to know.
-Then run this short patch and check if those names are now available in Vehicle Manager
-> Datasheet. If so, assign those new names to your car, save changes, and see if it works in game.
+Then run this short patch and check if those names are now available in Vehicle Manager => Datasheet. If so, assign those new names to your car, save changes, and see if it works in game.
 _Yeah it does work!_
 So now the only way is to go on using TDUPE and its export feature for the slot you’ve just modified.
 It will generate an .xml file to be put onto your desktop (for example). Refer to TDUPE help for
