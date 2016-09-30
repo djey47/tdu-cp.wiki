@@ -12,3 +12,7 @@ Current issues on GitHub project: https://github.com/djey47/tdu-cp/issues
 ## Unable to start TDUCP update / Patch HD tool
 * Make sure Java 8 is installed and up-to-date
 * Some systems can't properly locate java executable when running as administrator. So, try using **-noadmin** launcher instead.
+
+## TDU Modding Tools does not work any more with TDUCP
+* You have to use latest reference file (**VehicleSlots.xml**) provided in TDUCP archive. Replace file in **TDUMT\xml** directory
+* Also, make sure to use latest **Euro\Bnk\Database\cameras.bin** file. Replace file in **TDUMT\xml\default\directory.
