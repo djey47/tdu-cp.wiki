@@ -10,6 +10,7 @@ For the example, we'll pick one of greatest mods of the last decade and bring it
 # 0.Requirements
 - Solid text editor, plenty are free of charge and way better than crappy Windows notepad!
 - Mod release archive: http://sharemods.com/clopwxh9hteb/GSXR_1000_k9_V1.1.zip.html
+- Latest TDUMT library and camera files: check downloads @ http://forum.turboduck.net/threads/3739-djey-tdu-modding-tools-1162
 - This article might help you understand how installers work: https://github.com/djey47/tdu-cp/wiki/TDUMT-Installer-reference
 - Time and accuracy.
 
