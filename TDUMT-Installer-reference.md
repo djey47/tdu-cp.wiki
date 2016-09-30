@@ -5,14 +5,14 @@ This article only applies to TDU 'Mod And Play' installers, which have been used
 # Files and folders layout
 Mod installer comes onto HDD this way:
 
-* **[dir] xml**: contains resources required by application
-* **[dir] patchs**: contains install/uninstall instructions and installed files or packed files
-* **........exe**: installer program
-* **DjeFramework1.dll**: required by application
-* **image.png**: 640x360 picture used as installer background
-* **ModAndPlayDebug.log**: events occured during previous install
-* **patch.log**: events occured during previous install (detailed)
-* **TduModdingLibrary.dll**: required by application
+* **[d] xml**: contains resources required by application
+* **[d] patchs**: contains install/uninstall instructions and installed files or packed files
+* **[f] ........exe**: installer program
+* **[f] DjeFramework1.dll**: required by application
+* **[f] image.png**: 640x360 picture used as installer background
+* **[f] ModAndPlayDebug.log**: events occured during previous install
+* **[f] patch.log**: events occured during previous install (detailed)
+* **[f] TduModdingLibrary.dll**: required by application
 
 ## Contents of patchs directory
 
