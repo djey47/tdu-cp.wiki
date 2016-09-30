@@ -83,25 +83,22 @@ resourceValues parameter the default value.
 # Placeholder reference (variables)
 To use placeholders/variables in your instruction values, ensure to delimitate them with #...#.
 
-| Placeholder          | ?                                | Example                                       |
-|----------------------|----------------------------------|-----------------------------------------------|
-| bnkAvatarClothesPath | Avatar clothes modelfiles folder | …\Test DriveUnlimited\Euro\Bnk\Avatar\CLOTHES |
-|                      |                                  |                                               |
-|                      |                                  |                                               |
+| Placeholder           | ?                                  | Example                                               |
+|-----------------------|------------------------------------|-------------------------------------------------------|
+| bnkAvatarClothesPath  | Avatar clothes model files folder  | …\Test DriveUnlimited\Euro\Bnk\Avatar\CLOTHES         |
+| bnkFrontEndAllResPath | Folder for UI files (all quality)  | …\Test Drive Unlimited\Euro\Bnk\FrontEnd\AllRes       |
+| bnkFrontEndHiResPath  | Folder for UI files (high quality) | …\Test Drive Unlimited\Euro\Bnk\FrontEnd\HiRe         |
+| bnkFXPath             | GFX configuration files            | …\Test Drive Unlimited\Euro\Bnk\FX                    |
+| bnkGaugesLowPath      | HUD files (low quality)            | …\Test Drive Unlimited\euro\bnk\FrontEnd\LoRes\Gauges |
+| bnkGaugesHighPath     |                                    |                                                       |
+| bnkLevelHawaiPath     |                                    |                                                       |
+| bnkPath               |                                    |                                                       |
+| bnkSoundVehiclePath   |                                    |                                                       |
+| bnkVehiclePath        |                                    |                                                       |
+| bnkVehicleRimPath     |                                    |                                                       |
+| bnkVehicleTrafficPath |                                    |                                                       |
+| dbPath                |                                    |                                                       |
 
-bnkAvatarClothesPath Avatar clothes model
-files folder
-…\Test Drive
-Unlimited\Euro\Bnk\Avatar\CLOTHES
-bnkFrontEndAllResPath Folder for UI files (all
-quality)
-…\Test Drive
-Unlimited\Euro\Bnk\FrontEnd\AllRes
-bnkFrontEndHiResPath Folder for UI files (high
-quality)
-…\Test Drive
-Unlimited\Euro\Bnk\FrontEnd\HiRes
-bnkFXPath GFX configuration files …\Test Drive Unlimited\Euro\Bnk\FX
 bnkGaugesLowPath HUD files (low quality) …\Test Drive
 Unlimited\euro\bnk\FrontEnd\LoRes\Gauges
 bnkGaugesHighPath HUD files (high quality) …\Test Drive
