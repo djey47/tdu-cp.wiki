@@ -1,26 +1,27 @@
 # installFile/uninstallFile
-Objective :
+## Objective
 This instruction allows you to replace a file in TDU directories.
-Parameters:
-- fileName : name of file to install.
+## Parameters
+* fileName : name of file to install.
 example: FX.ini.
-- fileType : optional parameter, allows to mark some files as gauges (low/high quality).
-- patchDirectory : name of folder from which files to install will be taken.
+* fileType : optional parameter, allows to mark some files as gauges (low/high quality).
+* patchDirectory : name of folder from which files to install will be taken.
 example: \patchs\ini\.
-- destination : name of folder to put this new file.
+* destination : name of folder to put this new file.
 example: #bnkFXPath#.
 here, #bnkFXPath# is a placeholder indicating location of folder : Test Drive\Euro\bnk\FX, which will
 be automatically found when launching installer program. A few more placeholders can be used in
 your patches and will be described later on.
-Comments:
+## Comments
 This instruction will ensure a backup of replaced files will be made before integrating new ones.
 Backups will be stored in <game folder>\mods\<mod serial number>.
 Making uninstaller:
 Associated uninstaller can be set when using opposite instruction, which is uninstallFile. It must be
 set the same way as installFile (simpler though). Uninstalling will simply take previously created
 backups and put them in BNK file back.
-installPackedFile/uninstallPackedFile
-Objective :
+
+# installPackedFile/uninstallPackedFile
+## Objective
 This instruction allows you to replace a file packed in a BNK.
 Parameters:
 - bnkFile : path and name of BNK file containing replaced file.
