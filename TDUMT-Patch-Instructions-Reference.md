@@ -90,45 +90,22 @@ resourceValues parameter the default value.
 # Placeholder reference (variables)
 To use placeholders/variables in your instruction values, ensure to delimitate them with #...#.
 
-| Placeholder           | ?                                  | Example                                               |
-|-----------------------|------------------------------------|-------------------------------------------------------|
-| bnkAvatarClothesPath  | Avatar clothes model files folder  | …\Test DriveUnlimited\Euro\Bnk\Avatar\CLOTHES         |
-| bnkFrontEndAllResPath | Folder for UI files (all quality)  | …\Test Drive Unlimited\Euro\Bnk\FrontEnd\AllRes       |
-| bnkFrontEndHiResPath  | Folder for UI files (high quality) | …\Test Drive Unlimited\Euro\Bnk\FrontEnd\HiRe         |
-| bnkFXPath             | GFX configuration files            | …\Test Drive Unlimited\Euro\Bnk\FX                    |
-| bnkGaugesLowPath      | HUD files (low quality)            | …\Test Drive Unlimited\euro\bnk\FrontEnd\LoRes\Gauges |
-| bnkGaugesHighPath     |                                    |                                                       |
-| bnkLevelHawaiPath     |                                    |                                                       |
-| bnkPath               |                                    |                                                       |
-| bnkSoundVehiclePath   |                                    |                                                       |
-| bnkVehiclePath        |                                    |                                                       |
-| bnkVehicleRimPath     |                                    |                                                       |
-| bnkVehicleTrafficPath |                                    |                                                       |
-| dbPath                |                                    |                                                       |
-
-bnkGaugesLowPath HUD files (low quality) …\Test Drive
-Unlimited\euro\bnk\FrontEnd\LoRes\Gauges
-bnkGaugesHighPath HUD files (high quality) …\Test Drive
-Unlimited\euro\bnk\FrontEnd\HiRes\Gauges
-bnkLevelHawaiPath World files …\Test Drive
-Unlimited\euro\bnk\Level\Hawai
-bnkPath Root folder for BNKs …\Test Drive Unlimited\euro\bnk\
-bnkSoundVehiclePath Location for engine
-sound files
-…\Test Drive
-Unlimited\euro\bnk\sound\vehicules
-bnkVehiclePath Drivable vehicle models …\Test Drive Unlimited\euro\bnk\vehicules\
-bnkVehicleRimPath Drivable vehicle rims …\Test Drive
-Unlimited\euro\bnk\vehicules\Rim\
-bnkVehicleTrafficPath Traffic vehicle location …\Test Drive
-Unlimited\euro\bnk\vehicules\traffic\
-dbPath Location for database
-files
-…\Test Drive Unlimited\euro\bnk\database\
-desktopPath Current user’s desktop …\Desktop
-patchPath Current patch
-(installer/uninstaller)
-folder
-…\Desktop\My Mod installer\
-tduPath TDU install folder …\Test Drive Unlimited\
-tempPath Temporary folder Per Windows configuration
+| Placeholder           | ?                                            | Example                                               |
+|-----------------------|----------------------------------------------|-------------------------------------------------------|
+| bnkAvatarClothesPath  | Avatar clothes modelfiles folder             | …\Test DriveUnlimited\Euro\Bnk\Avatar\CLOTHES         |
+| bnkFrontEndAllResPath | Folder for UI files (all quality)            | …\Test Drive Unlimited\Euro\Bnk\FrontEnd\AllRes       |
+| bnkFrontEndHiResPath  | Folder for UI files (high quality)           | …\Test Drive Unlimited\Euro\Bnk\FrontEnd\HiRe         |
+| bnkFXPath             | GFX configuration files                      | …\Test Drive Unlimited\Euro\Bnk\FX                    |
+| bnkGaugesLowPath      | HUD files (low quality)                      | …\Test Drive Unlimited\euro\bnk\FrontEnd\LoRes\Gauges |
+| bnkGaugesHighPath     | HUD files (high quality)                     | …\Test Drive Unlimited\euro\bnk\FrontEnd\HiRes\Gauges |
+| bnkLevelHawaiPath     | World files                                  | …\Test Drive Unlimited\euro\bnk\Level\Hawai           |
+| bnkPath               | Root folder for BNKs                         | …\Test Drive Unlimited\euro\bnk\                      |
+| bnkSoundVehiclePath   | Location for engine sound files              | …\Test Drive Unlimited\euro\bnk\sound\vehicules       |
+| bnkVehiclePath        | Drivable vehicle models                      | …\Test Drive Unlimited\euro\bnk\vehicules\            |
+| bnkVehicleRimPath     | Drivable vehicle rims                        | …\Test Drive Unlimited\euro\bnk\vehicules\Rim\        |
+| bnkVehicleTrafficPath | Traffic vehicles location                    | …\Test Drive Unlimited\euro\bnk\vehicules\traffic\    |
+| dbPath                | Location for database files                  | …\Test Drive Unlimited\euro\bnk\database\             |
+| desktopPath           | Current user’s desktop                       | …\Desktop                                             |
+| patchPath             | Current patch (installer/uninstaller) folder | …\Desktop\My Mod installer\                           |
+| tduPath               | TDU install folder                           | …\Test Drive Unlimited\                               |
+| tempPath              | Temporary folder                             | Per Windows configuration                             |
