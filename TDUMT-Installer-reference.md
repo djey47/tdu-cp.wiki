@@ -1,5 +1,3 @@
-_WIP_
-
 This article only applies to TDU 'Mod And Play' installers, which have been used by many mods since 2009.
 
 # Files and folders layout
@@ -19,6 +17,15 @@ Mod installer comes onto HDD this way:
 * **[f] install.pch**: install instructions
 * **[f] uninstall.pch**: uninstall instructions (optional)
 * Other files to be used in install/uninstall process, in the layout you like... provided they correctly match with the paths given in instructions.
+
+## Files and packed files
+
+Two file types are supported:
+
+* Regular files, which will replace an entire file in TDU directory
+* Packed files, which will replace a file into a TDU bank (.BNK) file without altering other files in the bank.
+
+# (un)install.pch file reference
 
 
 
