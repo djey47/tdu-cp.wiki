@@ -27,5 +27,11 @@ Two file types are supported:
 
 # (un)install.pch file reference
 
+## Install
+
+Here is a sample install.pch file: https://gist.github.com/djey47/0a6972415e33de3a4022d5cbdcc51b74
+ 
+## Uninstall
+
 
 
