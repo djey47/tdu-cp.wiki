@@ -16,6 +16,9 @@ Mod installer comes onto HDD this way:
 
 ## Contents of patchs directory
 
+* **[f] install.pch**: install instructions
+* **[f] uninstall.pch**: uninstall instructions (optional)
+* Other files to be used in install/uninstall process, in the layout you like... provided they correctly match with the paths given in instructions.
 
 
 
