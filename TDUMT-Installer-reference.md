@@ -5,5 +5,11 @@ This article only applies to TDU 'Mod And Play' installers, which have been used
 # Files and folders layout
 Mod installer comes onto HDD this way:
 
+* **........exe**: installer program
+* **DjeFramework1.dll**: required by application
+* **image.png**: 640x360 picture used as installer background
+* **TduModdingLibrary.dll**: required by application
+*
+
 
 
