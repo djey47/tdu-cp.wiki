@@ -12,6 +12,7 @@ example: #bnkFXPath#.
 here, #bnkFXPath# is a placeholder indicating location of folder : Test Drive\Euro\bnk\FX, which will
 be automatically found when launching installer program. A few more placeholders can be used in
 your patches and will be described later on.
+
 ## Comments
 This instruction will ensure a backup of replaced files will be made before integrating new ones.
 Backups will be stored in <game folder>\mods\<mod serial number>.
