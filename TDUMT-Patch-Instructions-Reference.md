@@ -82,7 +82,13 @@ resourceValues parameter the default value.
 
 # Placeholder reference (variables)
 To use placeholders/variables in your instruction values, ensure to delimitate them with #...#.
-Placeholder ? Example
+
+| Placeholder          | ?                                | Example                                       |
+|----------------------|----------------------------------|-----------------------------------------------|
+| bnkAvatarClothesPath | Avatar clothes modelfiles folder | …\Test DriveUnlimited\Euro\Bnk\Avatar\CLOTHES |
+|                      |                                  |                                               |
+|                      |                                  |                                               |
+
 bnkAvatarClothesPath Avatar clothes model
 files folder
 …\Test Drive
