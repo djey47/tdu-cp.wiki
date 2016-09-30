@@ -25,6 +25,7 @@ _Please note that some TDUMT aspects are now covered better with TDUF toolset._
 * [[Tutorial: Locating vehicle in dealer|TDUMT-VehicleManager-Locating-Vehicle-In-Dealer]]
 * [[Tutorial: Fixing damaged database|TDUMT-DatabaseEditor-Fixing-Damaged-Database]]
 * [[Game Patching|TDUMT-PatchEditor-Patching-Game]]
+* [[Installer reference|TDUMT-Installer-reference]]
 * [[Patch Instructions reference|TDUMT-Patch-Instructions-Reference]]
 
 ## Other useful tools
