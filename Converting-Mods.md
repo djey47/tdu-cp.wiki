@@ -10,7 +10,8 @@ For the example, we'll pick one of greatest mods of the last decade and bring it
 # 0.Requirements
 - Solid text editor, plenty are free of charge and way better than crappy Windows notepad!
 - Mod release archive: http://sharemods.com/clopwxh9hteb/GSXR_1000_k9_V1.1.zip.html
-- Time and accuracy.
+- Time and accuracy
+- This article might help you understand how installers work: https://github.com/djey47/tdu-cp/wiki/TDUMT-Installer-reference
 
 # 1.Editing install.pch
 
