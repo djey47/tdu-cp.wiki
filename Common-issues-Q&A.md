@@ -5,7 +5,6 @@ TDU should work on Windows 8 and 10. But, some tweaking might be necessary.
 
 Here is an interesting thread to follow: http://forum.turboduck.net/threads/33574-tdu-on-windows-10?p=586829
 
-
 # TDUCP issues
 Current issues on GitHub project: https://github.com/djey47/tdu-cp/issues
 
@@ -13,6 +12,9 @@ Current issues on GitHub project: https://github.com/djey47/tdu-cp/issues
 * Make sure Java 8 is installed and up-to-date
 * Some systems can't properly locate java executable when running as administrator. So, try using **-noadmin** launcher instead.
 
-## TDU Modding Tools does not work any more with TDUCP
+## TDU Modding Tools does not work anymore with TDUCP
 * You have to use latest reference file (**VehicleSlots.xml**) provided in TDUCP archive. Replace file in **TDUMT\xml** directory
-* Also, make sure to use latest **Euro\Bnk\Database\cameras.bin** file. Replace file in **TDUMT\xml\default\directory.
+* Also, make sure to use latest **Euro\Bnk\Database\cameras.bin** file. Replace file in **TDUMT\xml\default\directory**
+* Have you updated TDUMT with latest libraries? 
+
+More information at TDUMT downloads page: http://forum.turboduck.net/threads/3739-djey-tdu-modding-tools-1162
