@@ -18,3 +18,6 @@ Current issues on GitHub project: https://github.com/djey47/tdu-cp/issues
 * Have you updated TDUMT with latest libraries? 
 
 More information at TDUMT downloads page: http://forum.turboduck.net/threads/3739-djey-tdu-modding-tools-1162
+
+## TDU Performance Editor application does not work anymore with TDUCP
+ You have to use latest reference file (**carData.mdb**) provided in TDUCP archive. Replace file in TDUPE directory.
