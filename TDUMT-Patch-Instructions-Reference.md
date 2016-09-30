@@ -34,9 +34,11 @@ patches and will be described later on.
 example : \patchs\screens\
 * newFile : name of file to put into BNK.
 example : fla_0013.2db
+
 ## Comments
 This instruction will ensure a backup of replaced files will be made before integrating new ones.
 Backups will be stored in <game folder>\mods\<mod serial number>.
+
 ## Making uninstaller
 Associated uninstaller can be set when using opposite instruction, which is uninstallPackedFile. It
 must be set the same way as installPackedFile (simpler though). Uninstalling will simply take
@@ -55,12 +57,14 @@ to make it compatible. You may use insert TAB feature in TDUMT's patch editor (v
 e.g:
 1243811857|1243811857<TAB>57465512<TAB>61976512<TAB>5487562<TAB>225<TAB>35<TAB>19<TAB><TAB>
 35<TAB>19<TAB>2000<TAB>6<TAB>57465512<TAB>550758512<TAB>550758512<TAB>0
+
 ## Comments
 2CVSUPERGT and I have made a dump of TDU Database into Excel workbooks. You should have
 always them near you, as soon as you wanna use this powerful instruction 
 http://dl.dropbox.com/u/182347/DL/TDU_databases_ModShop.zip
 Oh and do not forget to … make frequent database backups and seriously test (better, with many
 friends) your install scripts before releasing them!
+
 ## Making uninstaller
 There’s no dedicated instruction for this. As the cleverest of you sure have guessed, you just have to
 re-use updateDatabase but this time giving resourceValues parameter the default value.
@@ -73,10 +77,12 @@ displayed values, in most of the cases. You can watch them in DB Resources (TDU 
 * resourceFileName : name of database topic to modify (Colors, CarPhysicsData, Rims, and so on…).
 * resourceValues : a special value which must be built like this :
 <identifier1>|<your value 1>||<identifier2>|<your value 2>||…
+
 ## Comments
 Please check your identifiers!
 If identifier does not exist, a new resource will be added; otherwise existing resource with same
 identifier will be updated.
+
 ## Making uninstaller
 Again, there’s no dedicated instruction for this. Just re-use updateResource but this time giving
 resourceValues parameter the default value.
