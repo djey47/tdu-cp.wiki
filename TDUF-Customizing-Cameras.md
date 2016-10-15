@@ -10,8 +10,6 @@ Given its #id, you can create a brand new camera set from it.
 - You can't clone a camera set to replace an existing one. TDUF won't let you do that. Fortunately.
 - Some camera set numbers cannot be cloned properly and will make game crash at start. That's the case of following ones: **15**. This might be related of the poor view count of these cameras (less than 4).
 
-
-
 ### Syntax:
 
     CameraTool copy-set -i "cameras.bin" -o "new cameras.bin" -s sourceCameraIdentifier -t newCameraIdentifier
@@ -36,7 +34,11 @@ and so on...
 ## B. Duplicate many camera sets
 _Available from TDUF v1.8.0_
 
-Similar to previous operation, this one allows to duplicate many camera sets at once (way quicker). List of source and target camera identifiers is given by an external file.
+Similar to previous operation, this one allows to duplicate many camera sets at once (way quicker). All source and target camera identifiers are given by an external file.
+
+### Warnings!
+- source identifiers must refer to an existing camera identifier, otherwise TDUF will crash
+- target identifiers must refer to a non-existing camera identifier, otherwise TDUF will ignore.
 
 ### Syntax: 
 
@@ -46,22 +48,23 @@ Each line from external file (cameras.txt) having following format :
 
     <source identifier>;<target identifier>
 
-### Steps:
-
-1. Let's take a clean Cameras.bin file; you will find it in latest TDUMT package (**xml** folder)
-1. Create a new cameras.txt file, with contents matching this example:
+As an example:
 
     122;316
     204;254
     204,255
     204;256
 
-, depending on how many sets you wanna create. Number before semi-colon (;) is an existing identifier, number after is identifier of camera set you want to bve created.
+### Steps:
+
+1. Let's take a clean Cameras.bin file; you will find it in latest TDUMT package (**xml** folder)
+1. Create a new cameras.txt file, with contents matching example above, depending on how many sets you wanna create. Number before semi-colon (;) is an existing identifier, number after is identifier of set you want to be created.
+
 1. Run TDUF, type and execute: 
 
         CameraTool copy-sets -i "path to clean cameras.bin" -o "path to game\Euro\Bnk\Database\cameras.bin" -b "path to created cameras.txt"
 
-1. If success, the in-game cameras.bin file will get new cameras sets available (ranging from 1 + **BASE** to 10000 + **BASE** ), feel free to link them to existing vehicle slots in CarPhysicsData topic from TDU database (using TDUMT, Installer files, TDUPE....).
+1. If success, the in-game cameras.bin file will get new cameras sets available, feel free to link them to existing vehicle slots in CarPhysicsData topic from TDU database (using TDUMT, Installer files, TDUPE....).
 1. That's all!
 
 ## C. Re-use a view from a set to another
