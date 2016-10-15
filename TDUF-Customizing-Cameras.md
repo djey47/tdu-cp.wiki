@@ -33,14 +33,18 @@ Note that for next changes you will have to pick previously modified cameras.bin
 
 and so on...
 
-## B. Duplicate all genuine camera sets (alpha)
-_Warning: this feature is broken and as such will not be present in future (>= 1.7.0) releases._
+## B. Duplicate many camera sets
+_Available from TDUF v1.8.0_
 
-Genuine are all camera sets ranging from #1 to #10000. TDU with Megapack gets 149 camera sets.
+Similar to previous operation, this one allows to duplicate many camera sets at once (way quicker). List of source and target camera identifiers is given by an external file.
 
 ### Syntax: 
 
-    CameraTool copy-all-sets -i "cameras.bin" -o "new cameras.bin" -t baseOfNewCameraIdentifiers
+    CameraTool copy-sets -i "cameras.bin" -o "new cameras.bin" -b "cameras.txt"
+
+Each line from external file (cameras.txt) having following format : 
+
+    <source identifier>;<target identifier>
 
 ### Steps:
 
