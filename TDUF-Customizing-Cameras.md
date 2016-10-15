@@ -5,7 +5,7 @@ TDUF toolset must be installed and working normally. See TDUF thread and **READM
 Given its #id, you can create a brand new camera set from it.
 
 ### Warnings!
-- You can't clone a camera set to replace an existing one. TDUF won't let you do that. Fortunately.
+- You can't clone a camera set to replace an existing one. TDUF won't let you do that and thus ignore. Fortunately.
 - Some camera set numbers cannot be cloned properly and will make game crash at start. That's the case of following ones: **15**. This might be related of the poor view count of these cameras (less than 4).
 
 ### Syntax:
@@ -36,7 +36,8 @@ Similar to previous operation, this one allows to duplicate many camera sets at 
 
 ### Warnings!
 - source identifiers must refer to an existing camera identifier, otherwise TDUF will crash
-- target identifiers must refer to a non-existing camera identifier, otherwise TDUF will ignore.
+- target identifiers must refer to a non-existing camera identifier, otherwise TDUF will ignore
+- see also warnings from previous operation.
 
 ### Syntax: 
 
