@@ -44,11 +44,11 @@ Similar to previous operation, this one allows to duplicate many camera sets at 
 
     CameraTool copy-sets -i "cameras.bin" -o "new cameras.bin" -b "cameras.txt"
 
-Each line from external file (cameras.txt) having following format : 
+Each line from external file having following format : 
 
     <source identifier>;<target identifier>
 
-As an example:
+As an example for cameras.txt:
 
     122;316
     204;254
