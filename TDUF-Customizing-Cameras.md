@@ -49,10 +49,17 @@ Each line from external file (cameras.txt) having following format :
 ### Steps:
 
 1. Let's take a clean Cameras.bin file; you will find it in latest TDUMT package (**xml** folder)
-1. Decide on the first number of new camera sets you wanna create. Note that numbers ranging from 1 to 10000 are reserved for genuine TDU. So use higher value; let's call it **BASE**.
+1. Create a new cameras.txt file, with contents matching this example:
+
+    122;316
+    204;254
+    204,255
+    204;256
+
+, depending on how many sets you wanna create. Number before semi-colon (;) is an existing identifier, number after is identifier of camera set you want to bve created.
 1. Run TDUF, type and execute: 
 
-        CameraTool copy-all-sets -i "path to clean cameras.bin" -o "path to game\Euro\Bnk\Database\cameras.bin" -t BASE
+        CameraTool copy-sets -i "path to clean cameras.bin" -o "path to game\Euro\Bnk\Database\cameras.bin" -b "path to created cameras.txt"
 
 1. If success, the in-game cameras.bin file will get new cameras sets available (ranging from 1 + **BASE** to 10000 + **BASE** ), feel free to link them to existing vehicle slots in CarPhysicsData topic from TDU database (using TDUMT, Installer files, TDUPE....).
 1. That's all!
