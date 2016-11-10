@@ -81,7 +81,7 @@ Above won't appear automatically in car dealers or V-Rents. To do so, please fol
 ### Racing against them / riding with them
 By default, those new slots are not meant to be used by AI drivers (bots). To race against particular vehicle or meet it in Offline mode, you may be interested by this tutorial: [TDUF Bot Vehicle](https://github.com/djey47/tdu-cp/wiki/TDUF-Bot-Vehicle)
 
-## TDUF Installer
+## Automatic install: TDUF Installer
 Another way of installing mods onto new slots is TDUF Installer (to be released).
 
  
