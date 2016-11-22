@@ -177,7 +177,19 @@ _Coming soon_
 3. Choose fields to export (none selected = all exported)
 4. Choose patch file to be created.
 
-## Generating mini-patch from/to TDUMT (.pch) files
+## Compatibility with first gen tools
+
+### Applying a TDUPE performance pack (.tdupk)
+1. TDU database must be extracted to JSON format
+2. Execute:
+
+        DatabaseTool apply-tdupk -j <extractedDirectory> -p <packFileName> -r <REF> -f <fields>
+, where:
+* _packFileName_ is name and location to source TDUPE file
+* _topic_ is one of the following: AFTERMARKET_PACKS, CAR_PHYSICS_DATA, CAR_COLORS, RIMS, etc.
+* _REF_ is an entry reference to apply performance pack to. Not required, defaults to reference in tdupk file.
+
+### Generating mini-patch from/to TDUMT (.pch) files
 
 If provided TDUF patch as source, a PCH file will be generated. And vice-versa.
 
@@ -186,4 +198,5 @@ Execute:
       DatabaseTool convert-patch -p <patchFileName>
 
 , where _patchFileName_ is name and location to source patch file.
+
 
