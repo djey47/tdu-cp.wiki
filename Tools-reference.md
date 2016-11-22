@@ -17,7 +17,6 @@ This section deals with using modding tools to modify TDU files and database.
 * [[Tutorials: Reverse-engineer TDU files|TDUF-Reverse-Engineering-Files]]
 * [[File structure reference|TDUF-File-Structure-Reference]]
 * [[Patching system reference|TDUF-Patching-System]]
-* [[Importing / Exporting data|TDUF-Importing-Exporting-Data]]
 
 
 ## TDUMT documentation
