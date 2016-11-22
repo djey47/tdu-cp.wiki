@@ -8,7 +8,9 @@ This is your ultimate database editing tool! Unlike TDUMT or TDUPE, it covers al
 * **Save** (may take a while). Database is repacked automatically.
 
 ## Screenshots
-![Empty editor](https://github.com/djey47/tdu-cp/raw/master/resources/wiki/tduf-database-editor-empty.png)
+_Empty editor:_
+_![Empty editor](https://github.com/djey47/tdu-cp/raw/master/resources/wiki/tduf-database-editor-empty.png)_
+_Loaded database:_
 ![Loaded database](https://github.com/djey47/tdu-cp/raw/master/resources/wiki/tduf-database-editor-loaded.png)
 
 # Check and Fix database
