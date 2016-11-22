@@ -179,11 +179,11 @@ _Coming soon_
 
 ## Generating mini-patch from/to TDUMT (.pch) files
 
-If provided TDUF patch, a PCH file will be generated. And vice-versa.
+If provided TDUF patch as source, a PCH file will be generated. And vice-versa.
 
 Execute:
 
-        DatabaseTool convert-patch -p <patchFileName>
+      DatabaseTool convert-patch -p <patchFileName>
 
-, where _patchFileName_ is name and location to source patch file (either .mini.json or .pch one).
+, where _patchFileName_ is name and location to source patch file.
 
