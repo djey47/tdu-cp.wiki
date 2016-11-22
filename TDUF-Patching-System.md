@@ -164,6 +164,7 @@ _Coming soon_
 2. Execute:
 
         DatabaseTool gen-patch -j <extractedDirectory> -p <patchFileName> -t <topic> -r <REFs> -f <fields>
+
 , where:
 * _patchFileName_ is name and location to generated file
 * _topic_ is one of the following: AFTERMARKET_PACKS, CAR_PHYSICS_DATA, CAR_COLORS, RIMS, etc.
