@@ -159,17 +159,15 @@ _Coming soon_
 
 ## Generating mini-patch
 
-### From TDUPE (.tdupk)
-_TODO_
-
-### From TDUMT (.pch)
-_TODO_
-
 ### Command line 
 1. TDU database must be extracted to JSON format
 2. Execute:
 
         DatabaseTool gen-patch -j <preparedDatabaseDirectory> -p <patchFileName> -t <topic> -r <REFs> -f <fields>
+, where:
+* topic is one of the following: AFTERMARKET_PACKS, CAR_PHYSICS_DATA, CAR_COLORS, etc.
+* REFs is a range of entry references to be included, e.g "632567900" or "632567900,652567900"
+* fields is a range of field numbers to be included, e.g "1" or "1,2,3,10"
 
 ### DatabaseEditor 
 
@@ -177,3 +175,9 @@ _TODO_
 2. Choose entries to export (none selected = all exported)
 3. Choose fields to export (none selected = all exported)
 4. Choose patch file to be created.
+
+### From TDUPE (.tdupk)
+_TODO_
+
+### From TDUMT (.pch)
+_TODO_
