@@ -184,6 +184,7 @@ _Coming soon_
 2. Execute:
 
         DatabaseTool apply-tdupk -j <extractedDirectory> -p <packFileName> -r <REF> -f <fields>
+
 , where:
 * _packFileName_ is name and location to source TDUPE file
 * _topic_ is one of the following: AFTERMARKET_PACKS, CAR_PHYSICS_DATA, CAR_COLORS, RIMS, etc.
