@@ -22,3 +22,21 @@ This is your ultimate database editing tool! Unlike TDUMT or TDUPE, it covers al
 
 # Modify a displayed value
 _TODO_
+
+# Import / Export data
+Your database need no to be loaded before using any of these features.
+
+## Updating database
+Database Editor allows you to update current database from following sources:
+* TDUMT's pch files
+* TDUPE Performance Packs
+* TDUF Mini Patches, of course.
+
+## Getting data out!
+On the other hand, you may export current entry in any of these formats:
+* Update instruction contents for TDUMT's pch file
+* TDUPE Performance Packs
+* TDUF Mini Patches, of course.
+
+Note: TDUF Mini export gathers any information necessary for the current entry; it will include resources and linked entries eventually.
+Thus, I'd recommended to manually check and edit generated .mini.json file afterwards. This page may help with mini patches understanding: https://github.com/djey47/tdu-cp/wiki/TDUF-Patching-System
