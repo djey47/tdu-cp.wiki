@@ -163,11 +163,12 @@ _Coming soon_
 1. TDU database must be extracted to JSON format
 2. Execute:
 
-        DatabaseTool gen-patch -j <preparedDatabaseDirectory> -p <patchFileName> -t <topic> -r <REFs> -f <fields>
+        DatabaseTool gen-patch -j <extractedDirectory> -p <patchFileName> -t <topic> -r <REFs> -f <fields>
 , where:
-* topic is one of the following: AFTERMARKET_PACKS, CAR_PHYSICS_DATA, CAR_COLORS, etc.
-* REFs is a range of entry references to be included, e.g "632567900" or "632567900,652567900"
-* fields is a range of field numbers to be included, e.g "1" or "1,2,3,10"
+* _patchFileName_ is name and location to generated file
+* _topic_ is one of the following: AFTERMARKET_PACKS, CAR_PHYSICS_DATA, CAR_COLORS, RIMS, etc.
+* _REFs_ is a range of entry references to be included, e.g "632567900" or "632567900,652567900"
+* _fields_ is a range of field numbers to be included in a partial patch, e.g "1" or "1,2,3,10"
 
 ### DatabaseEditor 
 
