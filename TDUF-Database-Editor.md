@@ -29,16 +29,20 @@ _TODO_
 Your database need no to be loaded before using any of these features.
 
 ## Updating database
+Head to **Import** button.
+
 Database Editor allows you to update current database from following sources:
+* TDUF Mini Patches, of course
 * TDUMT's pch files
-* TDUPE Performance Packs
-* TDUF Mini Patches, of course.
+* TDUPE Performance Packs.
 
 ## Getting data out!
-On the other hand, you may export current entry in any of these formats:
-* Update instruction contents for TDUMT's pch file
-* TDUPE Performance Packs
-* TDUF Mini Patches, of course.
+Head to **Export** button.
 
-Note: TDUF Mini export gathers any information necessary for the current entry; it will include resources and linked entries eventually.
-Thus, I'd recommended to manually check and edit generated .mini.json file afterwards. This page may help with mini patches understanding: https://github.com/djey47/tdu-cp/wiki/TDUF-Patching-System
+You may export current entry in any of these formats:
+* TDUF Mini Patches, of course
+* Update instruction contents for TDUMT's pch file
+* TDUPE Performance Packs.
+
+_Note: TDUF Mini export gathers any information necessary for the current entry; it will include required resources and linked entries eventually._
+_Thus, I'd recommended to manually check and edit generated .mini.json file afterwards. This page may help with mini patches understanding: https://github.com/djey47/tdu-cp/wiki/TDUF-Patching-System_
