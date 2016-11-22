@@ -157,7 +157,7 @@ When applying patch file above, contents of property file will be used to fill t
 
 _Coming soon_
 
-## Generating mini-patch
+## Generating mini-patch from a database
 
 ### Command line 
 1. TDU database must be extracted to JSON format
@@ -177,8 +177,16 @@ _Coming soon_
 3. Choose fields to export (none selected = all exported)
 4. Choose patch file to be created.
 
-### From TDUPE (.tdupk)
-_TODO_
+## Generating mini-patch from TDUPE (.tdupk) or TDUMT (.pch) files
 
-### From TDUMT (.pch)
-_TODO_
+### Command line 
+1. TDU database must be extracted to JSON format
+2. Execute:
+
+        DatabaseTool convert-patch -j <extractedDirectory> -p <patchFileName> -t <topic> -r <REFs> -f <fields>
+, where:
+* _patchFileName_ is name and location to generated file
+* _topic_ is one of the following: AFTERMARKET_PACKS, CAR_PHYSICS_DATA, CAR_COLORS, RIMS, etc.
+* _REFs_ is a range of entry references to be included, e.g "632567900" or "632567900,652567900"
+* _fields_ is a range of field numbers to be included in a partial patch, e.g "1" or "1,2,3,10"
+
