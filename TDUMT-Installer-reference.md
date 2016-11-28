@@ -33,10 +33,21 @@ Here is a sample install.pch file: https://gist.github.com/djey47/0a6972415e33de
 
 ### Sections
 
+**properties**
+
+Expresses all information required by the installer software:
+* Mod name, description and version
+* REF of replaced vehicle
+* credits (roles)
+* dependencies and exclusions between install groups.
+
+**instructions**
+
+List of instructions to be applied according to selected groups in installer. See reference below.
+
 ### Instruction reference
-See this article: 
+See this article: https://github.com/djey47/tdu-cp/wiki/TDUMT-Patch-Instructions-Reference
  
 ## Uninstall
-
 Here is a sample install.pch file: https://gist.github.com/djey47/63fef1f5ed71e8c89339f548dfc65380
 
