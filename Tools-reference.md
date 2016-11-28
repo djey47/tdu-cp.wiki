@@ -6,12 +6,15 @@ This section deals with using modding tools to modify TDU files and database.
 **General**
 * [[Power-Edit TDU database|TDUF-Database-Editor]]
 * [[Distribute vehicle mods with new Installer Kit (future feature)|TDUF-Installer-Kit]]
+
 **Showroom (dealer) improvements**
 * [[Handle rim options|TDUF-Rims-Handling]]
 * [[Locate vehicles in dealers|TDUF-Locating-Vehicles]]
+
 **Tuning improvements**
 * [[Adjust engine behaviour with BTRQ Editor (external link)|http://forum.turboduck.net/threads/32963-btrq-editor-v04-adjust-the-performance-curves-of-car-engines]]
 * [[Manage tuning options for Aftermarket|TDUF-Aftermarket-Tuning]]
+
 **Other**
 * [[Change vehicle driven by AI|TDUF-Bot-Vehicle]]
 
@@ -19,8 +22,10 @@ This section deals with using modding tools to modify TDU files and database.
 **Database**
 * [[Tutorials: Convert database to JSON format|TDUF-Converting-Database]]
 * [[Patching system reference|TDUF-Patching-System]]
+
 **Vehicles**
 * [[Tutorials: Customize cameras|TDUF-Customizing-Cameras]]
+
 **Reverse-engineering of game files**
 * [[Tutorials: Reverse-engineer TDU files|TDUF-Reverse-Engineering-Files]]
 * [[File structure reference|TDUF-File-Structure-Reference]]
