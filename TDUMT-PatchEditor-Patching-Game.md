@@ -72,10 +72,11 @@ Then you should add an updateDatabase instruction with following parameters:
 * resourceValues : (the first number in your values above)|(your values above)
 
 that’s to say:
-    1243811857|1243811857<TAB>57465512<TAB>61976512<TAB>5487562<TAB>225<TAB>35<TAB>19<TAB>285<T
-AB>35<TAB>19<TAB>2000<TAB>6<TAB>57465512<TAB>550758512<TAB>550758512<TAB>0
+    1243811857|1243811857[TAB]57465512[TAB]61976512[TAB]5487562[TAB]225[TAB]35[TAB]19[TAB]285<[TAB]35[TAB]19[TAB]2000[TAB]6[TAB]57465512[TAB]550758512[TAB]550758512[TAB]0
 
-See instruction reference below about updateDatabase for details.
+, where [TAB] stands for tabulation character.
+
+See instruction reference about updateDatabase for details: https://github.com/djey47/tdu-cp/wiki/TDUMT-Patch-Instructions-Reference.
 
 
 _Putting install instructions into groups._
