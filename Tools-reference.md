@@ -7,9 +7,9 @@ This section deals with using modding tools to modify TDU files and database.
 * [[Power-Edit TDU database|TDUF-Database-Editor]]
 * [[Distribute vehicle mods with new Installer Kit (future feature)|TDUF-Installer-Kit]]
 
-**Showroom (dealer) improvements**
-* [[Handle rim options|TDUF-Rims-Handling]]
+**Showroom (dealer) customization**
 * [[Locate vehicles in dealers|TDUF-Locating-Vehicles]]
+* [[Handle rim options|TDUF-Rims-Handling]]
 
 **Tuning improvements**
 * [[Adjust engine behaviour with BTRQ Editor (external link)|http://forum.turboduck.net/threads/32963-btrq-editor-v04-adjust-the-performance-curves-of-car-engines]]
@@ -24,6 +24,7 @@ This section deals with using modding tools to modify TDU files and database.
 * [[Patching system reference|TDUF-Patching-System]]
 
 **Vehicles**
+* [[Tutorial: Converting mods to TDUCP (WIP)|Converting-Mods]]
 * [[Tutorials: Customize cameras|TDUF-Customizing-Cameras]]
 
 **Reverse-engineering of game files**
@@ -32,13 +33,20 @@ This section deals with using modding tools to modify TDU files and database.
 
 ## TDUMT documentation
 _Please note that some TDUMT aspects are now covered better with TDUF toolset._
-* [[Tutorial: Creating custom track to be played in multiplayer|TDUMT-TrackPack-Creating-Custom-Track-Multiplayer]]
-* [[Tutorial: Locating vehicle in dealer|TDUMT-VehicleManager-Locating-Vehicle-In-Dealer]]
-* [[Tutorial: Fixing damaged database|TDUMT-DatabaseEditor-Fixing-Damaged-Database]]
-* [[Tutorial: Converting mods to TDUCP|Converting-Mods]]
-* [[Game Patching and FAQ|TDUMT-PatchEditor-Patching-Game]]
+
+**General**
 * [[Installer reference|TDUMT-Installer-reference]]
+* [[Game Patching and FAQ|TDUMT-PatchEditor-Patching-Game]]
 * [[Patch Instructions reference|TDUMT-Patch-Instructions-Reference]]
+
+**Database**
+* [[Tutorial: Fixing damaged database|TDUMT-DatabaseEditor-Fixing-Damaged-Database]]
+
+**Showroom (dealer) customization**
+* [[Tutorial: Locating vehicle in dealer|TDUMT-VehicleManager-Locating-Vehicle-In-Dealer]]
+
+**Multiplayer**
+* [[Tutorial: Creating custom track to be played in multiplayer|TDUMT-TrackPack-Creating-Custom-Track-Multiplayer]]
 
 ## Other useful tools
 * [[Re-design TDUniverse with World Editor (external link)|http://forum.turboduck.net/threads/32786-test-drive-unlimited-world-editor-v004]]
