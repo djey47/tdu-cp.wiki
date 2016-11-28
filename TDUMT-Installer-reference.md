@@ -1,7 +1,7 @@
 This article only applies to TDU 'Mod And Play' installers, which have been used by many mods since 2009.
 
 # Files and folders layout
-Mod installer comes onto HDD this way:
+Mod installer comes onto HDD this way ([d] stands as directory, [f] as file):
 
 * **[d] patchs**: instructions and installed files (or packed files)
 * **[d] xml**: reference resources required by application
