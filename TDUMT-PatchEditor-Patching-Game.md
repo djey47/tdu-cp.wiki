@@ -69,7 +69,7 @@ TDUUT):
 Then you should add an updateDatabase instruction with following parameters:
 
 * resourceFileName : Rims
-* resourceValues : <the first number in your values above>|<your values above>
+* resourceValues : (the first number in your values above)|(your values above)
 
 that’s to say:
     1243811857|1243811857<TAB>57465512<TAB>61976512<TAB>5487562<TAB>225<TAB>35<TAB>19<TAB>285<T
