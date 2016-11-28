@@ -10,7 +10,7 @@ Two ways exist:
 
 - By hand, with a proper Text Editor
 
-- With Database Editor GUI (included in TDUF toolset).
+- With Database Editor GUI (included in TDUF toolset): [Power Edit](https://github.com/djey47/tdu-cp/wiki/TDUF-Database-Editor)
 
 # Patching current database for FULL version
 
