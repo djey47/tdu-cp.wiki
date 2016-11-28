@@ -64,9 +64,9 @@ _How to export parameters from a modified rim (e.g modified size) ?_
 
 Let’s start with the data of the rim you’ve extracted from game files (manually or via Dredgy’s
 TDUUT):
-    1243811857;57465512;61976512;5487562;225;35;19;285;35;19;2000;6;57465512;550758512;550758512;0
-;
-Then you should add an updateDatabase instruction with following parameters:
+    1243811857;57465512;61976512;5487562;225;35;19;285;35;19;2000;6;57465512;550758512;550758512;0;
+
+Then, you should add an updateDatabase instruction with following parameters:
 
 * resourceFileName : Rims
 * resourceValues : (the first number in your values above)|(your values above)
