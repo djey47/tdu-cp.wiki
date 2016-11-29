@@ -31,5 +31,4 @@ To clone an existing bot:
 
 ![Pick Bots profile](https://github.com/djey47/tdu-cp/raw/master/resources/wiki/tduf-database-editor-pick-bots-profile.png)
 ![Bots profile](https://github.com/djey47/tdu-cp/raw/master/resources/wiki/tduf-database-editor-bots-profile.png)
-
-
+![Cloned Bot](https://github.com/djey47/tdu-cp/raw/master/resources/wiki/tduf-database-editor-cloned-bot.png)
