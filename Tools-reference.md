@@ -61,4 +61,4 @@ _Please note that some TDUMT aspects are now covered better with TDUF toolset._
 * [[Re-design TDUniverse with World Editor (external link)|http://forum.turboduck.net/threads/32786-test-drive-unlimited-world-editor-v004]]
 
 # Credits
-Credits for external articles go to TDUCK community (mcv100, Milli, Speeder).
+Credits for external articles go to TDUCK community (civicmanvtec, JPTH, mcv100, Milli, Speeder).
