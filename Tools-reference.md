@@ -4,6 +4,8 @@ This section deals with using modding tools to modify TDU files and database.
 
 ## TDUF guides
 
+What TDUF is: http://forum.turboduck.net/threads/32570-djey-tduf-toolset-18
+
 ### Basic
 **General**
 * [[Power-Edit TDU database|TDUF-Database-Editor]]
@@ -34,6 +36,8 @@ This section deals with using modding tools to modify TDU files and database.
 * [[File structure reference|TDUF-File-Structure-Reference]]
 
 ## TDUMT documentation
+TDUMT official thread [@TDUCK website](http://forum.turboduck.net/threads/3739-djey-tdu-modding-tools-1163)
+
 _Please note that some TDUMT aspects are now covered better with TDUF toolset._
 
 **General**
