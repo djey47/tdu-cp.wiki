@@ -81,10 +81,10 @@ Check above tables to determine file names to be used; copy and rename mod files
 Above won't appear automatically in car dealers or V-Rents. To do so, please follow article: [Locating vehicles](https://github.com/djey47/tdu-cp/wiki/TDUF-Locating-Vehicles)
 
 ### Racing against them / riding with them
-By default, those new slots are not meant to be used by AI drivers (bots). To race against particular vehicle or meet it in Offline mode, you may be interested by this tutorial: [TDUF Bot Vehicle](https://github.com/djey47/tdu-cp/wiki/TDUF-Bot-Vehicle)
+By default, those new slots are not meant to be used by AI drivers (bots). To race against particular vehicle or meet it in Offline mode, you may be interested by this tutorial: [Bot Vehicles](https://github.com/djey47/tdu-cp/wiki/TDUF-Bot-Vehicle)
 
 ### Enabling tuners and upgrade packs
-Unlocked and new slots have no tuning options by default. If you wanna add feature on a slot, this article will help you doing so: [TDUF Aftermarket Tuning](https://github.com/djey47/tdu-cp/wiki/TDUF-Aftermarket-Tuning)
+Unlocked and new slots have no tuning options by default. If you wanna add feature on a slot, this article will help you doing so: [Aftermarket Tuning](https://github.com/djey47/tdu-cp/wiki/TDUF-Aftermarket-Tuning)
 
 ## Automatic install: TDUF Installer
 Another way of installing mods onto new slots is TDUF Installer (to be released).
