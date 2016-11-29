@@ -1,5 +1,7 @@
 This section deals with using modding tools to modify TDU files and database.
 
+
+
 ## TDUF guides
 
 ### Basic
@@ -54,3 +56,5 @@ _Please note that some TDUMT aspects are now covered better with TDUF toolset._
 ## Other useful tools
 * [[Re-design TDUniverse with World Editor (external link)|http://forum.turboduck.net/threads/32786-test-drive-unlimited-world-editor-v004]]
 
+# Credits
+Credits for external articles go to TDUCK community (mcv100, Milli, Speeder).
