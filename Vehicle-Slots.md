@@ -1,5 +1,7 @@
 # Reference
 
+This parts deals only about unlocked and added slots for TDUCP. To get a glimpse of the whole game contents, you might need to refer to this doc: [workingCopy.xlsx](https://github.com/djey47/tdu-cp/raw/master/resources/physics/tdupe/workingCopy.xlsx)
+
 ## Unlocked slots
 
 _Note : since 2.00A Release 2, every unlocked slot gets its own camera set. Identifier of set has been made the same as car identifier (that's why ID column has been renamed to ID/CAM)._
