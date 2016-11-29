@@ -4,7 +4,7 @@ This section deals with using modding tools to modify TDU files and database.
 
 ## TDUF guides
 
-What TDUF is: http://forum.turboduck.net/threads/32570-djey-tduf-toolset-18
+[What TDUF is](http://forum.turboduck.net/threads/32570-djey-tduf-toolset-18)
 
 ### Basic
 **General**
