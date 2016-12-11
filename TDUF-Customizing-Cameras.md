@@ -1,7 +1,21 @@
 ## Prerequisites
 TDUF toolset must be installed and working normally. See TDUF thread and **README** in zip archive for details.
 
-## A. Duplicate a single camera set
+TDU's cameras.bin file contains many camera sets. A set contains generally 4 driving views, matching the most important angles (to be customized upon vehicle mods) : Hood, Cockpit and their respective back view option. Each set has a unique identifier, often matching exactly identifier exactly (but not always), and can be attached to many vehicle slots at the same time (bad practice, though).
+
+Some sets contain a single view; those are limited and I don't recommend using them.
+
+## A. Available camera sets
+_Available from TDUF v1.9.0_
+
+Will simply give you the list of all camera sets contained in specified cameras.bin file.
+
+## B. Get info about a camera set
+_Available from TDUF v1.9.0_
+
+Makes it possible to get view properties for a particular camera set (you have to specify identifier of this set).
+
+## C. Duplicate a single camera set
 Given its #id, you can create a brand new camera set from it.
 
 ### Warnings!
@@ -29,7 +43,7 @@ Note that for next changes you will have to pick previously modified cameras.bin
 
 and so on...
 
-## B. Duplicate many camera sets
+## D. Duplicate many camera sets
 _Available from TDUF v1.8.0_
 
 Similar to previous operation, this one allows to duplicate many camera sets at once (way quicker). All source and target camera identifiers are given by an external file.
