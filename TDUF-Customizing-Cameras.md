@@ -13,15 +13,34 @@ _None_
 
 ### Syntax:
 
-    CameraTool list -i "cameras.bin"
+    CameraTool list -n -i "cameras.bin"
 
 ### Steps:
 1. You can choose any Cameras.bin file you want; you will find one in TDU Euro/Bnk/Database directory for example
 1. Run TDUF CLI, type and execute:
  
-        CameraTool list -i "path to cameras.bin"
+        CameraTool list -n -i "path to cameras.bin"
 
 1. That's all!
+
+### Output sample:
+
+    {
+  "cameraCount": 150,
+  "cameraIdentifiers": [
+    1,
+    15,
+    70,
+    71,
+    101,
+    102,
+    103,
+    105,
+    106,
+    107,
+    108,
+    110,
+
 
 
 ## B. Get info about a camera set
@@ -34,14 +53,14 @@ _None_
 
 ### Syntax:
 
-    CameraTool view-set -i "cameras.bin" -s cameraIdentiifier
+    CameraTool view-set -n -i "cameras.bin" -s cameraIdentiifier
 
 ### Steps:
 1. You can choose any Cameras.bin file you want
 1. Identify the number of camera set you want to have a look onto. Let's say you've taken **101** that is AC289's camera.
 1. Run TDUF CLI, type and execute:
  
-        CameraTool view-set -i "path to cameras.bin" -s 101
+        CameraTool view-set -n -i "path to cameras.bin" -s 101
 
 1. That's all!
 
