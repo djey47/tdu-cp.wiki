@@ -1,7 +1,5 @@
 This section deals with using modding tools to modify TDU files and database.
 
-
-
 ## TDUF guides
 
 [What TDUF is](http://forum.turboduck.net/threads/32570-djey-tduf-toolset-18)
@@ -23,9 +21,6 @@ This section deals with using modding tools to modify TDU files and database.
 * [[Change vehicle driven by AI|TDUF-Bot-Vehicle]]
 
 ### Advanced
-**Cameras**
-* [[Command line tools to handle cameras|TDUF-CLI-Cameras]]
-
 **Database**
 * [[Tutorials: Convert database to JSON format|TDUF-Converting-Database]]
 * [[Patching system reference|TDUF-Patching-System]]
