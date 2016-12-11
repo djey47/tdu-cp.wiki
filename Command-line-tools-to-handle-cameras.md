@@ -1,1 +1,0 @@
-Below are described all TDUF CLI commands to take control over vehicle cameras, used when driving
