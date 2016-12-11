@@ -65,24 +65,24 @@ _None_
 
      {
        "cameraSet" : {
-       "cameraIdentifier" : 1000,
-       "views" : [ {
-         "type" : "Cockpit",
-         "sourceCameraIdentifier" : 0,
-         "sourceType" : null,
-         "settings" : {
-          "TYPE" : "Cockpit",
-          "STEERING_WHEEL_TURN" : 50,
-          "STEERING_WHEEL_TILT" : 43,
-          "CAMERA_POSITION_X" : -67,
-          "CAMERA_POSITION_Y" : -123,
-          "CAMERA_POSITION_Z" : 44,
-          "VIEW_POSITION_X" : -67,
-          "VIEW_POSITION_Y" : 113,
-          "VIEW_POSITION_Z" : -77,
-          "BINOCULARS" : 57
-        },
-        ...
+         "cameraIdentifier" : 1000,
+         "views" : [ {
+           "type" : "Cockpit",
+           "sourceCameraIdentifier" : 0,
+           "sourceType" : null,
+           "settings" : {
+            "TYPE" : "Cockpit",
+            "STEERING_WHEEL_TURN" : 50,
+            "STEERING_WHEEL_TILT" : 43,
+            "CAMERA_POSITION_X" : -67,
+            "CAMERA_POSITION_Y" : -123,
+            "CAMERA_POSITION_Z" : 44,
+            "VIEW_POSITION_X" : -67,
+            "VIEW_POSITION_Y" : 113,
+            "VIEW_POSITION_Z" : -77,
+            "BINOCULARS" : 57
+         },
+         ...
      }
 
 ## C. Duplicate a single camera set
