@@ -1,26 +1,56 @@
 ## Prerequisites
 TDUF toolset must be installed and working normally. See TDUF thread and **README** in zip archive for details.
 
-TDU's cameras.bin file contains many camera sets. A set contains generally 4 driving views, matching the most important angles (to be customized upon vehicle mods) : Hood, Cockpit and their respective back view option. Each set has a unique identifier, often matching exactly identifier exactly (but not always), and can be attached to many vehicle slots at the same time (bad practice, though).
-
-Some sets contain a single view; those are limited and I don't recommend using them.
+TDU's cameras.bin file contains many camera sets. A set contains generally 4 driving views, matching the most important angles (to be customized upon vehicle mods) : Hood, Cockpit and their respective back view option. Each set has a unique identifier, often matching exactly identifier exactly (but not always), and can be attached to many vehicle slots at the same time (bad practice, though). Some sets contain a single view; those are limited and I don't recommend using them.
 
 ## A. Available camera sets
 _Available from TDUF v1.9.0_
 
-Will simply give you the list of all camera sets contained in specified cameras.bin file.
+Will simply give you the id list of all camera sets contained in specified cameras.bin file.
+
+### Warnings!
+_None_
+
+### Syntax:
+
+    CameraTool list -i "cameras.bin"
+
+### Steps:
+1. You can choose any Cameras.bin file you want; you will find one in TDU Euro/Bnk/Database directory for example
+1. Run TDUF CLI, type and execute:
+ 
+        CameraTool list -i "path to cameras.bin"
+
+1. That's all!
+
 
 ## B. Get info about a camera set
 _Available from TDUF v1.9.0_
 
 Makes it possible to get view properties for a particular camera set (you have to specify identifier of this set).
 
+### Warnings!
+_None_
+
+### Syntax:
+
+    CameraTool view-set -i "cameras.bin" -s cameraIdentiifier
+
+### Steps:
+1. You can choose any Cameras.bin file you want
+1. Identify the number of camera set you want to have a look onto. Let's say you've taken **101** that is AC289's camera.
+1. Run TDUF CLI, type and execute:
+ 
+        CameraTool view-set -i "path to cameras.bin" -s 101
+
+1. That's all!
+
 ## C. Duplicate a single camera set
 Given its #id, you can create a brand new camera set from it.
 
 ### Warnings!
 - You can't clone a camera set to replace an existing one. TDUF won't let you do that and thus ignore. Fortunately.
-- Some camera set numbers cannot be cloned properly and will make game crash at start. That's the case of following ones: **15**. This might be related of the poor view count of these cameras (less than 4).
+- Some camera set numbers cannot be cloned properly and will make game crash at start. That's the case of following ones: **15**. This might be related to the poor view count of these cameras (less than 4).
 
 ### Syntax:
 
