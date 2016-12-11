@@ -25,23 +25,20 @@ _None_
 
 ### Output sample:
 
-    {
-  "cameraCount": 150,
-  "cameraIdentifiers": [
-    1,
-    15,
-    70,
-    71,
-    101,
-    102,
-    103,
-    105,
-    106,
-    107,
-    108,
-    110,
-
-
+     {
+       "cameraCount": 150,
+       "cameraIdentifiers": [
+         1,
+         15,
+         70,
+         71,
+         101,
+         102,
+         103,
+         105,
+         ...
+       ]
+     }
 
 ## B. Get info about a camera set
 _Available from TDUF v1.9.0_
