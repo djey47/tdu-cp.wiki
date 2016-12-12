@@ -24,7 +24,7 @@ _None_
 1. That's all!
 
 ### Output sample:
-https://gist.github.com/djey47/f36c352423d5bfec03203d36b55bed82
+[Source](https://gist.github.com/djey47/f36c352423d5bfec03203d36b55bed82)
 
      {
        "cameraCount": 150,
@@ -63,6 +63,7 @@ _None_
 1. That's all!
 
 ### Sample output:
+[Source](https://gist.github.com/djey47/47045f24a7ad74c03111dd0efe1bb291)
 
      {
        "cameraSet" : {
