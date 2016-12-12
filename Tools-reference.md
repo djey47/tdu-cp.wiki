@@ -1,6 +1,6 @@
 This section deals with using modding tools to modify TDU files and database.
 
-## TDUF guides
+# TDUF guides
 
 [What TDUF is](http://forum.turboduck.net/threads/32570-djey-tduf-toolset-18)
 
@@ -34,8 +34,8 @@ This section deals with using modding tools to modify TDU files and database.
 **Reverse-engineering of game files**
 * [[Tutorials: Reverse-engineer TDU files|TDUF-Reverse-Engineering-Files]]
 * [[File structure reference|TDUF-File-Structure-Reference]]
-
-## TDUMT documentation
+***
+# TDUMT documentation
 TDUMT official thread [@TDUCK website](http://forum.turboduck.net/threads/3739-djey-tdu-modding-tools-1163)
 
 _Please note that some TDUMT aspects are now covered better with TDUF toolset._
