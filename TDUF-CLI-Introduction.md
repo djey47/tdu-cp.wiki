@@ -9,12 +9,12 @@ Once TDUF toolset started via TDUF-CLI shell script, a few tools are available. 
     [ToolName] [command] [options]
 
 ## ToolName
-DatabaseTool, CameraTool, ... execute **intro** command to know which can be used.
+Possible values: DatabaseTool, CameraTool, ... execute **intro** command to know which can be used.
 
 ## Command
 That's a particular operation which belongs to forementioned tool. e.g **unpack-all** for DatabaseTool.
 
-Please note that entering ToolName only will display examples of supported commands with some options.
+Please note that entering only tool name will display examples of supported commands with some options.
 
 ## Options
 Indicate to command on what and how it should work. An option is prefixed with a single minus sign (-) or double one (--) according to case. Order does not matter, and many options can be present at once.
