@@ -24,7 +24,7 @@ _None_
 1. That's all!
 
 ### Output sample:
-
+<script src="https://gist.github.com/djey47/f36c352423d5bfec03203d36b55bed82.js"></script>
      {
        "cameraCount": 150,
        "cameraIdentifiers": [
