@@ -9,7 +9,7 @@ Credits for external articles go to TDUCK community (civicmanvtec, JPTH, mcv100,
 
 [What TDUF is: official thread](http://forum.turboduck.net/threads/32570-djey-tduf-toolset-18)
 
-### Basic
+## Basic use (Graphical User Interface)
 **General**
 * [[Power-Edit TDU database|TDUF-Database-Editor]]
 * [[Distribute vehicle mods with new Installer Kit (future feature)|TDUF-Installer-Kit]]
@@ -25,7 +25,7 @@ Credits for external articles go to TDUCK community (civicmanvtec, JPTH, mcv100,
 **Other**
 * [[Change vehicle driven by AI|TDUF-Bot-Vehicle]]
 
-### Advanced
+## Advanced (Command Line Interface)
 [[An introduction to CLI tools: README first!|TDUF CLI Introduction]]
 
 **Database**
