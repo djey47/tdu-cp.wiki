@@ -21,6 +21,8 @@ This section deals with using modding tools to modify TDU files and database.
 * [[Change vehicle driven by AI|TDUF-Bot-Vehicle]]
 
 ### Advanced
+* [[Introduction to CLI tools|TDUF CLI Introduction]]
+
 **Database**
 * [[Tutorials: Convert database to JSON format|TDUF-Converting-Database]]
 * [[Patching system reference|TDUF-Patching-System]]
