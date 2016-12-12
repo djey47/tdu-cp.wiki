@@ -133,12 +133,16 @@ Each line from external file having following format :
 
     <source identifier>;<target identifier>
 
+**Warning: file must end with at least an empty line!**
+
 As an example for cameras.txt:
+[Source](https://gist.github.com/djey47/98b28718329b79d94ebdc78574b9dd52)
 
     122;316
     204;254
     204,255
     204;256
+     
 
 ### Steps:
 
