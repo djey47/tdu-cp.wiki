@@ -17,13 +17,17 @@ That's a particular operation which belongs to forementioned tool. e.g **unpack-
 Please note that entering ToolName only will display examples of supported commands with some options.
 
 ## Options
-Indicate to command on what and how it should work. An option is prefixed with a single minus sign (-) or double one (--) according to case.
+Indicate to command on what and how it should work. An option is prefixed with a single minus sign (-) or double one (--) according to case. Order does not matter, and many options can be present at once.
+
+Some options are self sufficient, some need to be followed by a value (useful for file names, identifiers etc.)
 
 There are many option kinds:
 
 ### Generic options
-Can be used 
+Can be used for any operation, for example **-n** for normalized display, or **-v** for more verbose output (to track potential bugs and crashes).
 
 ### Mandatory
+They will be required to perform particular action.
 
 ### Optional 
+Not required; if omitted, a default value will be used instead.
