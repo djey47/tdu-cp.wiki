@@ -1,8 +1,13 @@
 This section deals with using modding tools to modify TDU files and database.
 
+# Credits
+Credits for external articles go to TDUCK community (civicmanvtec, JPTH, mcv100, Milli, Speeder).
+
+***
+
 # TDUF guides
 
-[What TDUF is](http://forum.turboduck.net/threads/32570-djey-tduf-toolset-18)
+[What TDUF is: official thread](http://forum.turboduck.net/threads/32570-djey-tduf-toolset-18)
 
 ### Basic
 **General**
@@ -62,5 +67,3 @@ _Please note that some TDUMT aspects are now covered better with TDUF toolset._
 ## Other useful tools
 * [[Re-design TDUniverse with World Editor (external link)|http://forum.turboduck.net/threads/32786-test-drive-unlimited-world-editor-v004]]
 
-# Credits
-Credits for external articles go to TDUCK community (civicmanvtec, JPTH, mcv100, Milli, Speeder).
