@@ -96,18 +96,20 @@ _None_
 ```
 [Full source](https://gist.github.com/djey47/47045f24a7ad74c03111dd0efe1bb291)
 
-## C. Duplicate a single camera set
+## C. Duplicate camera set(s)
+
+### a. Single camera set at once
 Given its #id, you can create a brand new camera set from it.
 
-### Warnings!
+**Warnings!**
 - You can't clone a camera set to replace an existing one. TDUF won't let you do that and thus ignore. Fortunately.
 - Some camera set numbers cannot be cloned properly and will make game crash at start. That's the case of following ones: **15**. This might be related to the poor view count of these cameras (less than 4).
 
-### Syntax:
+**Syntax:**
 
     CameraTool copy-set -i "cameras.bin" -o "new cameras.bin" -s sourceCameraIdentifier -t newCameraIdentifier
 
-### Steps:
+**Steps:**
 1. First time, let's take a clean Cameras.bin file; you will find one in latest TDUMT or TDUCP package
 1. Identify the number of camera set you want to copy. You can find it with TDUF, TDUMT or TDUPE: let's say you've taken **101** that is AC289's camera.
 1. Decide on the number of new camera set you wanna create. Note that some numbers may already be used by other genuine TDU vehicles. So use unused value; let's take **3101**.
@@ -124,17 +126,17 @@ Note that for next changes you will have to pick previously modified cameras.bin
 
 and so on...
 
-## D. Duplicate many camera sets
+### b. Many camera sets
 _Available from TDUF v1.8.0_
 
 Similar to previous operation, this one allows to duplicate many camera sets at once (way quicker). All source and target camera identifiers are given by an external file.
 
-### Warnings!
+**Warnings!**
 - source identifiers must refer to an existing camera identifier, otherwise TDUF will crash
 - target identifiers must refer to a non-existing camera identifier, otherwise TDUF will ignore
 - see also warnings from previous operation.
 
-### Syntax: 
+**Syntax:** 
 
     CameraTool copy-sets -i "cameras.bin" -o "new cameras.bin" -b "cameras.txt"
 
@@ -155,8 +157,7 @@ As an example for cameras.txt:
 ```
 [Full source](https://gist.github.com/djey47/98b28718329b79d94ebdc78574b9dd52)
 
-### Steps:
-
+**Steps:**
 1. Let's take a clean Cameras.bin file; you will find it in latest TDUMT package (**xml** folder)
 1. Create a new cameras.txt file, with contents matching example above, depending on how many sets you wanna create. Number before semi-colon (;) is an existing identifier, number after is identifier of set you want to be created.
 
@@ -167,12 +168,12 @@ As an example for cameras.txt:
 1. If success, the in-game cameras.bin file will get new cameras sets available, feel free to link them to existing vehicle slots in CarPhysicsData topic from TDU database (using TDUMT, Installer files, TDUPE....).
 1. That's all!
 
-## E. Re-use a view from a set to another
+## D. Re-use a view from a set to another
 _Available from TDUF v1.9.0_
 
 Given #id of source and target cameras + view type, you will be able to replace view in target camera by the one in source.
 
-## F. Customize view settings
+## E. Customize view settings
 _Available from TDUF v1.9.0_
 
 Gives control over known view settings of a given camera set.
