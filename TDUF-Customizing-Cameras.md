@@ -1,4 +1,4 @@
-** Table of contents **
+**Table of contents**
 
 	* [Prerequisites](#prerequisites)
 	* [A. Available camera sets](#a-available-camera-sets)
