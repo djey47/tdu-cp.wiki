@@ -25,7 +25,7 @@ _None_
 
 ### Output sample:
 [Source](https://gist.github.com/djey47/f36c352423d5bfec03203d36b55bed82)
-
+```json
      {
        "cameraCount": 150,
        "cameraIdentifiers": [
@@ -40,6 +40,7 @@ _None_
          ...
        ]
      }
+```
 
 ## B. Get info about a camera set
 _Available from TDUF v1.9.0_
