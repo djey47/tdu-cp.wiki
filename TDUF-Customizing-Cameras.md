@@ -64,8 +64,7 @@ _None_
 1. That's all!
 
 ### Sample output:
-[Source](https://gist.github.com/djey47/47045f24a7ad74c03111dd0efe1bb291)
-
+```json
      {
        "cameraSet" : {
          "cameraIdentifier" : 1000,
@@ -87,6 +86,8 @@ _None_
          },
          ...
      }
+```
+[Full source](https://gist.github.com/djey47/47045f24a7ad74c03111dd0efe1bb291)
 
 ## C. Duplicate a single camera set
 Given its #id, you can create a brand new camera set from it.
@@ -137,13 +138,15 @@ Each line from external file having following format :
 **Warning: file must end with at least an empty line!**
 
 As an example for cameras.txt:
-[Source](https://gist.github.com/djey47/98b28718329b79d94ebdc78574b9dd52)
 
+```csv
     122;316
     204;254
     204,255
     204;256
-     
+...
+```
+[Full source](https://gist.github.com/djey47/98b28718329b79d94ebdc78574b9dd52)
 
 ### Steps:
 
