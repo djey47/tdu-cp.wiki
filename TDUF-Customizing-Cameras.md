@@ -110,6 +110,7 @@ Given its #id, you can create a brand new camera set from it.
     CameraTool copy-set -i "cameras.bin" -o "new cameras.bin" -s sourceCameraIdentifier -t newCameraIdentifier
 
 **Steps:**
+
 1. First time, let's take a clean Cameras.bin file; you will find one in latest TDUMT or TDUCP package
 1. Identify the number of camera set you want to copy. You can find it with TDUF, TDUMT or TDUPE: let's say you've taken **101** that is AC289's camera.
 1. Decide on the number of new camera set you wanna create. Note that some numbers may already be used by other genuine TDU vehicles. So use unused value; let's take **3101**.
@@ -158,6 +159,7 @@ As an example for cameras.txt:
 [Full source](https://gist.github.com/djey47/98b28718329b79d94ebdc78574b9dd52)
 
 **Steps:**
+
 1. Let's take a clean Cameras.bin file; you will find it in latest TDUMT package (**xml** folder)
 1. Create a new cameras.txt file, with contents matching example above, depending on how many sets you wanna create. Number before semi-colon (;) is an existing identifier, number after is identifier of set you want to be created.
 
