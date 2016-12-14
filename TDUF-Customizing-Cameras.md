@@ -1,9 +1,9 @@
 **Table of contents**
 
-	* [Prerequisites](#prerequisites)
-	* [A. Available camera sets](#a-available-camera-sets)
-		* [Warnings!](#warnings)
-		* [Syntax:](#syntax)
+* [Prerequisites](#prerequisites)
+* [A. Available camera sets](#a-available-camera-sets)
+	* [Warnings!](#warnings)
+	* [Syntax:](#syntax)
 		* [Steps:](#steps)
 		* [Output sample:](#output-sample)
 	* [B. Get info about a camera set](#b-get-info-about-a-camera-set)
