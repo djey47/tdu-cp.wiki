@@ -202,27 +202,4 @@ Gives control over known view settings of a given camera set.
 
 **Sample output:**
 
-```json
-     {
-       "cameraSet" : {
-         "cameraIdentifier" : 1000,
-         "views" : [ {
-           "type" : "Cockpit",
-           "sourceCameraIdentifier" : 0,
-           "sourceType" : null,
-           "settings" : {
-            "TYPE" : "Cockpit",
-            "STEERING_WHEEL_TURN" : 50,
-            "STEERING_WHEEL_TILT" : 43,
-            "CAMERA_POSITION_X" : -67,
-            "CAMERA_POSITION_Y" : -123,
-            "CAMERA_POSITION_Z" : 44,
-            "VIEW_POSITION_X" : -67,
-            "VIEW_POSITION_Y" : 113,
-            "VIEW_POSITION_Z" : -77,
-            "BINOCULARS" : 57
-         },
-         ...
-     }
-```
-[Full source](https://gist.github.com/djey47/47045f24a7ad74c03111dd0efe1bb291)
+[Full source](https://gist.github.com/djey47/7f34c3a35baa300458bf8a5025a80645)
