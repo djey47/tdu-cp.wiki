@@ -175,3 +175,54 @@ Given #id of source and target cameras + view type, you will be able to replace 
 _Available from TDUF v1.9.0_
 
 Gives control over known view settings of a given camera set.
+
+**Syntax:**
+
+    CameraTool customize-set -n -i "cameras.bin" -c "config.json"
+
+**Steps:**
+
+1. You can choose any Cameras.bin file you want
+1. Identify the number of camera set you want to customize. Let's say you've taken **101** that is AC289's camera.
+1. Run TDUF CLI, type and execute:
+ 
+        CameraTool view-set -n -i "path to cameras.bin" -s 101
+
+1. Current camera settings will be displayed
+1. create a settings.json file with following contents: [Full source](https://gist.github.com/djey47/a7f3fc6c3fc20868d94c88b9c38051eb)
+1. Change its contents to your likings (you may safely remove lines of settings you don't wanna touch)
+1. Important: ensure **cameraIdentifier** value matches actual camera identifier (101 here)
+1. Here is an example of final settings file: [Full source](https://gist.github.com/djey47/0b0f8e809d3804809337a19dc69672f3)
+1. Save.
+1. Type and execute:
+ 
+        CameraTool customize-set -n -i "path to cameras.bin" -c "path to settings.json"
+
+1. Updated settings should appear, you're done!
+
+**Sample output:**
+
+```json
+     {
+       "cameraSet" : {
+         "cameraIdentifier" : 1000,
+         "views" : [ {
+           "type" : "Cockpit",
+           "sourceCameraIdentifier" : 0,
+           "sourceType" : null,
+           "settings" : {
+            "TYPE" : "Cockpit",
+            "STEERING_WHEEL_TURN" : 50,
+            "STEERING_WHEEL_TILT" : 43,
+            "CAMERA_POSITION_X" : -67,
+            "CAMERA_POSITION_Y" : -123,
+            "CAMERA_POSITION_Z" : 44,
+            "VIEW_POSITION_X" : -67,
+            "VIEW_POSITION_Y" : 113,
+            "VIEW_POSITION_Z" : -77,
+            "BINOCULARS" : 57
+         },
+         ...
+     }
+```
+[Full source](https://gist.github.com/djey47/47045f24a7ad74c03111dd0efe1bb291)
