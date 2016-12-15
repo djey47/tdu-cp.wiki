@@ -14,14 +14,11 @@ _Available from TDUF v1.9.0_
 
 Will simply give you the id list of all camera sets contained in specified cameras.bin file.
 
-### Warnings!
-_None_
-
-### Syntax:
+**Syntax:**
 
     CameraTool list -n -i "cameras.bin"
 
-### Steps:
+**Steps:**
 1. You can choose any Cameras.bin file you want; you will find one in TDU Euro/Bnk/Database directory for example
 1. Run TDUF CLI, type and execute:
  
@@ -29,7 +26,7 @@ _None_
 
 1. That's all!
 
-### Output sample:
+**Output sample:**
 [Source](https://gist.github.com/djey47/f36c352423d5bfec03203d36b55bed82)
 ```json
      {
