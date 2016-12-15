@@ -19,6 +19,7 @@ Will simply give you the id list of all camera sets contained in specified camer
     CameraTool list -n -i "cameras.bin"
 
 **Steps:**
+
 1. You can choose any Cameras.bin file you want; you will find one in TDU Euro/Bnk/Database directory for example
 1. Run TDUF CLI, type and execute:
  
@@ -50,14 +51,12 @@ _Available from TDUF v1.9.0_
 
 Makes it possible to get view properties for a particular camera set (you have to specify identifier of this set).
 
-### Warnings!
-_None_
-
-### Syntax:
+**Syntax:**
 
     CameraTool view-set -n -i "cameras.bin" -s cameraIdentiifier
 
-### Steps:
+**Steps:**
+
 1. You can choose any Cameras.bin file you want
 1. Identify the number of camera set you want to have a look onto. Let's say you've taken **101** that is AC289's camera.
 1. Run TDUF CLI, type and execute:
@@ -66,7 +65,8 @@ _None_
 
 1. That's all!
 
-### Sample output:
+**Sample output:**
+
 ```json
      {
        "cameraSet" : {
