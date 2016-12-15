@@ -1,9 +1,8 @@
 TDU's cameras.bin file contains many camera sets. A set contains generally 4 driving views, matching the most important angles (to be customized upon vehicle mods) : Hood, Cockpit and their respective back view option.
 
-Each set has a unique identifier, often matching identifier exactly (but not always), and can be attached to many vehicle slots at the same time (bad practice, though).
+Each set has a unique identifier, often matching vehicle identifier exactly (but not always), and can be attached to many vehicle slots at the same time (bad practice, though). Here are currently attached camera identifiers for TDUCP: https://github.com/djey47/tdu-cp/wiki/Vehicle-Slots
 
 Some sets contain a single view; those are limited and I don't recommend using them.
-
 
 
 
