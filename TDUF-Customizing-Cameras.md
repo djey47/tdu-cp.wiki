@@ -169,7 +169,12 @@ As an example for cameras.txt:
 ## D. Re-use a view from a set to another
 _Available from TDUF v1.9.0_
 
-Given #id of source and target cameras + view type, you will be able to replace view in target camera by the one in source.
+Given identifiers of source and target cameras, you will be able to replace view in target camera by one particular view in source.
+
+**Syntax:**
+
+    CameraTool use-views -n -i "cameras.bin" -c "config.json"
+
 
 ## E. Customize view settings
 _Available from TDUF v1.9.0_
