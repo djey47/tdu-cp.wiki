@@ -166,14 +166,16 @@ As an example for cameras.txt:
 1. If success, the in-game cameras.bin file will get new cameras sets available, feel free to link them to existing vehicle slots in CarPhysicsData topic from TDU database (using TDUMT, Installer files, TDUPE....).
 1. That's all!
 
-## D. Re-use a view from a set to another
+## D. Re-use view(s) from a set
 _Available from TDUF v1.9.0_
 
-Given identifiers of source and target cameras, you will be able to replace view in target camera by one particular view in source.
+Given identifiers of source and target cameras, you will be able to replace one or more view(s) in target camera by a particular view from sources.
 
 **Syntax:**
 
     CameraTool use-views -n -i "cameras.bin" -c "config.json"
+
+**Steps:**
 
 
 ## E. Customize view settings
