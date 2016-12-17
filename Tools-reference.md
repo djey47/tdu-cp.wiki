@@ -17,6 +17,7 @@ Credits for external articles go to TDUCK community (civicmanvtec, JPTH, mcv100,
 **Showroom (dealer) customization**
 * [[Locate vehicles in dealers|TDUF-Locating-Vehicles]]
 * [[Handle rim options|TDUF-Rims-Handling]]
+* [[Choose paint options|TDUF-Paint-Handling]]
 
 **Tuning improvements**
 * [[Adjust engine behaviour with BTRQ Editor (external link)|http://forum.turboduck.net/threads/32963-btrq-editor-v04-adjust-the-performance-curves-of-car-engines]]
