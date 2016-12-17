@@ -1,6 +1,6 @@
 Each one of TDUCP slots get 10 independent exterior color options available (count for original vehicles will vary). 
 
-Please note that paint options are useful in car dealers and for non-classic cars (G-class).
+Please note that paint options are useful in car dealers.
 
 ## Removing paint option
 1. **Load** game database with TDUF Database Editor
