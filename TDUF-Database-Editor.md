@@ -4,6 +4,7 @@ This is your ultimate database editing tool! Unlike TDUMT or TDUPE, it covers al
 * Launch **TDUF-database-gui.cmd** from Windows explorer
 * In Database Editor, browse location of TDU database BNK or JSON files
 * **Load** (may take a while)
+* To switch to another database topic, click **Settings** bar to unfold it, then select another profile
 * Make your changes
 * **Save** (may take a while). Database is repacked automatically.
 
