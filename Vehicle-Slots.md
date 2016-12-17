@@ -78,10 +78,10 @@ Check above tables to determine file names to be used; copy and rename mod files
 * You may enable more rims for the slot by setting rim number in the file name (e.g FILE_F_02.bnk), and be sure to [[enable additional rim options|TDUF-Rims-Handling]] in database!
 
 ### Exterior colors
-See this article to know how to manage available paint options for a slot: https://github.com/djey47/tdu-cp/wiki/TDUF-Paint-Handling
+See this article to know how to manage available paint options for a slot: [[Paint Handling|TDUF-Paint-Handling]]
 
 ### Buying those vehicles in dealers
-Above won't appear automatically in car dealers or V-Rents. To do so, please follow article: [Locating vehicles](https://github.com/djey47/tdu-cp/wiki/TDUF-Locating-Vehicles)
+Above won't appear automatically in car dealers or V-Rents. To do so, please follow article: [[Locating vehicles|TDUF-Locating-Vehicles]].
 
 ### Racing against them / riding with them
 By default, those new slots are not meant to be used by AI drivers (bots). To race against particular vehicle or meet it in Offline mode, you may be interested by this tutorial: [Bot Vehicles](https://github.com/djey47/tdu-cp/wiki/TDUF-Bot-Vehicle)
