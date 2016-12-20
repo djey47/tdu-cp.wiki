@@ -229,7 +229,7 @@ Gives control over known view settings of a given camera set.
 1. Save.
 1. Type and execute:
  
-        CameraTool customize-set -n -i "path to cameras.bin" -c "path to settings.json"
+        CameraTool customize-set -n -i "path to cameras.bin" -o "path to cameras.bin" -c "path to settings.json"
 
 1. Updated settings should appear, you're done!
 
