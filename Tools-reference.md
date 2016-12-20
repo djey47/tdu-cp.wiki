@@ -12,7 +12,7 @@ Credits for external articles go to TDUCK community (civicmanvtec, JPTH, mcv100,
 ## Basic use (Graphical User Interface)
 **General**
 * [[Power-Edit TDU database|TDUF-Database-Editor]]
-* [[Distribute vehicle mods with new Installer Kit (future feature)|TDUF-Installer-Kit]]
+* [[Adjust camera settings|TDUF-Database-Editor-Cameras]]
 
 **Showroom (dealer) customization**
 * [[Locate vehicles in dealers|TDUF-Locating-Vehicles]]
