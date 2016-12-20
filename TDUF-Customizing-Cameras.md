@@ -200,6 +200,10 @@ Basically, above file tells to replace 4 views from camera 101 with matching vie
 
 1. Updated settings should appear, you're done!
 
+**Sample output:**
+
+[Full source](https://gist.github.com/djey47/ec0ce5195d321ee652ca0c5c15d24ac3)
+
 ## E. Customize view settings
 _Available from TDUF v1.9.0_
 
