@@ -190,7 +190,7 @@ Basically, above file tells to replace 4 views from camera 101 with matching vie
 1. Current camera settings will be displayed
 1. Create a Config.json file based on above contents
 1. Choose better camera settings, let's say camera identifier **312** provide a better experience
-1. Change its contents to your likings (you may use other views from different cameras, or remove views you don't wanna touch)
+1. Change file contents to your likings (you may use other views from different cameras, or remove views you don't wanna touch)
 1. Important: ensure **cameraIdentifier** value matches actual camera identifier (101 here)
 1. Important: ensure all **sourceCameraIdentifier** values match better camera identifier (312 here)
 1. Save.
