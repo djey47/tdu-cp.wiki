@@ -176,6 +176,7 @@ Given identifiers of source and target cameras, you will be able to replace one 
     CameraTool use-views -n -i "cameras.bin" -c "config.json"
 
 **Config.json** is an external file, telling TDUF the views it should be using. You can start from provided file: 
+[Full source](https://gist.github.com/djey47/dc915c285d50ba59a476f0e000b7204c)
 
 **Steps:**
 
