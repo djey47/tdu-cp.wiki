@@ -1,1 +1,1 @@
-# Adjust camera settings with TDUF Database Editor
+# Adjust camera settings with Database Editor
