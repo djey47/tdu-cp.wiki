@@ -13,7 +13,7 @@ Thus there's a new tab for Cameras and IK settings in **Vehicle Slots** profile,
 Note:  changing settings for a view will affect all vehicles using the same camera set. As a result, I recommend using a dedicated camera set per slot. TDUCP already provides this, and in future updates you will be able to create new camera sets too!
 
 1. From current camera set, just select any available view in **Available views** list
-2. Selected view settings should appear in table below
+2. Selected view settings should appear in table 
 3. To change a particular value, double-click corresponding **Value** cell, enter new value then press ENTER.
 4. When all changes made, don't forget to hit save button, as always!
 
