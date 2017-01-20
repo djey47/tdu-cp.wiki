@@ -22,6 +22,6 @@ _Note:  changing settings for a view will affect all vehicles using the same cam
 4. Repeat previous step as needed
 5. When all changes made, don't forget to hit save button!
 
-Note: accepted value range for a setting is between -127 and 128, generally.
+_Note: accepted value range for a setting is between -127 and 128, generally._
 
 Hoping to add support for more settings in the future...
