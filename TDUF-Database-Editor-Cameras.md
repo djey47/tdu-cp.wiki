@@ -1,22 +1,27 @@
 # Adjust camera settings with Database Editor
 _From TDUF 1.10.0_
 
-Database Editor now reads any **cameras.bin** file located in same directory as your database files.
+Database Editor now knows how to reads any **cameras.bin** file located in same directory as your database files.
 
-Thus there's a new tab for Cameras and IK settings in **Vehicle Slots** profile, now.
+Thus there's a new tab for **Cameras and IKs** settings in **Vehicle Slots** profile. Following steps will assume you're already at this tab from now on.
 
 ## Change camera set for a vehicle slot
+### Steps
 1. From current slot, just select another camera set in **Available cameras** list. Like before, entering the camera identifier directly still works
 2. Don't forget to hit save button, as always!
 
-## Edit view properties
-Note:  changing settings for a view will affect all vehicles using the same camera set. As a result, I recommend using a dedicated camera set per slot. TDUCP already provides this, and in future updates you will be able to create new camera sets too!
+### Screens
 
+## Edit view properties
+_Note:  changing settings for a view will affect all vehicles using the same camera set. As a result, I recommend setting a dedicated camera set per slot. TDUCP already provides this, and in future updates you will be able to create new camera sets without TDUCP, too!_
+
+### Steps
 1. From current camera set, just select any available view in **Available views** list
 2. Selected view settings should appear in table 
 3. To change a particular value, double-click corresponding **Value** cell, enter new value then press ENTER.
-4. When all changes made, don't forget to hit save button, as always!
+4. Repeat previous step as needed
+5. When all changes made, don't forget to hit save button!
 
-Note: accepted value range is -127 to 128, generally.
+Note: accepted value range for a setting is between -127 and 128, generally.
 
-
+Hoping to add support for more settings in the future...
