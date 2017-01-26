@@ -27,8 +27,7 @@ _Note: negative values are accepted (may change in the future)_
 Hoping to add support for more settings in the future...
 
 ## Adding copy of camera set
-
-**From TDUF 1.11.0**
+_From TDUF 1.11.0_
 
 Long expected feature, allowing to get dedicated camera sets, on-demand!
 
