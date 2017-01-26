@@ -8,7 +8,7 @@ Thus there's a new tab for **Cameras and IKs** settings in **Vehicle Slots** pro
 ## Change camera set for a vehicle slot
 ### Steps
 1. From current slot, just select another camera set in **Available cameras** list. Like before, entering the camera identifier directly still works
-2. Don't forget to hit save button, as always!
+2. Don't forget to hit **save** button, as always!
 
 ### Screens
 
@@ -20,8 +20,12 @@ _Note:  changing settings for a view will affect all vehicles using the same cam
 2. Selected view settings should appear in table 
 3. To change a particular value, double-click corresponding **Value** cell, enter new value then press ENTER.
 4. Repeat previous step as needed
-5. When all changes made, don't forget to hit save button!
+5. When all changes made, don't forget to hit **save** button!
 
 _Note: negative values are accepted (may change in the future)_
 
 Hoping to add support for more settings in the future...
+
+## Adding copy of camera set
+M
+
