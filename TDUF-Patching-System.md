@@ -1,5 +1,5 @@
 Mini-patch concept is brought by TDUF, to replace TDUMT abilities (concerning database contents).
-Patch description is done via a different file format that is JSON. 
+Patch description is done via a different file format that is JSON. More info about JSON file format here: https://www.tutorialspoint.com/json/json_overview.htm
 
 ## Mini-patch reference
 
