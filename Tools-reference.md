@@ -36,6 +36,7 @@ Credits for external articles go to TDUCK community (civicmanvtec, JPTH, mcv100,
 **Vehicles**
 * [[Tutorial: Converting mods to TDUCP (WIP)|Converting-Mods]]
 * [[Tutorials: Customize cameras|TDUF-Customizing-Cameras]]
+* [[Cameras patching system reference|TDUF-Cameras-Patching-System]]
 
 **Reverse-engineering of game files**
 * [[Tutorials: Reverse-engineer TDU files|TDUF-Reverse-Engineering-Files]]
