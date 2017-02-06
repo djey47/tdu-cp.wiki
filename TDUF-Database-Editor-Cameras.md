@@ -51,6 +51,8 @@ You can export either current camera view, or all views, to a JSON file for shar
 4. Browse location of JSON file to generate
 5. That's all!
 
+_Note: More info about exported file format: https://github.com/djey47/tdu-cp/wiki/TDUF-Cameras-Patching-System_
+
 ## Importing view settings
 _From TDUF 1.11.0_
 
@@ -62,4 +64,6 @@ You can import multiple camera sets and their view(s) from a JSON file (created 
 3. Browse location of JSON file to import from
 4. Don't forget to hit **save** button!
 
-_Note: if JSON file contains single camera set identifier, conly urrent camera set will be updated by file contents; otherwise all camera sets matching identifiers will be updated_
+_Note: if JSON file contains single camera set identifier, only current camera set will be updated by file contents; otherwise all camera sets matching identifiers will be updated_
+
+_Note: More info about imported file format: https://github.com/djey47/tdu-cp/wiki/TDUF-Cameras-Patching-System_
