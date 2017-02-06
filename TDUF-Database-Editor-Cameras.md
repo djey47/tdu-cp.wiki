@@ -31,3 +31,35 @@ _From TDUF 1.11.0_
 
 Long expected feature, allowing to get dedicated camera sets, on-demand!
 
+### Steps
+1. From current slot, just select wanted camera set in **Available cameras** list
+2. Click **+** button at the right hand
+3. A popup will appear, asking you to enter an identifier for new set. Click **OK** to confirm
+4. New camera set will be automatically assigned to current slot
+5. Customize view settings to your likings
+6. When all changes made, don't forget to hit **save** button!
+
+## Exporting view settings
+_From TDUF 1.11.0_
+
+You can export either current camera view, or all views, to a JSON file for sharing or backup.
+
+### Steps
+1. From current slot, just select wanted camera set in **Available cameras** list
+2. Eventually, select view in **Available views** list
+3. Click **Export** button at the right hand, choose how many items you'll want to be exported
+4. Browse location of JSON file to generate
+5. That's all!
+
+## Importing view settings
+_From TDUF 1.11.0_
+
+You can import multiple camera sets and their view(s) from a JSON file (created above, for example).
+
+### Steps
+1. From current slot, just select camera set to be updated in **Available cameras** list
+2. Click **Import** button at the right hand, choose how many items you'll want to be exported
+3. Browse location of JSON file to import from
+4. Don't forget to hit **save** button!
+
+_Note: if JSON file contains single camera set identifier, conly urrent camera set will be updated by file contents; otherwise all camera sets matching identifiers will be updated_
