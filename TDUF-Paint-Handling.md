@@ -20,7 +20,7 @@ Please note that paint options are useful in car dealers, bike dealers or standa
 7. **Save**, and you're done!
 
 ## Editing associated interior schemes
-Each exterior color gets its own set of interiors.
+Each exterior color gets its own set of interiors, with maximum count of 15.
 
 1. You should be on the **Exterior** tab from **Vehicle slots** profile
 5. Click paint option you'd like to edit interiors
