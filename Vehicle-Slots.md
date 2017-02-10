@@ -69,12 +69,13 @@ _Notes:_
 Check above tables to determine file names to be used; copy and rename mod files accordingly:
 
 * **3D**: FILE.bnk (exterior), FILE_I.bnk (interior) in **Euro/Bnk/Vehicules**
-* **3D Rims**: FILE_F_01.bnk (front), FILE_R_01.bnk (rear) in **Euro/Bnk/Vehicules/Rim/Default**
+* **3D Rims**: FILE_F_01.bnk (front), FILE_R_01.bnk (rear) in **Euro/Bnk/Vehicules/Rim/<BRAND>**
 * **Sound**: FILE_audio.bnk in **Euro/Bnk/Sound/Vehicules**
 * **HUD**: FILE.bnk in **Euro/Bnk/FrontEnd/HiRes/Gauges**
 
 ### Notes about rims
-* If only one rim file provided for the mod (same rim model for front and rear), make sure to **replace rear file name as well**
+* Rim files for unlocked slots are hosted in a per-brand directory structure; rims for new slots will always be in **Default** subdirectory.
+* If only one rim file provided for the mod (same rim model for front and rear), make sure to **replace rear file name as well**8
 * You may enable more rims for the slot by setting rim number in the file name (e.g FILE_F_02.bnk), and be sure to [[enable additional rim options|TDUF-Rims-Handling]] in database!
 
 ### Exterior colors
