@@ -23,27 +23,27 @@ Please note that paint options are useful in car dealers, bike dealers or standa
 Each exterior color gets its own set of interiors, with maximum count of 15.
 
 1. You should be on the **Exterior** tab from **Vehicle slots** profile
-5. Click paint option you'd like to edit interiors
+5. In **Selectable Paintjobs**, click option you'd like to edit interiors
 6. Click the **Right arrow** button on the right-hand sidebar to switch to CarColors topic
-7. Head to **Interiors** tab and find interior entry you wanna be changed
-7. Click on **Right arrow** button to switch to Interiors topic
+7. Head to **Interior Sets** tab and find interior entry you wanna be changed
+7. Click on **Right arrow** button to switch to Interior topic
 7. Set color details to your likings
 7. **Save**, and you're done!
 
 Notes:
-* Default or shared interior settings should not be changed, otherwise it will affect other vehicles as well. I advise you to either pick (**Browse (...)** button) existing interior, or clone default interior (or any other) to your own. See below.
+* Default (11319636) or shared interiors should not be changed, otherwise it will affect other vehicles as well. I advise you to either pick (with **Browse (...)** button) an existing interior, or clone default interior (or any other) to your own. See below.
 
 ## Cloning interior entry
 1. You should be on the **Exterior** tab from **Vehicle slots** profile
-5. Click paint option you'd like to clone interiors
-6. Click the **Right arrow** button on the right-hand sidebar to switch to CarColors topic
-7. Head to **Interiors** tab and find interior entry you wanna be cloned
-7. Click on **Right arrow** button to switch to Interiors topic
-7. Click on **Clone (C)** button to create a copy of current entry
-7. Set details to your likings. At this step, new interior is not linked to any exterior color, still
-7. Repeat steps 1-4 above to display interior options for the vehicle of your choice
-7. Browse (**...**) available interior entries until you get the one you just created
-7. **Save**, and you're done!
+2. Click option you'd like to clone an interior
+3. Click the **Right arrow** button on the right-hand sidebar to switch to CarColors topic
+4. Head to **Interior Sets** tab and find interior entry you wanna be cloned
+5. Click on **Right arrow** button to switch to Interiors topic
+6. Click on **Clone (C)** button (top bar) to create a copy of current entry
+7. Set details to your liking. At this step, new interior is not linked to any exterior color, still
+8. Repeat steps 1-4 above to display interior options for the vehicle of your choice
+9. Browse (**...** button) available interior entries until you get the one you just created
+9. **Save**, and you're done!
 
 
 
