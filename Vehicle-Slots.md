@@ -75,7 +75,7 @@ Check above tables to determine file names to be used; copy and rename mod files
 
 ### Notes about rims
 * Rim files for unlocked slots are hosted in a per-brand directory structure; rims for new slots will always be in **Default** subdirectory.
-* If only one rim file provided for the mod (same rim model for front and rear), make sure to **replace rear file name as well**8
+* If only one rim file provided for the mod (same rim model for front and rear), make sure to **replace rear file name as well**
 * You may enable more rims for the slot by setting rim number in the file name (e.g FILE_F_02.bnk), and be sure to [[enable additional rim options|TDUF-Rims-Handling]] in database!
 
 ### Exterior colors
