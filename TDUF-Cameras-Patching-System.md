@@ -8,89 +8,91 @@ You'll find more info about JSON format [here](https://www.tutorialspoint.com/js
 ## Mini-patch reference
 
 ### Sample file
-A mini-patch file may contain one or more change actions.
+A mini-patch file may contain one or more change actions, for a single camera set to multiple ones
 
-    {
-        "changes" : [
-          {
-              "type" : "UPDATE",
-              "topic" : "CAR_PHYSICS_DATA",
-              "ref" : "63698541",
-              "values" : [ "63698541", .... ]              
-          },
-          {
-              "type" : "UPDATE_RES",
-              "topic" : "CAR_PHYSICS_DATA",
-              "ref" : "7856580",
-              "value" : "Zagato"              
-          }
-        ]
+````
+{
+  "changes" : [ {
+    "id" : "71",
+    "changes" : [ {
+      "viewKind" : "Cockpit",
+      "properties" : {
+        "TYPE" : "Cockpit",
+        "STEERING_WHEEL_TURN" : "25640",
+        "STEERING_WHEEL_TILT" : "47659",
+        "CAMERA_POSITION_X" : "16015",
+        "CAMERA_POSITION_Y" : "16215",
+        "CAMERA_POSITION_Z" : "-16611",
+        "VIEW_POSITION_X" : "16015",
+        "VIEW_POSITION_Y" : "16194",
+        "VIEW_POSITION_Z" : "16276",
+        "BINOCULARS" : "16697",
+        "UNKNOWN_1" : "14682",
+        "UNKNOWN_2" : "-8831",
+        "UNKNOWN_3" : "9112",
+        "UNKNOWN_4" : "-30119",
+        "UNKNOWN_5" : "-31545"
+      }
+    }, {
+      "viewKind" : "Hood",
+      "properties" : {
+        "TYPE" : "Hood",
+        "STEERING_WHEEL_TURN" : "11565",
+        "STEERING_WHEEL_TILT" : "32556",
+        "CAMERA_POSITION_X" : "15080",
+        "CAMERA_POSITION_Y" : "16195",
+        "CAMERA_POSITION_Z" : "-17040",
+        "VIEW_POSITION_X" : "15080",
+        "VIEW_POSITION_Y" : "16195",
+        "VIEW_POSITION_Z" : "16240",
+        "BINOCULARS" : "19265",
+        "UNKNOWN_1" : "16730",
+        "UNKNOWN_2" : "12272",
+        "UNKNOWN_3" : "-3353",
+        "UNKNOWN_4" : "12272",
+        "UNKNOWN_5" : "-3881"
+      }
     }
+  ]
+}
+````
 
 ### Specifying camera set identifier to update
 
-        "ref" : "63698541"
-_^ Example above will affect single entry having 63698541 for REF._
-
-### New/updated values
-* For resource, use _value_ item:
-
-              "value" : "Zagato"
-
-* For complete entry, use _values_ item:
-
-              "values" : [ "63698541", .... ]
+        "id" : "71"
+_^ Example above will affect single camera view set having 71 for identifier (that is Caterham Superlight's, in fact)._
 
 
 ### Smart Patching System (SPS)
-This feature allows you to use placeholders instead of real data in following items: **ref**, **value**, **values**.
+This feature allows you to use placeholders instead of real data in following items: **id**, **properties**.
 
 A placeholder is a convenient way to provide data without knowing exact value at the time your patch is created. That exact value can be given later by a properties file, with name matching your mini patch one.
 
-e.g a _patch.mini.json_ file with placeholder,
+e.g a _patch.cam.json_ file with placeholder,
 
     {
         "changes" : [
           {
-              "type" : "UPDATE_RES",
-              "topic" : "CAR_PHYSICS_DATA",
-              "ref" : "{MYREF}",
-              "value" : "{MYNAME}"              
+              "id" : "{CAM}",
+              "changes": [ ... ]
           }
         ]
     }
 
-Corresponding property file: _patch.mini.json.properties_,
+Corresponding property file: _patch.cam.json.properties_,
 
-    MYREF=7856580
-    MYNAME=Zagato
+    CAM=15
 
-When applying patch file above, contents of property file will be used to fill templates with provided values.
+When applying patch file above, contents of property file will be used to fill template with provided values.
 
 #### Special behaviour
 
-- When a placeholder does not have a value in property file:
+- When a placeholder does not have a value in property file, the patch can't be applied.
 
-    - If it's a **ref** item, it will be automatically generated. It will thus create a new resource or entry
+- To watch generated values after applying patch, have a look at _effective-cam.mini.json.properties_ file.
 
-    - If it's a particular placeholder (as **CARID**), it will be automatically generated
-
-    - If it's a **value** item (or part of **values**, **partialValues** items), the patch can't be applied.
-
-- To watch generated values after applying patch, have a look at _effective-patch.mini.json.properties_ file.
-
-## Applying mini-patch
+## Applying and generating mini-patches
 
 ### DatabaseEditor 
 
-1. Toolbar: **Import>TDUF patch**
-2. Choose patch file
-
-## Generating mini-patch from a database
-
-### DatabaseEditor 
-
-1. Toolbar: **Export>TDUF patch**
-2. Choose entries to export (none selected = all exported)
-3. Choose fields to export (none selected = all exported)
-4. Choose patch file to be created.
+See this article: [[TDUF-Database-Editor-Cameras]]
