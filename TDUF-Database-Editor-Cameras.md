@@ -1,7 +1,7 @@
 # Adjust camera settings with Database Editor
 _From TDUF 1.10.0_
 
-Database Editor now knows how to reads any **cameras.bin** file located in same directory as your database files.
+Database Editor now knows how to read any **cameras.bin** file located in same directory as your database files.
 
 Thus there's a new tab for **Cameras and IKs** settings in **Vehicle Slots** profile. Following steps will assume you're already at this tab from now on.
 
