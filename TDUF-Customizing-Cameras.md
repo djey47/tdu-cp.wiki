@@ -259,7 +259,7 @@ As an example for deletions.txt:
     108
     110
     ...
-...
+```
 
 **Steps:**
 
