@@ -236,3 +236,27 @@ Gives control over known view settings of a given camera set.
 **Sample output:**
 
 [Full source](https://gist.github.com/djey47/7f34c3a35baa300458bf8a5025a80645)
+
+## F. Delete view sets
+_Available from TDUF v1.12.0_
+
+Deletes all views with provided identifiers in a text file.
+
+**Syntax:**
+
+    CameraTool delete-sets -n -i "cameras.bin" -b "deletions.txt"
+
+**Steps:**
+
+1. You can choose any Cameras.bin file you want
+1. Identify the number of camera set you want to delete. Let's say you've taken **101** that is AC289's cameras.
+1. Create **deletions.txt** with following contents:
+```csv
+101
+```
+_Please note you are not limited to single cameras identifier; you can write down more identifiers, one per line.
+1. Run TDUF CLI, type and execute:
+ 
+        CameraTool delete-sets -n -i "path to cameras.bin" -b "deletions.txt"
+
+1. Updated cameras.bin file location should appear, you're done!
