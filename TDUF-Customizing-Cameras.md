@@ -246,15 +246,27 @@ Deletes all views with provided identifiers in a text file.
 
     CameraTool delete-sets -n -i "cameras.bin" -b "deletions.txt"
 
+Each line from **deletions.txt** file having following format : 
+
+    <source identifier>
+
+**Warning: file must end with at least an empty line!**
+
+As an example for deletions.txt:
+
+```csv
+    101
+    108
+    110
+    ...
+...
+
 **Steps:**
 
 1. You can choose any Cameras.bin file you want
 1. Identify the number of camera set you want to delete. Let's say you've taken **101** that is AC289's cameras.
-1. Create **deletions.txt** with following contents:
-```csv
-101
-```
-_Please note you are not limited to single cameras identifier; you can write down more identifiers, one per line.
+1. Create **deletions.txt** with following contents: **101**
+1. Please note you are not limited to single cameras identifier; when needed you can write down more identifiers, one per line.
 1. Run TDUF CLI, type and execute:
  
         CameraTool delete-sets -n -i "path to cameras.bin" -b "deletions.txt"
