@@ -12,7 +12,7 @@ Paragraphs below do expect you've already loaded current database and mapping in
 
 At first launch, TDUF Database Editor will ask game location to you. That is important step for mapping feature to function properly, so make sure you select TDU root folder accordingly.
 
-A **Bnk1.map** file must be present under **<TDUF root folder>/Euro/Bnk** (anyway, the game could not even get to main menu if Bnk1.map is missing :-) )
+A **Bnk1.map** file must be present under **[TDUF root folder]/Euro/Bnk** - anyway, the game could not even get to main menu if Bnk1.map is missing :-)
 
 ## Inspect file mappings
 ### Steps
