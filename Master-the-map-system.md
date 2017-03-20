@@ -8,7 +8,7 @@ TDU won't just load this bank. In short, there's a system which can't be disable
 Good news is that solutions exist:
 - Magic Map allows existing files to have size different from original ones.
 - TDUF Toolset has **MappingTool** to add missing entries in a Bnk1.map file (you should have fetched it already)
-- TDUF Database Editor (v1.12.0 and later) will include check and fix features for individual mappings.
+- TDUF Database Editor (v1.12.0 and later) includes check and fix features for individual mappings.
 
 So, an updated Bnk1.map file should always be included in a patch, unless no change on banks has been made (very rare case!).
 
