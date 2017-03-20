@@ -13,6 +13,7 @@ Credits for external articles go to TDUCK community (civicmanvtec, JPTH, mcv100,
 **General**
 * [[Power-Edit TDU database|TDUF-Database-Editor]]
 * [[Adjust camera settings|TDUF-Database-Editor-Cameras]]
+* [[Inspect and fix file mapping|TDUF-Database-Editor-Mapping]]
 
 **Showroom (dealer) customization**
 * [[Locate vehicles in dealers|TDUF-Locating-Vehicles]]
