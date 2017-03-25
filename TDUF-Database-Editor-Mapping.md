@@ -36,4 +36,3 @@ For now, editor can fix one file entry at the time. To perform a global fix of y
 1. Select entry which has not been registered yet
 1. Click on **Register** button
 1. Don't forget to hit **Save** button in the top bar when you're done. Et voila!
-### Screens
