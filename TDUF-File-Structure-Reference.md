@@ -64,14 +64,24 @@ Note that **cryptoMode** set to 0 or 1 will make file to be automatically encryp
 - **signed** : true if value should be signed, false otherwise. When absent, value is considered as unsigned.
 - **size** : number of bytes used by this field (see _Size tricks_ below)
 - **subFields** : list of repeated fields (used when field type is a **REPEATER**)
+- **constantValue** : value of this field (will always be the same) - with hex format 0x[AA AA ...]
 
 ## Field types:
 - **TEXT** : clear text data (e.g.: MAP4)
 - **INTEGER** : an integer, numeric value (e.g.: 53)
 - **FPOINT** : a floating-point, numeric value (e.g.: 235,6547)
 - **GAP** : an area filled with 0's
+- **CONSTANT** : a value which will always be the same 
 - **UNKNOWN** : to be discovered still
 - **REPEATER** : embeds a list of complex values (with their own layout)
+
+Here is example of CONSTANT field def:
+
+        {
+          "name": "constant",
+          "type": "CONSTANT",
+          "constantValue": "0x[10 BE AD 86]",
+        },
 
 ## Size tricks:
 **Size** attribute is basically the number of bytes used by corresponding field, but with some exceptions:
@@ -79,6 +89,7 @@ Note that **cryptoMode** set to 0 or 1 will make file to be automatically encryp
 - When **REPEATER**, its meaning is the count of repeated items. It's not mandatory either - if omitted, the sub-items are expected to be repeated till the end of the file.
 - When **INTEGER** field type, only supported values are 1 or 2 or 4. 
 - When **FPOINT** field type, values 2 or 4 are supported.
+- When **CONSTANT** field type, value is not used, thus relying only on number of hex items in constantValue information.
 
 - Value of this attribute may also be a formula:
 
