@@ -31,6 +31,9 @@ This does apply to a number of database topics, though example below will focus 
 ### Screens
 
 ## Fix entries
+For now, editor can fix one file entry at the time. To perform a global fix of your registry, you should use Advanced CLI tools (MappingTool). Please refer to top of this article for more information.
 ### Steps
-
+1. Select entry which has not been registered yet
+1. Click on **Register** button
+1. Don't forget to hit **Save** button in the top bar when you're done. Et voila!
 ### Screens
