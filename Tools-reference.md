@@ -33,6 +33,8 @@ Credits for external articles go to TDUCK community (civicmanvtec, JPTH, mcv100,
 **Database**
 * [[Tutorials: Convert database to JSON format|TDUF-Converting-Database]]
 * [[Patching system reference|TDUF-Patching-System]]
+* [[Integrity check|TDUF-Check-Fix-Database]]
+* [[Dump and Gen operations|TDUF-Dump-Gen-Database]]
 
 **Vehicles**
 * [[Tutorial: Converting mods to TDUCP (WIP)|Converting-Mods]]
