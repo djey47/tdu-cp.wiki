@@ -27,7 +27,7 @@ Credits for external articles go to TDUCK community (civicmanvtec, JPTH, mcv100,
 **Other**
 * [[Change vehicle driven by AI|TDUF-Bot-Vehicle]]
 
-## Advanced
+## Advanced (Command Line Interface)
 [[An introduction to CLI tools: README first!|TDUF CLI Introduction]]
 
 **Database**
