@@ -5,7 +5,7 @@
 1. Update TDU database resources (all language files) to contain all new filenames (with TDUMT/TDUF DatabaseTool)
 1. Update TDU database topics to point previously created database resources for model, gauges, rims ... (with TDUF or installer)
 
-1.b - How to make TDU accept a new file in Euro/Bnk folder ? (manual steps)
+### How to make TDU accept a new file in Euro/Bnk folder ? (manual steps)
 Every file has a checksum, calculated value, based upon its relative location in Euro/Bnk folder. To allow TDU to load this file, an entry with right checksum must exist in Euro/Bnk/Bnk1.map file. 
 To get this checksum, one has to apply CRC-32 algorith to file location. Used settings:Please note that location string should be relative to Euro/Bnk directory, lower-case; directory separator is the slash symbol /.
 e.g: vehicules/a4_dtm.bnk => 0x405b4ffa (1079726074)
@@ -18,9 +18,11 @@ Change 'BitField' value in CarPhysics topic to 111. Also, make sure all other in
 2.b - How to add a vehicle slot in database
 There's no tool for that, still.
 Add a new entry in CarPhysics topic with a 'VehicleId' value that does not exist. Ensure that 'BitField' value is set to 111. Also, make sure all other information is complete (resource links, physics etc).
-2.c - Does a tutorial about adding new vehicles even exist ?
+
+### Does a tutorial about adding new vehicles even exist ?
 Yes, Tutorial: How add new car on TDU | turboduck forum
-3 - Which TDU files are currently handled or not ?
+
+### Which TDU files are currently handled or not ?
 2DB: textures - YES, good support (TDUMT 1.16)
 2DM/3DD/3DG: modeling data - YES, good support (ZModeler2)
 BIN: cameras - YES, incomplete support (TDUF, TDUMT 1.16, Camera Bin Editor)
@@ -33,6 +35,5 @@ PMI: World entities- YES, preliminary support (TDUF FileTool conversion + struct
 SHK: Havok physics for World map- NO (might be in the future)
 XMB : sound configuration - NO (might be in the future)
 
-4 - How to add a new brand with logos
-
+### How to add a new brand with logos
 There's no tool for that, still. Prefer using latest community patches with integrated brands and logos.
