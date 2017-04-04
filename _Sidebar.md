@@ -4,4 +4,5 @@
 * [[Converting vehicle mods|Converting-Mods]]
 * [[Tools reference|Tools-Reference]]
 * [[Useful game resources|TDU-Useful-Resources]]
-* [[Q&A|Common-issues-Q-and-A]]
+* [[Issues Q&A|Common-issues-Q-and-A]]
+* [[Modding FAQ|Modding-FAQ]]
