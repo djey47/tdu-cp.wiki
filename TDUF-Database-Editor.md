@@ -23,9 +23,6 @@ _Loaded database:_
 ## Screenshots
 ![Empty editor](https://github.com/djey47/tdu-cp/raw/master/resources/wiki/tduf-database-editor-check-result.png)
 
-# Modify a displayed value
-_TODO_
-
 # Import / Export data
 Your database need no to be loaded before using any of these features.
 
