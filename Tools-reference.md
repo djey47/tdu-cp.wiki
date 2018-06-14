@@ -50,6 +50,7 @@ Credits for external articles go to TDUCK community (civicmanvtec, JPTH, mcv100,
 
 # TDUMT documentation
 Now with project WIKI: https://github.com/djey47/tdumt/wiki
+
 TDUMT official thread [@TDUCK website](http://forum.turboduck.net/threads/3739-djey-tdu-modding-tools-1163)
 
 _Please note that some TDUMT aspects are now covered better with TDUF toolset._
