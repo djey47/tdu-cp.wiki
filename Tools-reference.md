@@ -31,6 +31,9 @@ Credits for external articles go to TDUCK community (civicmanvtec, JPTH, mcv100,
 ## Advanced (Command Line Interface)
 [[An introduction to CLI tools: README first!|TDUF CLI Introduction]]
 
+** File System**
+* [[Quick preview of Banks handling with FileTool|Working-with-TDU-Banks-(BNK)]]
+
 **Database**
 * [[Tutorials: Convert database to JSON format|TDUF-Converting-Database]]
 * [[Patching system reference|TDUF-Patching-System]]
