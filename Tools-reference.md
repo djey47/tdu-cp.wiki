@@ -21,7 +21,7 @@ Credits for external articles go to TDUCK community (civicmanvtec, JPTH, mcv100,
 * [[Choose paint options|TDUF-Paint-Handling]]
 
 **Tuning improvements**
-* [[Adjust engine behaviour with BTRQ Editor (external link)|http://forum.turboduck.net/threads/32963-btrq-editor-v04-adjust-the-performance-curves-of-car-engines]]
+* [[Adjust engine behaviour with BTRQ Editor (external link)|https://turboduck.net/forums/topic/33803-btrq-editor-v05-adjust-the-performance-curves-of-car-engines]]
 * [[Manage tuning options for Aftermarket|TDUF-Aftermarket-Tuning]]
 
 **Other**
