@@ -2,30 +2,30 @@ TDU SPOTS
 =========
 
 ## Questions
-- Are spots reserved on Level files ? In Area-x-y.bnk
 - What is the role of MSSDB.bin? Looks like it can be deleted without issues...
 	Is it kind of reference file for development?
-- There are 7 car wash ECW spots... what's disabling them ? Missing in per sector file??
-- Tire rack present in database but not visible +> missing files? add to spot database EAM_O_9757
+- Are spots reserved on Level files ? In Area-x-y.bnk
+- There are 7 car wash (ECW) spots... what's disabling them ? Missing in per sector file?
+- Tire rack present in database but not visible... missing files?
 - 10 car rental spots in database but only 8 visible .... ?
-- spotype / spotSubType
+- Find all values for spotType / spotSubType
 - Are per sector spots required to display on map?
 - Thumbnails : packed file directory and names matter??
 
 ## App ideas
-- Map with coordinates finder: select, search ..., displaying areas and sectors
-
+- Map with coordinates finder: select, search ..., displaying areas and sectors, displayling enabled spots with filter ..
 
 ## Files
 
 ### SPOT DATABASE
 Euro/Bnk/Database/MSSDB.bin => unused?
 
-
-Euro/Bnk/Level/Hawai/HawaiSpt.bnk => TODO
+Euro/Bnk/Level/Hawai/HawaiSpt.bnk => WIP
 Contains .spt files
+
+#### Global
 Root: Hawai.spt, binary file for spot info on map
-	+ spotIdentifier: 8 bytes STRING, {sv_8H_9 read, ECD_8H_9602 real => 602 put at the beginning
+	+ spotIdentifier: 8 bytes STRING, e.g {sv_8H_9 read, ECD_8H_9602 real => 602 put at the beginning
 		E 69d
 		C 67d
 		D 68d
@@ -39,21 +39,21 @@ Root: Hawai.spt, binary file for spot info on map
 		v 118d
 	+ spotEntry: 64 bytes
 Attempt to duplicate a car rental : ECR_7873 to ECR_7874 (id |vR_A_78 to |wR_A_78)
-	+ headerEntryZoneSizePlus16 : added 64 +> 30736 to 30800
+	+ headerEntryZoneSizePlus16 : added 64 => 30736 to 30800
 	+ added front end all res spot logo: ECR_7874.bnk
 	+ no interior nor exterior additional files required
 	+ added database entry for shop, cloned the ECR_7873 with new resources
 => Failed but game did not crash, maybe missing in sector file (need to find right one)
 
-Attempt to enable car wash : failed but no crash, maybe missing in sector file (need to find right one)
-ECW_A_4417
+Attempt to enable car wash ECW_A_4417
+=> Failed but no crash, maybe missing in sector file (need to find right one)
 
 Attempt to change Japan Auto Parts Tuner to tire rack files (eam_o)
-EAM_I_5677 +> EAM_O_9757 in shops database and spot database
-+> Changed tuner, but unable to enter because of invalid brand combination... try with just replacing files ...
+EAM_I_5677 => EAM_O_9757 in shops database and spot database
+=> Changed tuner, but unable to enter because of invalid brand combination... try with just replacing files ...
 
-
-Per sector Sector-w-x-y-z.spt, binary file for spot info when cruising
+#### Per sector
+Sector-w-x-y-z.spt, binary file for spot info when cruising
 Spot entry: 240 bytes
 
 ### ICONS
@@ -121,19 +121,17 @@ Euro/Bnk/Interior/IDR_X.bnk => Player Dress Room interior 3D
 
 Euro/Bnk/Interior/IEtrade.bnk => E-Trade interior 3D
 
+## USEFUL CLI OPS
 
-## CLI OPS
+### Read MSSDB.BIN
+`FileTool.cmd jsonify -i "D:\Jeux\Test Drive Unlimited\Euro\Bnk\DataBase\MSSDB.bin" -s "D:\Utils\TDU\tduf-1.12.0\structures\BIN-spots-map.json"`
 
-FileTool.cmd jsonify -i "D:\Jeux\Test Drive Unlimited\Euro\Bnk\DataBase\MSSDB.bin" -s "D:\Utils\TDU\tduf-1.12.0\structures\BIN-spots-map.json"
+### Read/Write HawaiSpt.bnk, Hawai.spt packed file
+`FileTool.cmd unpack -i "D:\Jeux\Test Drive Unlimited\Euro\Bnk\Level\Hawai\HawaiSpt.bnk"`
 
+`FileTool.cmd jsonify -i "D:\Users\Djey\Documents\Bureau Win\En cours\SPOTS\HawaiSpt.bnk-unpacked\4Build\PC\EURO\Level\Hawai\Hawai.spt" -s "D:\Utils\TDU\tduf-1.12.0\structures\SPT-hawai-map.json"`
 
+`FileTool applyjson -i "D:\Users\Djey\Documents\Bureau Win\En cours\SPOTS\HawaiSpt.bnk-unpacked\4Build\PC\EURO\Level\Hawai\Hawai.spt.json" -o "D:\Users\Djey\Documents\Bureau Win\En cours\SPOTS\HawaiSpt.bnk-unpacked\4Build\PC\EURO\Level\Hawai\Hawai.spt" -s "D:\Utils\TDU\tduf-1.12.0\structures\SPT-hawai-map.json"`
 
-
-FileTool.cmd unpack -i "D:\Jeux\Test Drive Unlimited\Euro\Bnk\Level\Hawai\HawaiSpt.bnk"
-
-FileTool.cmd jsonify -i "D:\Users\Djey\Documents\Bureau Win\En cours\SPOTS\HawaiSpt.bnk-unpacked\4Build\PC\EURO\Level\Hawai\Hawai.spt" -s "D:\Utils\TDU\tduf-1.12.0\structures\SPT-hawai-map.json"
-
-FileTool applyjson -i "D:\Users\Djey\Documents\Bureau Win\En cours\SPOTS\HawaiSpt.bnk-unpacked\4Build\PC\EURO\Level\Hawai\Hawai.spt.json" -o "D:\Users\Djey\Documents\Bureau Win\En cours\SPOTS\HawaiSpt.bnk-unpacked\4Build\PC\EURO\Level\Hawai\Hawai.spt" -s "D:\Utils\TDU\tduf-1.12.0\structures\SPT-hawai-map.json"
-
-
-
+`FileTool.cmd repack -i "D:\Users\Djey\Documents\Bureau Win\En cours\SPOTS\HawaiSpt.bnk-unpacked" -o "D:\Jeux\Test Drive Unlimited\Euro\Bnk\Level\Hawai\HawaiSpt.bnk"
+`
