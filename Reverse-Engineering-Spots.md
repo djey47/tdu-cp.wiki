@@ -38,6 +38,7 @@ Root: Hawai.spt, binary file for spot info on map
 		s 115d
 		v 118d
 ```
+
 	+ spotEntry: 64 bytes
 Attempt to duplicate a car rental : ECR_7873 to ECR_7874 (id |vR_A_78 to |wR_A_78)
 	+ headerEntryZoneSizePlus16 : added 64 => 30736 to 30800
