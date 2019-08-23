@@ -6,4 +6,4 @@
 * [[Useful game resources|TDU-Useful-Resources]]
 * [[Issues Q&A|Common-issues-Q-and-A]]
 * [[Modding FAQ|Modding-FAQ]]
-* [[Reverse engineering notes|Rev-Eng-Notes]]
+* [[Reverse engineering notes|Reverse-Engineering-Notes]]
