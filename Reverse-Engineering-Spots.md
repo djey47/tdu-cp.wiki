@@ -26,7 +26,7 @@ Contains .spt files
 #### Global
 Root: Hawai.spt, binary file for spot info on map
 	+ spotIdentifier: 8 bytes STRING, e.g {sv_8H_9 read, ECD_8H_9602 real => 602 put at the beginning
-		E 69d
+``		E 69d
 		C 67d
 		D 68d
 		+
@@ -37,6 +37,7 @@ Root: Hawai.spt, binary file for spot info on map
 		{ 123d	
 		s 115d
 		v 118d
+``
 	+ spotEntry: 64 bytes
 Attempt to duplicate a car rental : ECR_7873 to ECR_7874 (id |vR_A_78 to |wR_A_78)
 	+ headerEntryZoneSizePlus16 : added 64 => 30736 to 30800
