@@ -48,6 +48,7 @@ Credits for external articles go to TDUCK community (civicmanvtec, JPTH, mcv100,
 **Reverse-engineering of game files**
 * [[Tutorials: Reverse-engineer TDU files|TDUF-Reverse-Engineering-Files]]
 * [[File structure reference|TDUF-File-Structure-Reference]]
+* [[Reverse-engineering notes|Reverse-Engineering-Notes]]
 
 ***
 
