@@ -12,9 +12,6 @@ TDU SPOTS
 - Are per sector spots required to display on map?
 - Thumbnails : packed file directory and names matter??
 
-## App ideas
-- Map with coordinates finder: select, search ..., displaying areas and sectors, displayling enabled spots with filter ..
-
 ## Files
 
 ### SPOT DATABASE
