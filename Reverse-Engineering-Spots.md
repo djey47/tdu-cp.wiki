@@ -69,64 +69,64 @@ Euro/Bnk/FrontEnd/AllRes/LogoTexturePage.bnk => map icons
 
 ### THUMBS
 
-Euro/Bnk/FrontEnd/AllRes/SpotsScr.bnk => default map thumbnail
-Euro/Bnk/FrontEnd/AllRes/MapScreens/ExtraChallenges/CV_XX.bnk => convoy mission map thumbnail
-Euro/Bnk/FrontEnd/AllRes/MapScreens/ExtraChallenges/HH_XX.bnk => hitchhiker mission map thumbnail
-Euro/Bnk/FrontEnd/AllRes/MapScreens/ExtraChallenges/SG_XX.bnk => top model mission map thumbnail
-Euro/Bnk/FrontEnd/AllRes/MapScreens/ExtraChallenges/TP_XX.bnk => delivery mission map thumbnail
-Euro/Bnk/FrontEnd/AllRes/MapScreens/IGE/*.bnk => challenges map thumbnails
-Euro/Bnk/FrontEnd/AllRes/MapScreens/Spots/ECD_XX_YYYY.bnk => dealer spot map thumbnail
-Euro/Bnk/FrontEnd/AllRes/MapScreens/Spots/EBD_XX_YYYY.bnk => bike dealer spot map thumbnail
-Euro/Bnk/FrontEnd/AllRes/MapScreens/Spots/IAM_X_YYYY.bnk => aftermarket spot map thumbnail
-Euro/Bnk/FrontEnd/AllRes/MapScreens/Spots/ECR_X_YYYY.bnk => car rental spot map thumbnail
-Euro/Bnk/FrontEnd/AllRes/MapScreens/Spots/ECP_X_YYYY.bnk => car paint spot map thumbnail
-Euro/Bnk/FrontEnd/AllRes/MapScreens/Spots/EAS_X_YYYY.bnk => avatar shop spot map thumbnail
-Euro/Bnk/FrontEnd/AllRes/MapScreens/Spots/EPH_XXX_YYYY.bnk => player house spot map thumbnail
-Euro/Bnk/FrontEnd/AllRes/MapScreens/Spots/ERE_X_YYYY.bnk => real estate spot map thumbnail
-Euro/Bnk/FrontEnd/AllRes/MapScreens/Spots/ECH_X_YYYY.bnk => player house spot map thumbnail
-Euro/Bnk/FrontEnd/AllRes/MapScreens/Spots/EDI_X_YYYY.bnk => Liza's Diner spot map thumbnail
-Euro/Bnk/FrontEnd/AllRes/RealtoScr/EPH_XXX_YYYY.bnk => player house real estate thumbnails (exterior, living, garage)
+* Euro/Bnk/FrontEnd/AllRes/SpotsScr.bnk => default map thumbnail
+* Euro/Bnk/FrontEnd/AllRes/MapScreens/ExtraChallenges/CV_XX.bnk => convoy mission map thumbnail
+* Euro/Bnk/FrontEnd/AllRes/MapScreens/ExtraChallenges/HH_XX.bnk => hitchhiker mission map thumbnail
+* Euro/Bnk/FrontEnd/AllRes/MapScreens/ExtraChallenges/SG_XX.bnk => top model mission map thumbnail
+* Euro/Bnk/FrontEnd/AllRes/MapScreens/ExtraChallenges/TP_XX.bnk => delivery mission map thumbnail
+* Euro/Bnk/FrontEnd/AllRes/MapScreens/IGE/*.bnk => challenges map thumbnails
+* Euro/Bnk/FrontEnd/AllRes/MapScreens/Spots/ECD_XX_YYYY.bnk => dealer spot map thumbnail
+* Euro/Bnk/FrontEnd/AllRes/MapScreens/Spots/EBD_XX_YYYY.bnk => bike dealer spot map thumbnail
+* Euro/Bnk/FrontEnd/AllRes/MapScreens/Spots/IAM_X_YYYY.bnk => aftermarket spot map thumbnail
+* Euro/Bnk/FrontEnd/AllRes/MapScreens/Spots/ECR_X_YYYY.bnk => car rental spot map thumbnail
+* Euro/Bnk/FrontEnd/AllRes/MapScreens/Spots/ECP_X_YYYY.bnk => car paint spot map thumbnail
+* Euro/Bnk/FrontEnd/AllRes/MapScreens/Spots/EAS_X_YYYY.bnk => avatar shop spot map thumbnail
+* Euro/Bnk/FrontEnd/AllRes/MapScreens/Spots/EPH_XXX_YYYY.bnk => player house spot map thumbnail
+* Euro/Bnk/FrontEnd/AllRes/MapScreens/Spots/ERE_X_YYYY.bnk => real estate spot map thumbnail
+* Euro/Bnk/FrontEnd/AllRes/MapScreens/Spots/ECH_X_YYYY.bnk => player house spot map thumbnail
+* Euro/Bnk/FrontEnd/AllRes/MapScreens/Spots/EDI_X_YYYY.bnk => Liza's Diner spot map thumbnail
+* Euro/Bnk/FrontEnd/AllRes/RealtoScr/EPH_XXX_YYYY.bnk => player house real estate thumbnails (exterior, living, garage)
 
 ### 3D MODELS
 
-Euro/Bnk/Level/Hawai/Spots/ecd_XX.bnk => dealer exterior 3D
-Euro/Bnk/Interior/icd_XX.bnk => dealer interior 3D
+* Euro/Bnk/Level/Hawai/Spots/ecd_XX.bnk => dealer exterior 3D
+* Euro/Bnk/Interior/icd_XX.bnk => dealer interior 3D
 
-Euro/Bnk/Level/Hawai/Spots/ebd_XX.bnk => bike dealer exterior 3D
-Euro/Bnk/Interior/ibd_XX.bnk => bike dealer interior 3D
+* Euro/Bnk/Level/Hawai/Spots/ebd_XX.bnk => bike dealer exterior 3D
+* Euro/Bnk/Interior/ibd_XX.bnk => bike dealer interior 3D
 
-Euro/Bnk/Level/Hawai/Spots/eam_X.bnk => aftermarket exterior 3D
-Euro/Bnk/Interior/iam_X.bnk => aftermarket interior 3D
+* Euro/Bnk/Level/Hawai/Spots/eam_X.bnk => aftermarket exterior 3D
+* Euro/Bnk/Interior/iam_X.bnk => aftermarket interior 3D
 
-Euro/Bnk/Level/Hawai/Spots/ecr_X.bnk => car rental exterior 3D
-Euro/Bnk/Interior/icr_X.bnk => car rental interior 3D
+* Euro/Bnk/Level/Hawai/Spots/ecr_X.bnk => car rental exterior 3D
+* Euro/Bnk/Interior/icr_X.bnk => car rental interior 3D
 
-Euro/Bnk/Level/Hawai/Spots/ecp_X.bnk => car paint exterior 3D
-Euro/Bnk/Interior/icp_X.bnk => car paint interior 3D
+* Euro/Bnk/Level/Hawai/Spots/ecp_X.bnk => car paint exterior 3D
+* Euro/Bnk/Interior/icp_X.bnk => car paint interior 3D
 
-Euro/Bnk/Level/Hawai/Spots/eas_X.bnk => avatar shop exterior 3D
-Euro/Bnk/Interior/ias_X.bnk => avatar shop interior 3D
+* Euro/Bnk/Level/Hawai/Spots/eas_X.bnk => avatar shop exterior 3D
+* Euro/Bnk/Interior/ias_X.bnk => avatar shop interior 3D
 
-Euro/Bnk/Level/Hawai/Spots/eph_XXX.bnk => player house exterior 3D
-Euro/Bnk/Interior/gph_XXX.bnk => player house garage 3D
-Euro/Bnk/Interior/lph_XXX.bnk => player house living room 3D
+* Euro/Bnk/Level/Hawai/Spots/eph_XXX.bnk => player house exterior 3D
+* Euro/Bnk/Interior/gph_XXX.bnk => player house garage 3D
+* Euro/Bnk/Interior/lph_XXX.bnk => player house living room 3D
 
-Euro/Bnk/Level/Hawai/Spots/ere_X.bnk => real estate exterior 3D
-Euro/Bnk/Interior/ire_X.bnk => real estate interior 3D
+* Euro/Bnk/Level/Hawai/Spots/ere_X.bnk => real estate exterior 3D
+* Euro/Bnk/Interior/ire_X.bnk => real estate interior 3D
 
-Euro/Bnk/Level/Hawai/Spots/ech_X.bnk => club house exterior 3D
-Euro/Bnk/Interior/Ich_X.bnk => club house interior 3D
-Euro/Bnk/Interior/gch_X.bnk => club house garage 3D
+* Euro/Bnk/Level/Hawai/Spots/ech_X.bnk => club house exterior 3D
+* Euro/Bnk/Interior/Ich_X.bnk => club house interior 3D
+* Euro/Bnk/Interior/gch_X.bnk => club house garage 3D
 
-Euro/Bnk/Level/Hawai/Spots/ecw_X.bnk => car wash exterior 3D
-Euro/Bnk/Interior/Icw_X.bnk => car wash interior 3D (only animation?)
+* Euro/Bnk/Level/Hawai/Spots/ecw_X.bnk => car wash exterior 3D
+* Euro/Bnk/Interior/Icw_X.bnk => car wash interior 3D (only animation?)
 
-Euro/Bnk/Level/Hawai/Spots/edi_X.bnk => Liza's Diner exterior 3D
-Euro/Bnk/Interior/IDI_X.bnk => Liza's Diner interior 3D
+* Euro/Bnk/Level/Hawai/Spots/edi_X.bnk => Liza's Diner exterior 3D
+* Euro/Bnk/Interior/IDI_X.bnk => Liza's Diner interior 3D
 
-Euro/Bnk/Interior/IDR_X.bnk => Player Dress Room interior 3D
+* Euro/Bnk/Interior/IDR_X.bnk => Player Dress Room interior 3D
 
-Euro/Bnk/Interior/IEtrade.bnk => E-Trade interior 3D
+* Euro/Bnk/Interior/IEtrade.bnk => E-Trade interior 3D
 
 ## USEFUL CLI OPS
 
