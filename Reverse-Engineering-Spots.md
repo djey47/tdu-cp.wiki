@@ -42,23 +42,26 @@ Root: Hawai.spt, binary file for spot info on map
 
 	+ spotEntry: 64 bytes
 
-Attempt to duplicate a car rental : ECR_7873 to ECR_7874 (id |vR_A_78 to |wR_A_78)
-	+ headerEntryZoneSizePlus16 : added 64 => 30736 to 30800
-	+ added front end all res spot logo: ECR_7874.bnk
-	+ no interior nor exterior additional files required
-	+ added database entry for shop, cloned the ECR_7873 with new resources
+_Attempt to duplicate a car rental : ECR_7873 to ECR_7874 (id |vR_A_78 to |wR_A_78)_
+* headerEntryZoneSizePlus16 : added 64 => 30736 to 30800
+* added front end all res spot logo: ECR_7874.bnk
+* no interior nor exterior additional files required
+* added database entry for shop, cloned the ECR_7873 with new resources
+
 => Failed but game did not crash, maybe missing in sector file (need to find right one)
 
-Attempt to enable car wash ECW_A_4417
+_Attempt to enable car wash ECW_A_4417_
+
 => Failed but no crash, maybe missing in sector file (need to find right one)
 
-Attempt to change Japan Auto Parts Tuner to tire rack files (eam_o)
-EAM_I_5677 => EAM_O_9757 in shops database and spot database
+_Attempt to change Japan Auto Parts Tuner to tire rack files (eam_o)_
+* EAM_I_5677 => EAM_O_9757 in shops database and spot database
+
 => Changed tuner, but unable to enter because of invalid brand combination... try with just replacing files ...
 
 #### Per sector
 Sector-w-x-y-z.spt, binary file for spot info when cruising
-Spot entry: 240 bytes
+* Spot entry: 240 bytes
 
 ### ICONS
 
@@ -130,7 +133,7 @@ Euro/Bnk/Interior/IEtrade.bnk => E-Trade interior 3D
 ### Read MSSDB.BIN
 `FileTool.cmd jsonify -i "D:\Jeux\Test Drive Unlimited\Euro\Bnk\DataBase\MSSDB.bin" -s "D:\Utils\TDU\tduf-1.12.0\structures\BIN-spots-map.json"`
 
-### Read/Write HawaiSpt.bnk, Hawai.spt packed file
+### Read/Write HawaiSpt.bnk: Hawai.spt packed file
 `FileTool.cmd unpack -i "D:\Jeux\Test Drive Unlimited\Euro\Bnk\Level\Hawai\HawaiSpt.bnk"`
 
 `FileTool.cmd jsonify -i "D:\Users\Djey\Documents\Bureau Win\En cours\SPOTS\HawaiSpt.bnk-unpacked\4Build\PC\EURO\Level\Hawai\Hawai.spt" -s "D:\Utils\TDU\tduf-1.12.0\structures\SPT-hawai-map.json"`
