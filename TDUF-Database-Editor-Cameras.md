@@ -68,7 +68,7 @@ You can import multiple camera sets and their view(s) from a JSON file (created 
 
 ### Steps
 1. From current slot, just select camera set to be updated in **Available cameras** list
-2. Click **Import** button at the right hand, choose how many items you'll want to be exported
+2. Click **Import...** button at the right hand
 3. Browse location of JSON file to import from
 4. Don't forget to hit **save** button!
 
