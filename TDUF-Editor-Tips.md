@@ -7,3 +7,12 @@ To do so, edit global settings file: **documents and settings\username\ .tduf\td
 `tduf.editor.plugins.enabled=false`, then restart application.
 
 To make plugins enabled, simply change previous line: `tduf.editor.plugins.enabled=true`, then restart application.
+
+# Milli's Platinum Patch Car list for Database Editor
+
+The tool hasn't the ability of sorting all car physics slots properly, making search for a particular vehicle rather difficult.
+
+Thanks to MagicV8, you'll find a smart table in [his website](http://drivers-paradise/index.php/tdu-1/help-tools/tduf-database-editor.html).
+Data is powered by [Google Sheets](https://docs.google.com/spreadsheets/d/1LkXyFKCRdEtM-HAf1XzrHpJvGtQ6FHqO0C3FOVCXzDU/edit?usp=sharing)
+
+If website above goes offline, here is a [PDF for backup](https://github.com/djey47/tdu-cp/blob/master/resources/wiki/TDUF%20Database%20Editor%20And%20Millis%20Platinum%20-%20Drivers%20Paradise.pdf).

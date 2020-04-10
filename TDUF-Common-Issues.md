@@ -1,6 +1,10 @@
 # Database Editor Common Issues
 
-## Database paths are invalid or missing controls
+## Basic troubleshooting
+
+When reporting an issue, always check then attach contents of file: *logs/DatabaseEditor.log*
+
+## Database paths are invalid or controls are missing (UI does not look like provided screens)
 
 Both game and database directory have to be valid; in some rare cases those can be corrupted. There are 2 ways of solving it:
 

@@ -1,7 +1,7 @@
 This section deals with using modding tools to modify TDU files and database.
 
 # Credits
-Credits for external articles go to TDUCK community (civicmanvtec, JPTH, mcv100, Milli, Speeder).
+Credits for external articles go to TDUCK community (civicmanvtec, JPTH, MagicV8, mcv100, Milli, Speeder).
 
 ***
 
@@ -59,3 +59,9 @@ Credits for external articles go to TDUCK community (civicmanvtec, JPTH, mcv100,
 # TDUMT documentation
 Now with project WIKI: https://github.com/djey47/tdumt/wiki
 
+***
+
+# General reference
+
+## Vehicle colors
+* Milli's [TDU Colors - Guide](https://turboduck.net/files/file-98-tdu-colors-guide)
