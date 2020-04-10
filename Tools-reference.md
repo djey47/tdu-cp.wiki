@@ -24,6 +24,9 @@ Credits for external articles go to TDUCK community (civicmanvtec, JPTH, MagicV8
 * [[Adjust engine behaviour with BTRQ Editor (external link)|https://turboduck.net/forums/topic/33803-btrq-editor-v05-adjust-the-performance-curves-of-car-engines]]
 * [[Manage tuning options for Aftermarket|TDUF-Aftermarket-Tuning]]
 
+**Brands**
+* [[Add vehicle brand|TDUF-Database-Editor-New-Brand]]
+
 **Other**
 * [[Change vehicle driven by AI|TDUF-Bot-Vehicle]]
 * [[Advanced tips|TDUF-Editor-Tips]]
