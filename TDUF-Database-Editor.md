@@ -2,7 +2,10 @@ This is your ultimate database editing tool! Unlike TDUMT or TDUPE, it covers al
 
 # Quick tour
 * Launch **TDUF-database-gui.cmd** from Windows explorer
-* In Database Editor, browse location of TDU database BNK or JSON files
+* In Database Editor, browse (**...**) for location of TDU database:
+    - Database BNKs are by default in directory: *Test Drive Unlimited/Euro/Bnk/Database*
+    - for advanced users, location of JSON files can be used instead
+* At first use, you may have to specify game location as well
 * **Load** (may take a while)
 * To switch to another database topic, click **Settings** bar to unfold it, then select another profile
 * Make your changes
@@ -43,4 +46,4 @@ You may export current entry in any of these formats:
 * TDUPE Performance Packs.
 
 _Note: TDUF Mini export gathers any information necessary for the current entry; it will include required resources and linked entries eventually._
-_Thus, I'd recommended to manually check and edit generated .mini.json file afterwards. This page may help with mini patches understanding: https://github.com/djey47/tdu-cp/wiki/TDUF-Patching-System_
+_Thus, I'd recommended to manually check and edit generated .mini.json file afterwards. This page may help with mini patches understanding: [[TDUF Patching System|TDUF-Patching-System]]

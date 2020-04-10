@@ -50,6 +50,10 @@ Credits for external articles go to TDUCK community (civicmanvtec, JPTH, mcv100,
 * [[File structure reference|TDUF-File-Structure-Reference]]
 * [[Reverse-engineering notes|Reverse-Engineering-Notes]]
 
+## Troubleshooting
+
+* [[Solve common issues with TDUF|TDUF-Common-Issues]]
+
 ***
 
 # TDUMT documentation
