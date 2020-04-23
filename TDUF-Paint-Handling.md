@@ -45,11 +45,5 @@ Notes:
 9. Browse (**...** button) available interior entries until you get the one you just created
 9. **Save**, and you're done!
 
-
-
-
-
-
-
 ### Screenshots
 _TODO_

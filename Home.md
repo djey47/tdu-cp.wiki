@@ -18,6 +18,4 @@ When fixes or features are done, you may test them: [[Deploy changes to TDU|Depl
 Good luck!
 
 ## Medias
-Some TDUCP in-game screens (with PhotoMode) can be seen in [[Turboduck's Gallery|http://forum.turboduck.net/members/1417-djey?tab=mediagallery#mediagallery]]
-
-All other material is available in this repository as well: [[click here|https://github.com/djey47/tdu-cp/tree/master/resources/features]]
+All other material is available in this repository as well: [click here](https://github.com/djey47/tdu-cp/tree/master/resources/features)

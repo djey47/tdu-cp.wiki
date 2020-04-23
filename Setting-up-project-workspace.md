@@ -46,4 +46,3 @@ To use Linux/Cygwin scripts, create a symbolic link:
     ln -s <tduf directory> /opt/apps/tduf
 
 Note: If necessary, /opt/apps/tduf directory can be overriden in **scripts/setEnv.sh** file.
-

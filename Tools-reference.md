@@ -7,13 +7,15 @@ Credits for external articles go to TDUCK community (civicmanvtec, JPTH, MagicV8
 
 # TDUF guides
 
-[What TDUF is: official thread](http://forum.turboduck.net/threads/32570-djey-tduf-toolset-18)
+TDUF general topics have moved on to proper location: [TDUF Wiki](https://github.com/djey47/tduf/wiki)
 
-## Basic use (Graphical User Interface)
-**General**
-* [[Power-Edit TDU database|TDUF-Database-Editor]]
-* [[Adjust camera settings|TDUF-Database-Editor-Cameras]]
-* [[Inspect and fix file mapping|TDUF-Database-Editor-Mapping]]
+**Brands**
+* [[Add vehicle brand|TDUF-Database-Editor-New-Brand]]
+
+**Vehicles**
+* [[Tutorial: Converting mods to TDUCP (WIP)|Converting-Mods]]
+* [Tutorials: Customize cameras](https://github.com/djey47/tduf/wiki/Cameras-Tool-CLI)
+* [[Tutorial: Change vehicle driven by AI|TDUF-Bot-Vehicle]]
 
 **Showroom (dealer) customization**
 * [[Locate vehicles in dealers|TDUF-Locating-Vehicles]]
@@ -24,38 +26,16 @@ Credits for external articles go to TDUCK community (civicmanvtec, JPTH, MagicV8
 * [[Adjust engine behaviour with BTRQ Editor (external link)|https://turboduck.net/forums/topic/33803-btrq-editor-v05-adjust-the-performance-curves-of-car-engines]]
 * [[Manage tuning options for Aftermarket|TDUF-Aftermarket-Tuning]]
 
-**Brands**
-* [[Add vehicle brand|TDUF-Database-Editor-New-Brand]]
-
-**Other**
-* [[Change vehicle driven by AI|TDUF-Bot-Vehicle]]
-* [[Advanced tips|TDUF-Editor-Tips]]
-
-## Advanced (Command Line Interface)
-[[An introduction to CLI tools: README first!|TDUF CLI Introduction]]
-
 **File System**
 * [[Quick preview of Banks handling with FileTool|Working-with-TDU-Banks-(BNK)]]
 
 **Database**
-* [[Tutorials: Convert database to JSON format|TDUF-Converting-Database]]
-* [[Patching system reference|TDUF-Patching-System]]
-* [[Integrity check|TDUF-Check-Fix-Database]]
-* [[Dump and Gen operations|TDUF-Dump-Gen-Database]]
-
-**Vehicles**
-* [[Tutorial: Converting mods to TDUCP (WIP)|Converting-Mods]]
-* [[Tutorials: Customize cameras|TDUF-Customizing-Cameras]]
-* [[Cameras patching system reference|TDUF-Cameras-Patching-System]]
+* [Convert database to JSON format](https://github.com/djey47/tduf/wiki/Database-Tool-CLI)
+* [Patching system reference](https://github.com/djey47/tduf/wiki/Patching-Database)
 
 **Reverse-engineering of game files**
-* [[Tutorials: Reverse-engineer TDU files|TDUF-Reverse-Engineering-Files]]
-* [[File structure reference|TDUF-File-Structure-Reference]]
+* [Tutorials: Reverse-engineer TDU files](https://github.com/djey47/tduf/wiki/ReverseEngineering)
 * [[Reverse-engineering notes|Reverse-Engineering-Notes]]
-
-## Troubleshooting
-
-* [[Solve common issues with TDUF|TDUF-Common-Issues]]
 
 ***
 

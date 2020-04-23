@@ -42,5 +42,6 @@ Yes, Tutorial: How add new car on TDU | turboduck forum
 * XMB : sound configuration - NO (might be in the future)
 
 ### How to add a new brand with logos
-There's no tool for that, still.
-Prefer using latest community patches with integrated brands and logos.
+Use TDUF. Otherwise, prefer using latest community patches with integrated brands and logos.
+
+Note that logo count by design is limited to 63...

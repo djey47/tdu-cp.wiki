@@ -10,12 +10,12 @@ Two ways exist:
 
 - By hand, with a proper Text Editor
 
-- With Database Editor GUI (included in TDUF toolset): [Power Edit](https://github.com/djey47/tdu-cp/wiki/TDUF-Database-Editor)
+- With Database Editor GUI (included in TDUF toolset): [Power Edit](https://github.com/djey47/tduf/wiki/DatabaseEditor)
 
 # Patching current database for FULL version
 
 ## Write your own patch
-Useful article: [TDUF Patching System](https://github.com/djey47/tdu-cp/wiki/TDUF-Patching-System)
+Useful article: [TDUF Patching System](https://github.com/djey47/tduf/wiki/Patching-Database)
 
 All JSON patches are stored under **database/patches**.
 
