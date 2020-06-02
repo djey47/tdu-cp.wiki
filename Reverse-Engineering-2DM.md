@@ -89,6 +89,7 @@ FileTool jsonify -i "/home/djey/apps/tdu/Euro/Bnk/Vehicules/2_246_Dino_GT.bnk-un
 ### Writer
 
 ## Meta structure
+
 Here is the meta structure I've seen:
 
 A file mainly contains lists of layer groups, materials, parameters.
