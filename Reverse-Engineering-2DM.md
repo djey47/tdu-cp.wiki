@@ -1,11 +1,12 @@
-2DM structuring notes
----------------------
-
 
 struct size: 288(10)
+
 LAY end: 0x24c80 <> 150656
+
 LAY start: 0x20 <> 32
+
 LAY size: 0x24c60 <> 150624
+
 LAY count: 150624/288 = 523(10) <> 0x20b
 
 ## TDU WorldEditor algorithms
