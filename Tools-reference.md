@@ -25,6 +25,7 @@ TDUF general topics have moved on to proper location: [TDUF Wiki](https://github
 **Tuning improvements**
 * [[Adjust engine behaviour with BTRQ Editor (external link)|https://turboduck.net/forums/topic/33803-btrq-editor-v05-adjust-the-performance-curves-of-car-engines]]
 * [[Manage tuning options for Aftermarket|TDUF-Aftermarket-Tuning]]
+* [[How to add your car mods as a tuning car|https://turboduck.net/forums/topic/37141-how-to-add-your-car-mods-as-a-tuning-car-guide/]]
 
 **File System**
 * [[Quick preview of Banks handling with FileTool|Working-with-TDU-Banks-(BNK)]]
