@@ -1,3 +1,4 @@
+## Raw notes
 
 struct size: 288(10)
 
@@ -87,6 +88,8 @@ LAY count: 150624/288 = 523(10) <> 0x20b
 FileTool jsonify -i "/home/djey/apps/tdu/Euro/Bnk/Vehicules/2_246_Dino_GT.bnk-unpacked/4Build/PC/EURO/Vehicules/Cars/Ferrari/246_Dino_GT/246_Dino_GT.2DM" -s "/home/djey/dev/java/tduf/lib-unlimited/src/main/resources/files/structures/2DM-map.json" -n
 
 ### Writer
+
+FileTool applyjson -i "/home/djey/apps/tdu/Euro/Bnk/Vehicules/2_246_Dino_GT.bnk-unpacked/4Build/PC/EURO/Vehicules/Cars/Ferrari/246_Dino_GT/246_Dino_GT.2DM.json" -o "/home/djey/apps/tdu/Euro/Bnk/Vehicules/2_246_Dino_GT.bnk-unpacked/4Build/PC/EURO/Vehicules/Cars/Ferrari/246_Dino_GT/246_Dino_GT.TDUF.2DM" -s "/home/djey/dev/java/tduf/lib-unlimited/src/main/resources/files/structures/2DM-map.json" -n
 
 ## Meta structure
 
