@@ -1,6 +1,7 @@
 This section hosts all notes taken while attempting to reverse engineer TDU files.
 
-* [[Spots: POI|Reverse-Engineering-Spots]]
+* [[Cameras: BIN|Reverse-Engineering-Cameras]]
+* [[Spots / POI: SPT|Reverse-Engineering-Spots]]
 * [[Graphics: 2DM|Reverse-Engineering-2DM]]
 * [[Useful info and resources|TDU-Useful-Resources]]
 
