@@ -35,7 +35,7 @@ TDUF general topics have moved on to proper location: [TDUF Wiki](https://github
 * [Patching system reference](https://github.com/djey47/tduf/wiki/Patching-Database)
 
 **Reverse-engineering of game files**
-* [Tutorials: Reverse-engineer TDU files](https://github.com/djey47/tduf/wiki/ReverseEngineering)
+* [Tutorials: Reverse-engineer TDU files](https://github.com/djey47/tduf/wiki/Reverse-Engineering)
 * [[Reverse-engineering notes|Reverse-Engineering-Notes]]
 
 ***
