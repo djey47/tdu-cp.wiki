@@ -1,3 +1,5 @@
+This section has moved to TDUF-next repository! Head to [[RE|]] directory in sources.
+
 This section hosts all notes taken while attempting to reverse engineer TDU files.
 
 * [[Cameras: BIN|Reverse-Engineering-Cameras]]
